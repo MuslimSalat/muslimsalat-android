@@ -1,0 +1,327 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-06T01:00:00Z"
+ },
+ "title": "MuslimSalat Android \u2014 app design",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Features.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1200,
+   "h": 860
+  },
+  "First1Welcome.dc.html": {
+   "x": 0,
+   "y": 1240,
+   "w": 412,
+   "h": 892
+  },
+  "First2Location.dc.html": {
+   "x": 492,
+   "y": 1240,
+   "w": 412,
+   "h": 892
+  },
+  "First3Alerts.dc.html": {
+   "x": 984,
+   "y": 1240,
+   "w": 412,
+   "h": 892
+  },
+  "First4Done.dc.html": {
+   "x": 1476,
+   "y": 1240,
+   "w": 412,
+   "h": 892
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 2512,
+   "w": 412,
+   "h": 892
+  },
+  "TodayLight.dc.html": {
+   "x": 492,
+   "y": 2512,
+   "w": 412,
+   "h": 892
+  },
+  "Ramadan.dc.html": {
+   "x": 984,
+   "y": 2512,
+   "w": 412,
+   "h": 892
+  },
+  "AdhanFull.dc.html": {
+   "x": 1476,
+   "y": 2512,
+   "w": 412,
+   "h": 892
+  },
+  "AdhanIftar.dc.html": {
+   "x": 1968,
+   "y": 2512,
+   "w": 412,
+   "h": 892
+  },
+  "Notifications.dc.html": {
+   "x": 0,
+   "y": 3784,
+   "w": 412,
+   "h": 1000
+  },
+  "NotificationsRamadan.dc.html": {
+   "x": 492,
+   "y": 3784,
+   "w": 412,
+   "h": 1100
+  },
+  "Qibla.dc.html": {
+   "x": 0,
+   "y": 5264,
+   "w": 412,
+   "h": 892
+  },
+  "QiblaFacing.dc.html": {
+   "x": 492,
+   "y": 5264,
+   "w": 412,
+   "h": 892
+  },
+  "QiblaCalibrate.dc.html": {
+   "x": 984,
+   "y": 5264,
+   "w": 412,
+   "h": 892
+  },
+  "Search.dc.html": {
+   "x": 1476,
+   "y": 5264,
+   "w": 412,
+   "h": 892
+  },
+  "SearchNotFound.dc.html": {
+   "x": 1968,
+   "y": 5264,
+   "w": 412,
+   "h": 892
+  },
+  "Settings.dc.html": {
+   "x": 0,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "Method.dc.html": {
+   "x": 492,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "Alerts.dc.html": {
+   "x": 984,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "AlertSheet.dc.html": {
+   "x": 1476,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "RamadanSettings.dc.html": {
+   "x": 1968,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "DisplaySettings.dc.html": {
+   "x": 2460,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "StateOffline.dc.html": {
+   "x": 0,
+   "y": 7808,
+   "w": 412,
+   "h": 892
+  },
+  "StatePermissions.dc.html": {
+   "x": 492,
+   "y": 7808,
+   "w": 412,
+   "h": 892
+  },
+  "StateError.dc.html": {
+   "x": 984,
+   "y": 7808,
+   "w": 412,
+   "h": 892
+  },
+  "StateLoading.dc.html": {
+   "x": 1476,
+   "y": 7808,
+   "w": 412,
+   "h": 892
+  },
+  "Widgets.dc.html": {
+   "x": 0,
+   "y": 9080,
+   "w": 960,
+   "h": 640
+  },
+  "TabletToday.dc.html": {
+   "x": 0,
+   "y": 10100,
+   "w": 1280,
+   "h": 800
+  },
+  "TabletSettings.dc.html": {
+   "x": 1360,
+   "y": 10100,
+   "w": 1280,
+   "h": 800
+  },
+  "Chromebook.dc.html": {
+   "x": 0,
+   "y": 11280,
+   "w": 1366,
+   "h": 800
+  },
+  "ChromebookQibla.dc.html": {
+   "x": 1446,
+   "y": 11280,
+   "w": 1366,
+   "h": 800
+  },
+  "WindowMedium.dc.html": {
+   "x": 2892,
+   "y": 11280,
+   "w": 640,
+   "h": 800
+  },
+  "WindowSmall.dc.html": {
+   "x": 3612,
+   "y": 11280,
+   "w": 380,
+   "h": 800
+  }
+ },
+ "order": [
+  "Features.dc.html",
+  "First1Welcome.dc.html",
+  "First2Location.dc.html",
+  "First3Alerts.dc.html",
+  "First4Done.dc.html",
+  "Main.dc.html",
+  "TodayLight.dc.html",
+  "Ramadan.dc.html",
+  "AdhanFull.dc.html",
+  "AdhanIftar.dc.html",
+  "Notifications.dc.html",
+  "NotificationsRamadan.dc.html",
+  "Qibla.dc.html",
+  "QiblaFacing.dc.html",
+  "QiblaCalibrate.dc.html",
+  "Search.dc.html",
+  "SearchNotFound.dc.html",
+  "Settings.dc.html",
+  "Method.dc.html",
+  "Alerts.dc.html",
+  "AlertSheet.dc.html",
+  "RamadanSettings.dc.html",
+  "DisplaySettings.dc.html",
+  "StateOffline.dc.html",
+  "StatePermissions.dc.html",
+  "StateError.dc.html",
+  "StateLoading.dc.html",
+  "Widgets.dc.html",
+  "TabletToday.dc.html",
+  "TabletSettings.dc.html",
+  "Chromebook.dc.html",
+  "ChromebookQibla.dc.html",
+  "WindowMedium.dc.html",
+  "WindowSmall.dc.html"
+ ],
+ "notes": {
+  "t0": {
+   "x": 0,
+   "y": -250,
+   "text": "Start here",
+   "kind": "title1",
+   "maxW": 1200
+  },
+  "t1": {
+   "x": 0,
+   "y": 990,
+   "text": "First run (3 steps, then done)",
+   "kind": "title1",
+   "maxW": 1888
+  },
+  "t2": {
+   "x": 0,
+   "y": 2262,
+   "text": "Today, Ramadan and adhan",
+   "kind": "title1",
+   "maxW": 2380
+  },
+  "t3": {
+   "x": 0,
+   "y": 3534,
+   "text": "Notifications",
+   "kind": "title1",
+   "maxW": 1200
+  },
+  "t4": {
+   "x": 0,
+   "y": 5014,
+   "text": "Qibla and location",
+   "kind": "title1",
+   "maxW": 2380
+  },
+  "t5": {
+   "x": 0,
+   "y": 6286,
+   "text": "Settings",
+   "kind": "title1",
+   "maxW": 2872
+  },
+  "t6": {
+   "x": 0,
+   "y": 7558,
+   "text": "Offline, errors and permissions",
+   "kind": "title1",
+   "maxW": 1888
+  },
+  "t7": {
+   "x": 0,
+   "y": 8830,
+   "text": "Home screen widgets",
+   "kind": "title1",
+   "maxW": 1200
+  },
+  "t8": {
+   "x": 0,
+   "y": 9850,
+   "text": "Tablet",
+   "kind": "title1",
+   "maxW": 2640
+  },
+  "t9": {
+   "x": 0,
+   "y": 11030,
+   "text": "Chromebook and resizable windows",
+   "kind": "title1",
+   "maxW": 3992
+  }
+ },
+ "designSystems": []
+}
