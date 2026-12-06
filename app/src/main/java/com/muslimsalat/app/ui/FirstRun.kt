@@ -141,7 +141,7 @@ fun DoneStep(state: AppState, now: Instant, change: (Route) -> Unit, done: () ->
     val data = state.data
     val view = data?.let { Today.view(it, state.settings, now) }
     Step(null, buttons = { AppButton(stringResource(R.string.done), done, wide, height = 54.dp) }) {
-        val about = if (view != null && data != null) {
+        val about = if (view != null) {
             stringResource(
                 R.string.your_next,
                 Words.prayer(context, view.next.prayer, view.next.jumuah, view.next.iftar),
