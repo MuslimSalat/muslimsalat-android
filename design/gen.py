@@ -137,11 +137,14 @@ def nav_bottom(sel, t):
     return f'<div style="flex:none;margin-top:auto;height:80px;display:flex;align-items:center;background:{t["nav"]};border-top:1px solid {t["line"]}">{out}</div>'
 
 
-def header(t, place="London", sub="Sun 6 December · 26 Jumada al-Akhirah 1448", extra=""):
+def header(t, place="London", sub="Sun 6 December · 26 Jumada al-Akhirah 1448", extra="", times="Regent&#39;s Park Mosque (London Central Mosque)"):
+    whose = txt("Times: " + times, 12, t["goldt"], 600) if times else ""
+    sub = (f'<button type="button" aria-label="Whose times these are. Change calculation method" style="display:block;width:100%;min-height:44px;padding:2px 0;border:0;background:transparent;text-align:left;color:{t["muted"]}">'
+           + txt(sub, 13, t["muted"]) + whose + "</button>")
     return col(
         row(f'<button type="button" aria-label="Change place" style="display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;border-radius:999px;border:1px solid {t["line"]};background:{t["card"]};color:{t["ink"]};font-size:17px;font-weight:600">{ic("pin", 20, t["goldt"])}{place}{ic("down", 18, t["muted"])}</button>'
             f'<div style="margin-left:auto;display:flex;align-items:center;gap:8px">{extra}<img src="{ICON}" alt="MuslimSalat" style="width:44px;height:44px;border-radius:12px"></div>')
-        + txt(sub, 13, t["muted"]), 8)
+        + sub, 8)
 
 
 def prow(t, name, time, state="", mode="sound", note="", h=54):
@@ -255,7 +258,7 @@ phone("First1Welcome", "First run: welcome", t,
       + col(dots(t, 0) + btn("Get started", t, style="width:100%;min-height:54px"), 10, "padding-bottom:28px"))
 
 phone("First2Location", "First run: location", t,
-      col(f'<h1 style="margin:0;{SERIF};font-size:32px;font-weight:600">Where are you?</h1>' + txt("Prayer times depend on your place.", 16, t["muted"]), 8, "padding-top:24px")
+      col(f'<h1 style="margin:0;{SERIF};font-size:32px;font-weight:600">Where are you?</h1>' + txt("So we can use your local mosque&#39;s timetable, where we know it.", 16, t["muted"]), 8, "padding-top:24px")
       + f'<div style="display:flex;justify-content:center;padding:26px 0">{arch(t["gold"], 220, 220)}</div>'
       + card(row(ic("pin", 26, t["goldt"]) + col(txt("Use my location", 16, t["ink"], 700) + txt("Approximate location is enough. It is read when you open the app, never tracked in the background.", 13, t["muted"]), 2)), t)
       + '<div style="flex:1 1 auto"></div>'
@@ -285,8 +288,8 @@ phone("First4Done", "First run: ready", t,
       col(f'<h1 style="margin:0;{SERIF};font-size:34px;font-weight:600">You&#39;re set</h1>' + txt("Your next adhan is Maghrib at 3:55 pm.", 16, t["muted"]), 8, "padding-top:36px")
       + hero(t, "Next prayer", "Maghrib", "3:55 pm", "1:13:48", "Asr 1:37 pm", "Maghrib 3:55 pm", 46)
       + card(line_item(t, "Place", "London, UK", btn("Change", t, "text"), "pin")
-             + line_item(t, "Calculation method", "Automatic: Regent&#39;s Park Mosque", btn("Change", t, "text"), "today")
-             + line_item(t, "Asr", "Standard (Shafi&#39;i, Maliki, Hanbali)", btn("Change", t, "text"), "moon")
+             + line_item(t, "Calculation method", "Automatic: my local mosque<br>Times: Regent&#39;s Park Mosque (London Central Mosque)", btn("Change", t, "text"), "today")
+             + line_item(t, "Asr", "Automatic: as my local mosque", btn("Change", t, "text"), "moon")
              + line_item(t, "Alerts", "Adhan for all five prayers", btn("Change", t, "text"), "sound", last=True), t, pad=0)
       + '<div style="flex:1 1 auto"></div>'
       + col(btn("Done", t, style="width:100%;min-height:54px"), 10, "padding-bottom:36px"))
@@ -301,17 +304,17 @@ home("Main", "Today (dark)", DARK)
 home("TodayLight", "Today (light)", LIGHT)
 
 t = DARK
-rm = (prow(t, "Suhoor reminder", "4:53 am", "past", "chime", h=46)
-      + prow(t, "Imsak", "5:23 am", "past", "chime", "Stop eating soon", h=50)
-      + prow(t, "Fajr", "5:33 am", "past", "sound", "Fajr ends suhoor", h=50)
-      + prow(t, "Sunrise", "6:48 am", "past", "off", h=44)
-      + prow(t, "Jumu&#39;ah", "12:36 pm", "past", "sound", h=46)
-      + prow(t, "Asr", "3:50 pm", "now", "sound", h=48)
-      + prow(t, "Iftar — Maghrib", "6:18 pm", "next", "sound", h=48)
-      + prow(t, "Isha", "7:33 pm", "", "sound", h=46))
+rm = (prow(t, "Suhoor reminder", "4:53 am", "past", "chime", h=42)
+      + prow(t, "Imsak", "5:23 am", "past", "chime", "Stop eating soon", h=46)
+      + prow(t, "Fajr", "5:33 am", "past", "sound", "Fajr ends suhoor", h=46)
+      + prow(t, "Sunrise", "6:48 am", "past", "off", h=42)
+      + prow(t, "Jumu&#39;ah", "12:36 pm", "past", "sound", h=42)
+      + prow(t, "Asr", "3:50 pm", "now", "sound", h=46)
+      + prow(t, "Iftar — Maghrib", "6:18 pm", "next", "sound", h=46)
+      + prow(t, "Isha", "7:33 pm", "", "sound", h=42))
 ramban = row(ic("moon", 20, t["goldt"]) + txt("Ramadan 12", 15, t["goldt"], 700) + txt("Fast: 5:33 am to 6:18 pm", 12, t["muted"], 400, "margin-left:auto"), 8,
              f"background:{t['soft']};border:1px solid {t['goldline']};border-radius:12px;padding:10px 14px")
-phone("Ramadan", "Today in Ramadan", t, header(t, "Dubai", "Fri 19 February · 12 Ramadan 1448") + ramban
+phone("Ramadan", "Today in Ramadan", t, header(t, "Dubai", "Fri 19 February · 12 Ramadan 1448", times="IACAD Dubai") + ramban
       + hero(t, "Next", "Iftar", "6:18 pm", "1:47:52", "Asr 3:50 pm", "Maghrib 6:18 pm", 27, 54) + card(col(rm, 1), t, pad=5), 0, gap=10)
 
 # offline and permissions off
@@ -321,16 +324,16 @@ phone("StateOffline", "Offline, using saved times", t, header(t)
 
 phone("StatePermissions", "Alarm permission off", t, header(t)
       + banner(t, "warn", "The adhan may be late", "Alarms &amp; reminders is off. Until you allow it, you get a notification with a short takbir, possibly some minutes late.", "Allow exact alarms")
-      + hero(t, "Next prayer", "Maghrib", "3:55 pm", "1:13:48", "Asr 1:37 pm", "Maghrib 3:55 pm", 46, 48) + day_list(t, 46), 0, gap=10)
+      + hero(t, "Next prayer", "Maghrib", "3:55 pm", "1:13:48", "Asr 1:37 pm", "Maghrib 3:55 pm", 46, 48) + day_list(t, 44), 0, gap=10)
 
-phone("StateError", "No times yet", t, header(t, "London", "Sun 6 December")
+phone("StateError", "No times yet", t, header(t, "London", "Sun 6 December", times="")
       + '<div style="flex:1 1 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:0 20px">'
       + ic("cloudoff", 64, t["goldt"]) + f'<h1 style="margin:0;{SERIF};font-size:28px;font-weight:600">Can&#39;t get prayer times yet</h1>'
       + txt("Connect to the internet once. After that, times and alerts work offline.", 15, t["muted"])
       + btn("Try again", t) + btn("Choose another place", t, "text") + '</div>', 0)
 
 sk = "".join(f'<div style="height:44px;border-radius:10px;background:{t["card2"]};opacity:{0.9 - i * 0.09}"></div>' for i in range(6))
-phone("StateLoading", "Loading", t, header(t, "London", "Getting times…")
+phone("StateLoading", "Loading", t, header(t, "London", "Getting times…", times="")
       + card(col(f'<div style="height:14px;width:35%;border-radius:6px;background:{t["card2"]}"></div><div style="height:60px;width:70%;border-radius:10px;background:{t["card2"]}"></div><div style="height:6px;border-radius:6px;background:{t["card2"]}"></div>', 14), t, pad=20)
       + card(col(sk, 10), t, pad=10), 0)
 
@@ -413,8 +416,8 @@ def field(t, value, focus=True):
 
 t = DARK
 result = card(col(txt("Found", 12, t["goldt"], 700, "letter-spacing:.08em;text-transform:uppercase")
-                  + txt("Manchester", 24, t["ink"], 600, SERIF) + txt("England, United Kingdom", 14, t["muted"])
-                  + txt("Today: Fajr 6:19 am · Maghrib 3:54 pm", 13, t["muted"])
+                  + txt("Manchester", 24, t["ink"], 600, SERIF) + txt("Greater Manchester, UK", 14, t["muted"]) + txt("Times: Manchester Central Mosque", 13, t["goldt"], 600)
+                  + txt("Today: Fajr 6:00 am · Maghrib 3:51 pm", 13, t["muted"])
                   + row(btn("Use this place", t) + btn("Save", t, "line", "plus"), 10, "margin-top:8px"), 4), t, f"border-color:{t['goldline']}")
 saved = card(line_item(t, "London", "England, UK · in use", ic("check", 20, t["ok"]), "pin") + line_item(t, "Makkah", "Saudi Arabia", icon="pin") + line_item(t, "Kuala Lumpur", "Malaysia", icon="pin", last=True), t, pad=0)
 phone("Search", "Search a city: confirm", t, topbar(t, "Location") + field(t, "Manchester") + result
@@ -429,13 +432,13 @@ phone("SearchNotFound", "Search: not found, location off", t, topbar(t, "Locatio
 
 # ---------------------------------------------------------------- settings
 settings_rows = (label(t, "Prayer times")
-                 + card(line_item(t, "Location", "London · automatic", icon="pin") + line_item(t, "Calculation method", "Automatic for my country", icon="today")
-                        + f'<div style="padding:12px 14px">{txt("Asr", 15, t["ink"], 600)}{seg(["Standard", "Hanafi"], 0, t, "margin-top:8px")}{txt("Standard: Shafi&#39;i, Maliki, Hanbali", 12, t["muted"], 400, "padding-top:6px")}</div>', t, pad=0)
+                 + card(line_item(t, "Location", "London · automatic", icon="pin") + line_item(t, "Calculation method", "Automatic: my local mosque<br>Times: Regent&#39;s Park Mosque (London Central Mosque)", icon="today")
+                        + f'<div style="padding:12px 14px">{txt("Asr", 15, t["ink"], 600)}{seg(["Automatic", "Standard", "Hanafi"], 0, t, "margin-top:8px")}{txt("Automatic: as my local mosque. Standard: Shafi&#39;i, Maliki, Hanbali.", 12, t["muted"], 400, "padding-top:6px")}</div>', t, pad=0)
                  + label(t, "Alerts and Ramadan")
                  + card(line_item(t, "Alerts", "Adhan 4 · Chime 1 · Sunrise off", icon="sound") + line_item(t, "Ramadan", "Suhoor 30 min before Imsak", icon="moon", last=True), t, pad=0)
                  + label(t, "App")
-                 + card(line_item(t, "Display", "12-hour · System theme", icon="gear") + line_item(t, "Widgets and countdown", "Home screen, ongoing notification", icon="today")
-                        + line_item(t, "Language", "Follow system (English)", icon="compass") + line_item(t, "About and privacy", "", icon="lock", last=True), t, pad=0))
+                 + card(line_item(t, "Display", "12-hour · System theme", icon="gear", h=52) + line_item(t, "Widgets and countdown", "Home screen, ongoing notification", icon="today", h=52)
+                        + line_item(t, "Language", "Follow system (English)", icon="compass", h=52) + line_item(t, "About and privacy", "", icon="lock", last=True, h=52), t, pad=0))
 phone("Settings", "Settings", t, topbar(t, "Settings", False) + settings_rows, 2, gap=8, pad="30px 16px 0")
 
 
@@ -446,12 +449,24 @@ def method(t, name, sub, on=False, last=False):
 
 
 phone("Method", "Calculation method", t, topbar(t, "Calculation method")
-      + card(method(t, "Automatic for my country", "Recommended. Now: Regent&#39;s Park Mosque", True, True), t, f"border-color:{t['goldline']}", 0)
+      + card(method(t, "Automatic: my local mosque", "Recommended. Now: Regent&#39;s Park Mosque (London Central Mosque)", True, True), t, f"border-color:{t['goldline']}", 0)
       + f'<div style="display:flex;gap:10px;align-items:center;min-height:50px;padding:0 16px;border-radius:999px;border:1px solid {t["line"]};background:{t["card"]}">{ic("search", 20, t["muted"])}<input aria-label="Filter methods" placeholder="Filter methods" style="flex:1 1 auto;min-width:0;border:0;background:transparent;color:{t["ink"]};font:inherit"></div>'
       + card("".join(method(t, a, b, last=(i == 6)) for i, (a, b) in enumerate([
           ("ADAMS Center, Sterling VA", "Fajr 15.2° · Isha 15° · verified"), ("All Ceylon Jamiyyathul Ulama", "Fajr 20.1° · Isha 18.8° · verified"),
           ("Egyptian General Authority", "From the methods list"), ("IACAD Dubai", "From the methods list"), ("JAKIM Malaysia", "From the methods list"),
           ("Muslim World League", "From the methods list"), ("Umm al-Qura, Makkah", "From the methods list")])), t, pad=0), None, gap=12, pad="30px 16px 0")
+
+phone("MethodChosen", "Method chosen by the user", t, topbar(t, "Calculation method")
+      + banner(t, "warn", "Replaces your local mosque&#39;s timetable", "You chose Muslim World League. Regent&#39;s Park Mosque times are no longer used, wherever you travel.", "Back to Automatic")
+      + card(method(t, "Automatic: my local mosque", "Recommended", False, True), t, pad=0)
+      + card("".join(method(t, a, b, on=(a == "Muslim World League"), last=(i == 3)) for i, (a, b) in enumerate([
+          ("IACAD Dubai", "From the methods list"), ("JAKIM Malaysia", "From the methods list"), ("Muslim World League", "In use"), ("Umm al-Qura, Makkah", "From the methods list")])), t, pad=0), None, gap=12, pad="30px 16px 0")
+
+phone("LocationTravel", "Location: follow me when travelling", t, topbar(t, "Location")
+      + card(line_item(t, "Automatic", "London · checked each time you open the app", switch(True, t, "Automatic location"), "pin", last=True), t, pad=0)
+      + card(line_item(t, "Follow me when travelling", "Optional, off by default. Switches to the new place&#39;s mosque even if you don&#39;t open the app.", switch(False, t, "Follow me when travelling"), "compass", h=84, last=True), t, f"border-color:{t['goldline']}", 0)
+      + card(txt("Before you switch it on", 15, t["ink"], 700) + txt("Android will ask for location &#8220;Allow all the time&#8221;. MuslimSalat would read your approximate location in the background, only to notice a move of more than about 5 km, and send it to muslimsalat.com only to get times.", 13, t["muted"], 400, "padding-top:4px") + row(btn("Continue", t) + btn("Not now", t, "text"), 10, "margin-top:10px"), t)
+      + card(line_item(t, "Times", "Regent&#39;s Park Mosque (London Central Mosque)", icon="today", last=True), t, pad=0), None, gap=12, pad="30px 16px 0")
 
 
 def mode_chip(t, m):
@@ -592,7 +607,7 @@ cq = rail(t, 1) + (f'<div style="flex:1 1 auto;min-width:0;display:flex;gap:40px
 page("ChromebookQibla", "Chromebook Qibla without a compass", 1366, 800, window("MuslimSalat", cq, t), t["bg"])
 
 lst = card("".join(line_item(t, a, b, ic("chev", 18, t["goldt"] if a == "Alerts" else t["muted"]), i, last=(a == "About and privacy")) for a, b, i in [
-    ("Location", "London · automatic", "pin"), ("Calculation method", "Automatic", "today"), ("Asr", "Standard", "moon"), ("Alerts", "Adhan 4 · Chime 1", "sound"),
+    ("Location", "London · automatic", "pin"), ("Calculation method", "Automatic: my local mosque", "today"), ("Asr", "Automatic", "moon"), ("Alerts", "Adhan 4 · Chime 1", "sound"),
     ("Ramadan", "Suhoor 30 min before", "moon"), ("Display", "12-hour · System", "gear"), ("About and privacy", "", "lock")]), t, pad=0)
 detail = (card(line_item(t, "Set all prayers", "", mode_chip(t, "sound")) + "".join(line_item(t, p, "", mode_chip(t, m), h=52, last=(p == "Isha")) for p, m in prayers), t, pad=0)
           + card(txt("Reminder before each prayer", 14, t["ink"], 600) + seg(["Off", "5", "10", "15", "20", "30"], 0, t, "margin-top:8px") + txt("Adhan volume", 14, t["ink"], 600, "margin-top:12px") + slider(t, 70, "Adhan volume"), t, pad=14))
@@ -663,7 +678,7 @@ def block(title, items):
 
 cols = [
     block("Every day", ["Today&#39;s times, Hijri date, next prayer with a live countdown", "Current prayer in gold, past prayers dimmed, &#8220;Jumu&#39;ah&#8221; on Friday",
-                        "Place from the device or city search; saved places", "Method automatic by country or chosen; Asr Standard or Hanafi",
+                        "Place from the device or city search; saved places", "Your local mosque&#39;s timetable by default, shown as &#8220;Times: …&#8221;; method and Asr replace it only if you choose", "A move of about 5 km or into another city brings that place&#39;s mosque",
                         "Works offline: month cached, next month and Ramadan fetched ahead", "System, light and dark; 12 or 24-hour; follows the system language, right-to-left included"])
     + block("Qibla", ["The website&#39;s astrolabe dial, live from the rotation sensor, corrected to true north", "Turn left or right guidance, glow and short vibration when facing", "Low-accuracy warning; bearing and distance on devices with no compass"]),
     block("Alerts", ["Per prayer: Adhan, Chime, Vibrate, Silent or Off; set all at once", "Optional reminder 5 to 30 minutes before", "Full adhan keeps playing with the app closed; Stop on the notification, any tap, or a volume key",
@@ -685,7 +700,7 @@ rows = [
     ("Today, Ramadan and adhan", [("Main", 412, 892), ("TodayLight", 412, 892), ("Ramadan", 412, 892), ("AdhanFull", 412, 892), ("AdhanIftar", 412, 892)]),
     ("Notifications", [("Notifications", 412, 1000), ("NotificationsRamadan", 412, 1100)]),
     ("Qibla and location", [("Qibla", 412, 892), ("QiblaFacing", 412, 892), ("QiblaCalibrate", 412, 892), ("Search", 412, 892), ("SearchNotFound", 412, 892)]),
-    ("Settings", [("Settings", 412, 892), ("Method", 412, 892), ("Alerts", 412, 892), ("AlertSheet", 412, 892), ("RamadanSettings", 412, 892), ("DisplaySettings", 412, 892)]),
+    ("Settings", [("Settings", 412, 892), ("Method", 412, 892), ("Alerts", 412, 892), ("AlertSheet", 412, 892), ("RamadanSettings", 412, 892), ("DisplaySettings", 412, 892), ("MethodChosen", 412, 892), ("LocationTravel", 412, 892)]),
     ("Offline, errors and permissions", [("StateOffline", 412, 892), ("StatePermissions", 412, 892), ("StateError", 412, 892), ("StateLoading", 412, 892)]),
     ("Home screen widgets", [("Widgets", 960, 640)]),
     ("Tablet", [("TabletToday", 1280, 800), ("TabletSettings", 1280, 800)]),

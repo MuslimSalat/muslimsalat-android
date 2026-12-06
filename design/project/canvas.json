@@ -148,6 +148,18 @@
    "w": 412,
    "h": 892
   },
+  "MethodChosen.dc.html": {
+   "x": 2952,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
+  "LocationTravel.dc.html": {
+   "x": 3444,
+   "y": 6536,
+   "w": 412,
+   "h": 892
+  },
   "StateOffline.dc.html": {
    "x": 0,
    "y": 7808,
@@ -287,6 +299,8 @@
   "AlertSheet.dc.html",
   "RamadanSettings.dc.html",
   "DisplaySettings.dc.html",
+  "MethodChosen.dc.html",
+  "LocationTravel.dc.html",
   "StateOffline.dc.html",
   "StatePermissions.dc.html",
   "StateError.dc.html",
@@ -348,7 +362,7 @@
    "y": 6286,
    "text": "Settings",
    "kind": "title1",
-   "maxW": 2872
+   "maxW": 3856
   },
   "t6": {
    "x": 0,
