@@ -28,3 +28,7 @@ Phones, tablets and Chromebooks. Follows `../SPEC.md`.
 - Method and Asr default to "Automatic". Home and Settings show "Times: <prayer_method_name>".
 - Automatic location: GPS `lat,lng` to 4 decimals; refetch after about 5 km or a new city.
 - Without background location, Android can only notice a move while the app is in use (decision 6).
+
+## When the design is approved (SPEC sections 6 and 8)
+- Add an "## Approved design" section here: date, canvas link, approved feature list, each decision with the user's answer, and the mockups exported as checked PNGs in `docs/design/`, shown in this README. Add a dated entry for any later re-approval.
+- No Donate button in the Google Play app and none in the mockups. Settings > About gets a Donate row behind a `DONATE_ENABLED` flag, off by default.
