@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Alfajiri</string>
+    <string name="prayer_sunrise">Macheo</string>
+    <string name="prayer_dhuhr">Adhuhuri</string>
+    <string name="prayer_asr">Alasiri</string>
+    <string name="prayer_maghrib">Magharibi</string>
+    <string name="prayer_jumuah">Ijumaa</string>
+    <string name="suhoor">Daku</string>
+    <string name="iftar">Futari</string>
+    <string name="hijri_3">Rabiul Awwal</string>
+    <string name="hijri_4">Rabiul Thani</string>
+    <string name="hijri_5">Jumadal Ula</string>
+    <string name="hijri_6">Jumadal Akhira</string>
+    <string name="hijri_8">Shaaban</string>
+    <string name="hijri_9">Ramadhani</string>
+    <string name="hijri_11">Dhul Qaada</string>
+    <string name="hijri_12">Dhul Hijja</string>
+    <string name="today">Leo</string>
+    <string name="qibla">Kibla</string>
+    <string name="action_qibla">Kibla</string>
+    <string name="next_prayer">Swala inayofuata</string>
+    <string name="widget_next">Swala inayofuata</string>
+    <string name="next_in">%1$s baada ya</string>
+    <string name="at_time">saa %1$s</string>
+    <string name="facing_qibla">Umeelekea kibla</string>
+    <string name="turn_right">Geuka kulia %1$d°</string>
+    <string name="turn_left">Geuka kushoto %1$d°</string>
+    <string name="hold_flat">Shikilia simu kwa usawa ili isome vizuri.</string>
+    <string name="compass_low_text">Dira haina uhakika. Zungusha simu kwa umbo la 8, mbali na chuma na sumaku.</string>
+    <string name="degrees_from_north">%1$d° kutoka kaskazini</string>
+    <string name="km_to_makkah">km %1$s hadi Makka</string>
+    <string name="qibla_from">Kibla kutoka %1$s</string>
+    <string name="no_compass">Tafuta kaskazini, kisha geuka %1$d° kwa mwendo wa saa.</string>
+    <string name="not_found_title">Hatukupata «%1$s»</string>
+    <string name="language">Lugha</string>
+    <string name="search">Tafuta</string>
+    <string name="city">Jiji</string>
+    <string name="search_city">Tafuta jiji</string>
+    <string name="use_my_location">Tumia mahali nilipo</string>
+    <string name="finding_you">Tunatafuta mahali ulipo…</string>
+    <string name="location">Mahali</string>
+    <string name="light">Angavu</string>
+    <string name="dark">Giza</string>
+    <string name="done">Imemaliza</string>
+    <string name="change">Badili</string>
+    <string name="credits">Data na shukrani</string>
+</resources>

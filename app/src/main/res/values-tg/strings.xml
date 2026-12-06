@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Бомдод</string>
+    <string name="prayer_sunrise">Тулӯи офтоб</string>
+    <string name="prayer_dhuhr">Пешин</string>
+    <string name="prayer_asr">Аср</string>
+    <string name="prayer_maghrib">Шом</string>
+    <string name="prayer_isha">Хуфтан</string>
+    <string name="prayer_jumuah">Ҷумъа</string>
+    <string name="suhoor">Саҳарӣ</string>
+    <string name="iftar">Ифтор</string>
+    <string name="hijri_1">Муҳаррам</string>
+    <string name="hijri_2">Сафар</string>
+    <string name="hijri_3">Рабеулаввал</string>
+    <string name="hijri_4">Рабеулохир</string>
+    <string name="hijri_5">Ҷумодиулаввал</string>
+    <string name="hijri_6">Ҷумодиулохир</string>
+    <string name="hijri_7">Раҷаб</string>
+    <string name="hijri_8">Шаъбон</string>
+    <string name="hijri_9">Рамазон</string>
+    <string name="hijri_10">Шаввол</string>
+    <string name="hijri_11">Зулқаъда</string>
+    <string name="hijri_12">Зулҳиҷҷа</string>
+    <string name="asr_hanafi">Ҳанафӣ</string>
+    <string name="today">Имрӯз</string>
+    <string name="qibla">Қибла</string>
+    <string name="action_qibla">Қибла</string>
+    <string name="next_prayer">Намози оянда</string>
+    <string name="widget_next">Намози оянда</string>
+    <string name="next_in">%1$s пас аз</string>
+    <string name="at_time">соати %1$s</string>
+    <string name="facing_qibla">Шумо рӯ ба қибла ҳастед</string>
+    <string name="turn_right">Ба рост %1$d° гардед</string>
+    <string name="turn_left">Ба чап %1$d° гардед</string>
+    <string name="hold_flat">Барои нишондоди дуруст телефонро ҳамвор нигоҳ доред.</string>
+    <string name="compass_low_text">Қутбнамо мутмаин нест. Телефонро дур аз металл ва оҳанрабо бо шакли 8 ҳаракат диҳед.</string>
+    <string name="degrees_from_north">%1$d° аз шимол</string>
+    <string name="km_to_makkah">%1$s км то Макка</string>
+    <string name="qibla_from">Қибла аз %1$s</string>
+    <string name="no_compass">Шимолро ёбед, пас ба самти ақрабаки соат %1$d° гардед.</string>
+    <string name="not_found_title">«%1$s» ёфт нашуд</string>
+    <string name="language">Забон</string>
+    <string name="search">Ҷустуҷӯ</string>
+    <string name="city">Шаҳр</string>
+    <string name="search_city">Ҷустуҷӯи шаҳр</string>
+    <string name="use_my_location">Истифодаи ҷойи ман</string>
+    <string name="finding_you">Ҷойи шумо ҷуста мешавад…</string>
+    <string name="location">Ҷой</string>
+    <string name="light">Равшан</string>
+    <string name="dark">Торик</string>
+    <string name="done">Тайёр</string>
+    <string name="change">Иваз</string>
+    <string name="credits">Маълумот ва сипос</string>
+</resources>

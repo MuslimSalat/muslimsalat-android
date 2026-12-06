@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">ፈጅር</string>
+    <string name="prayer_sunrise">ፀሐይ መውጫ</string>
+    <string name="prayer_dhuhr">ዙህር</string>
+    <string name="prayer_asr">ዐስር</string>
+    <string name="prayer_maghrib">መግሪብ</string>
+    <string name="prayer_isha">ዒሻ</string>
+    <string name="prayer_jumuah">ጁሙዓ</string>
+    <string name="suhoor">ስሑር</string>
+    <string name="iftar">ኢፍጣር</string>
+    <string name="hijri_1">ሙሐረም</string>
+    <string name="hijri_2">ሰፈር</string>
+    <string name="hijri_3">ረቢዑል አወል</string>
+    <string name="hijri_4">ረቢዑ ሳኒ</string>
+    <string name="hijri_5">ጁማደል ኡላ</string>
+    <string name="hijri_6">ጁማደ ሳኒያ</string>
+    <string name="hijri_7">ረጀብ</string>
+    <string name="hijri_8">ሻዕባን</string>
+    <string name="hijri_9">ረመዳን</string>
+    <string name="hijri_10">ሸዋል</string>
+    <string name="hijri_11">ዙል ቀዕዳ</string>
+    <string name="hijri_12">ዙል ሒጃ</string>
+    <string name="asr_hanafi">ሐነፊ</string>
+    <string name="today">ዛሬ</string>
+    <string name="qibla">ቂብላ</string>
+    <string name="action_qibla">ቂብላ</string>
+    <string name="next_prayer">ቀጣዩ ሶላት</string>
+    <string name="widget_next">ቀጣዩ ሶላት</string>
+    <string name="next_in">%1$s ሊገባ</string>
+    <string name="at_time">በ%1$s</string>
+    <string name="facing_qibla">ወደ ቂብላ ተቀጣጭተዋል</string>
+    <string name="turn_right">ወደ ቀኝ %1$d° ይዙሩ</string>
+    <string name="turn_left">ወደ ግራ %1$d° ይዙሩ</string>
+    <string name="hold_flat">ለትክክለኛ ንባብ ስልኩን ጠፍጣፋ አድርገው ይያዙ።</string>
+    <string name="compass_low_text">ኮምፓሱ እርግጠኛ አይደለም። ከብረትና ማግኔት ርቀው ስልኩን በ8 ቅርጽ ያንቀሳቅሱ።</string>
+    <string name="degrees_from_north">ከሰሜን %1$d°</string>
+    <string name="km_to_makkah">ወደ መካ %1$s ኪ.ሜ</string>
+    <string name="qibla_from">ቂብላ ከ%1$s</string>
+    <string name="no_compass">ሰሜንን ያግኙ፣ ከዚያ በሰዓት አቅጣጫ %1$d° ይዙሩ።</string>
+    <string name="not_found_title">«%1$s»ን ማግኘት አልቻልንም</string>
+    <string name="language">ቋንቋ</string>
+    <string name="search">ፈልግ</string>
+    <string name="city">ከተማ</string>
+    <string name="search_city">ከተማ ይፈልጉ</string>
+    <string name="use_my_location">ያለሁበትን ቦታ ተጠቀም</string>
+    <string name="finding_you">ያሉበትን በመፈለግ ላይ…</string>
+    <string name="location">ቦታ</string>
+    <string name="light">ብርሃን</string>
+    <string name="dark">ጨለማ</string>
+    <string name="done">ተጠናቋል</string>
+    <string name="change">ቀይር</string>
+    <string name="credits">መረጃ እና ምስጋና</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">İmsak</string>
+    <string name="prayer_sunrise">Güneş</string>
+    <string name="prayer_dhuhr">Öğle</string>
+    <string name="prayer_asr">İkindi</string>
+    <string name="prayer_maghrib">Akşam</string>
+    <string name="prayer_isha">Yatsı</string>
+    <string name="prayer_jumuah">Cuma</string>
+    <string name="suhoor">Sahur</string>
+    <string name="iftar">İftar</string>
+    <string name="hijri_1">Muharrem</string>
+    <string name="hijri_2">Safer</string>
+    <string name="hijri_3">Rebiülevvel</string>
+    <string name="hijri_4">Rebiülahir</string>
+    <string name="hijri_5">Cemaziyelevvel</string>
+    <string name="hijri_6">Cemaziyelahir</string>
+    <string name="hijri_7">Recep</string>
+    <string name="hijri_8">Şaban</string>
+    <string name="hijri_9">Ramazan</string>
+    <string name="hijri_10">Şevval</string>
+    <string name="hijri_11">Zilkade</string>
+    <string name="hijri_12">Zilhicce</string>
+    <string name="asr_hanafi">Hanefi</string>
+    <string name="today">Bugün</string>
+    <string name="qibla">Kıble</string>
+    <string name="action_qibla">Kıble</string>
+    <string name="next_prayer">Sıradaki vakit</string>
+    <string name="widget_next">Sıradaki vakit</string>
+    <string name="next_in">%1$s vaktine</string>
+    <string name="at_time">saat %1$s</string>
+    <string name="facing_qibla">Kıbleye dönüksünüz</string>
+    <string name="turn_right">%1$d° sağa dönün</string>
+    <string name="turn_left">%1$d° sola dönün</string>
+    <string name="hold_flat">Doğru okuma için telefonu düz tutun.</string>
+    <string name="compass_low_text">Pusula emin değil. Telefonu metal ve mıknatıstan uzakta 8 çizerek hareket ettirin.</string>
+    <string name="degrees_from_north">Kuzeyden %1$d°</string>
+    <string name="km_to_makkah">Mekke\'ye %1$s km</string>
+    <string name="qibla_from">%1$s için kıble</string>
+    <string name="no_compass">Kuzeyi bulun, sonra saat yönünde %1$d° dönün.</string>
+    <string name="not_found_title">«%1$s» bulunamadı</string>
+    <string name="language">Dil</string>
+    <string name="search">Ara</string>
+    <string name="city">Şehir</string>
+    <string name="search_city">Şehir ara</string>
+    <string name="use_my_location">Konumumu kullan</string>
+    <string name="finding_you">Konumunuz bulunuyor…</string>
+    <string name="location">Konum</string>
+    <string name="light">Açık</string>
+    <string name="dark">Koyu</string>
+    <string name="done">Tamam</string>
+    <string name="change">Değiştir</string>
+    <string name="credits">Veriler ve kaynaklar</string>
+</resources>

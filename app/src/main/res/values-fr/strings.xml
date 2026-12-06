@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_sunrise">Lever du soleil</string>
+    <string name="prayer_isha">Icha</string>
+    <string name="prayer_jumuah">Joumoua</string>
+    <string name="suhoor">Sahour</string>
+    <string name="hijri_1">Mouharram</string>
+    <string name="hijri_3">Rabi al-awwal</string>
+    <string name="hijri_4">Rabi al-thani</string>
+    <string name="hijri_5">Joumada al-oula</string>
+    <string name="hijri_6">Joumada al-thania</string>
+    <string name="hijri_8">Chaabane</string>
+    <string name="hijri_10">Chawwal</string>
+    <string name="hijri_11">Dhou al-qi\'da</string>
+    <string name="hijri_12">Dhou al-hijja</string>
+    <string name="asr_hanafi">hanafite</string>
+    <string name="today">Aujourd\'hui</string>
+    <string name="next_prayer">Prochaine prière</string>
+    <string name="widget_next">Prochaine prière</string>
+    <string name="next_in">%1$s dans</string>
+    <string name="at_time">à %1$s</string>
+    <string name="facing_qibla">Vous faites face à la qibla</string>
+    <string name="turn_right">Tournez à droite de %1$d°</string>
+    <string name="turn_left">Tournez à gauche de %1$d°</string>
+    <string name="hold_flat">Tenez le téléphone à plat pour une mesure juste.</string>
+    <string name="compass_low_text">Boussole peu fiable. Dessinez un 8 avec le téléphone, loin du métal et des aimants.</string>
+    <string name="degrees_from_north">%1$d° depuis le nord</string>
+    <string name="km_to_makkah">%1$s km jusqu\'à La Mecque</string>
+    <string name="qibla_from">Qibla depuis %1$s</string>
+    <string name="no_compass">Trouvez le nord, puis tournez de %1$d° dans le sens horaire.</string>
+    <string name="not_found_title">« %1$s » introuvable</string>
+    <string name="language">Langue</string>
+    <string name="search">Chercher</string>
+    <string name="city">Ville</string>
+    <string name="search_city">Chercher une ville</string>
+    <string name="use_my_location">Utiliser ma position</string>
+    <string name="finding_you">Localisation en cours…</string>
+    <string name="location">Lieu</string>
+    <string name="light">Clair</string>
+    <string name="dark">Sombre</string>
+    <string name="done">Terminé</string>
+    <string name="change">Modifier</string>
+    <string name="credits">Données et crédits</string>
+</resources>

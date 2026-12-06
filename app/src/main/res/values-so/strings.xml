@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Subax</string>
+    <string name="prayer_sunrise">Qorrax-soo-bax</string>
+    <string name="prayer_dhuhr">Duhur</string>
+    <string name="prayer_asr">Casar</string>
+    <string name="prayer_maghrib">Maqrib</string>
+    <string name="prayer_isha">Cisho</string>
+    <string name="prayer_jumuah">Jimce</string>
+    <string name="suhoor">Suxuur</string>
+    <string name="iftar">Afur</string>
+    <string name="hijri_1">Muxarram</string>
+    <string name="hijri_3">Rabiicul Awal</string>
+    <string name="hijri_4">Rabiicul Aakhir</string>
+    <string name="hijri_5">Jumaadal Uulaa</string>
+    <string name="hijri_6">Jumaadal Aakhira</string>
+    <string name="hijri_8">Shacbaan</string>
+    <string name="hijri_9">Ramadaan</string>
+    <string name="hijri_10">Shawaal</string>
+    <string name="hijri_11">Dul Qacda</string>
+    <string name="hijri_12">Dul Xijja</string>
+    <string name="asr_hanafi">Xanafi</string>
+    <string name="today">Maanta</string>
+    <string name="qibla">Qiblo</string>
+    <string name="action_qibla">Qiblo</string>
+    <string name="next_prayer">Salaadda xigta</string>
+    <string name="widget_next">Salaadda xigta</string>
+    <string name="next_in">%1$s kadib</string>
+    <string name="at_time">saacadda %1$s</string>
+    <string name="facing_qibla">Qiblada ayaad u jeeddaa</string>
+    <string name="turn_right">Midig u leexo %1$d°</string>
+    <string name="turn_left">Bidix u leexo %1$d°</string>
+    <string name="hold_flat">Taleefanka si fidsan u hay si akhris sax ah u hesho.</string>
+    <string name="compass_low_text">Jiheeyuhu ma hubo. Taleefanka u dhaqaaji qaab 8, kana fogee bir iyo birlab.</string>
+    <string name="degrees_from_north">%1$d° ka bilaabo waqooyi</string>
+    <string name="km_to_makkah">%1$s km ilaa Makka</string>
+    <string name="qibla_from">Qiblada %1$s</string>
+    <string name="no_compass">Hel waqooyi, kadibna %1$d° u leexo dhanka saacadda.</string>
+    <string name="not_found_title">«%1$s» lama helin</string>
+    <string name="language">Luqad</string>
+    <string name="search">Raadi</string>
+    <string name="city">Magaalo</string>
+    <string name="search_city">Raadi magaalo</string>
+    <string name="use_my_location">Isticmaal goobtayda</string>
+    <string name="finding_you">Goobtaada ayaa la raadinayaa…</string>
+    <string name="location">Goobta</string>
+    <string name="light">Iftiin</string>
+    <string name="dark">Mugdi</string>
+    <string name="done">Diyaar</string>
+    <string name="change">Beddel</string>
+    <string name="credits">Xogta iyo mahadnaqa</string>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Subuh</string>
+    <string name="prayer_sunrise">Syuruk</string>
+    <string name="prayer_dhuhr">Zohor</string>
+    <string name="prayer_asr">Asar</string>
+    <string name="prayer_isha">Isyak</string>
+    <string name="prayer_jumuah">Jumaat</string>
+    <string name="suhoor">Sahur</string>
+    <string name="iftar">Berbuka</string>
+    <string name="hijri_1">Muharam</string>
+    <string name="hijri_3">Rabiulawal</string>
+    <string name="hijri_4">Rabiulakhir</string>
+    <string name="hijri_5">Jamadilawal</string>
+    <string name="hijri_6">Jamadilakhir</string>
+    <string name="hijri_7">Rejab</string>
+    <string name="hijri_8">Syaaban</string>
+    <string name="hijri_10">Syawal</string>
+    <string name="hijri_11">Zulkaedah</string>
+    <string name="hijri_12">Zulhijah</string>
+    <string name="today">Hari ini</string>
+    <string name="qibla">Kiblat</string>
+    <string name="action_qibla">Kiblat</string>
+    <string name="next_prayer">Solat seterusnya</string>
+    <string name="widget_next">Solat seterusnya</string>
+    <string name="next_in">%1$s dalam</string>
+    <string name="at_time">pada %1$s</string>
+    <string name="facing_qibla">Anda menghadap kiblat</string>
+    <string name="turn_right">Pusing ke kanan %1$d°</string>
+    <string name="turn_left">Pusing ke kiri %1$d°</string>
+    <string name="hold_flat">Pegang telefon rata untuk bacaan betul.</string>
+    <string name="compass_low_text">Kompas kurang pasti. Gerakkan telefon membentuk angka 8, jauh daripada logam dan magnet.</string>
+    <string name="degrees_from_north">%1$d° dari utara</string>
+    <string name="km_to_makkah">%1$s km ke Makkah</string>
+    <string name="qibla_from">Kiblat dari %1$s</string>
+    <string name="no_compass">Cari utara, kemudian pusing %1$d° ikut jam.</string>
+    <string name="not_found_title">«%1$s» tidak ditemui</string>
+    <string name="language">Bahasa</string>
+    <string name="search">Cari</string>
+    <string name="city">Bandar</string>
+    <string name="search_city">Cari bandar</string>
+    <string name="use_my_location">Guna lokasi saya</string>
+    <string name="finding_you">Mencari lokasi anda…</string>
+    <string name="location">Lokasi</string>
+    <string name="light">Cerah</string>
+    <string name="dark">Gelap</string>
+    <string name="done">Selesai</string>
+    <string name="change">Tukar</string>
+    <string name="credits">Data &amp; kredit</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Bomdod</string>
+    <string name="prayer_sunrise">Quyosh chiqishi</string>
+    <string name="prayer_dhuhr">Peshin</string>
+    <string name="prayer_maghrib">Shom</string>
+    <string name="prayer_isha">Xufton</string>
+    <string name="prayer_jumuah">Juma</string>
+    <string name="suhoor">Saharlik</string>
+    <string name="iftar">Iftorlik</string>
+    <string name="hijri_3">Rabiʼul avval</string>
+    <string name="hijri_4">Rabiʼus soniy</string>
+    <string name="hijri_5">Jumodul avval</string>
+    <string name="hijri_6">Jumodus soniy</string>
+    <string name="hijri_8">Shaʼbon</string>
+    <string name="hijri_9">Ramazon</string>
+    <string name="hijri_10">Shavvol</string>
+    <string name="hijri_11">Zulqaʼda</string>
+    <string name="hijri_12">Zulhijja</string>
+    <string name="hijri_date">%1$d-%2$s %3$d</string>
+    <string name="asr_hanafi">Hanafiy</string>
+    <string name="today">Bugun</string>
+    <string name="next_prayer">Keyingi namoz</string>
+    <string name="widget_next">Keyingi namoz</string>
+    <string name="next_in">%1$s qoldi</string>
+    <string name="at_time">soat %1$s</string>
+    <string name="facing_qibla">Siz qiblaga yuzlangansiz</string>
+    <string name="turn_right">Oʻngga %1$d° buriling</string>
+    <string name="turn_left">Chapga %1$d° buriling</string>
+    <string name="hold_flat">Toʻgʻri oʻqish uchun telefonni yassi tuting.</string>
+    <string name="compass_low_text">Kompas ishonchsiz. Telefonni metall va magnitdan uzoqda 8 shaklida harakatlantiring.</string>
+    <string name="degrees_from_north">Shimoldan %1$d°</string>
+    <string name="km_to_makkah">Makkagacha %1$s km</string>
+    <string name="qibla_from">%1$sdan qibla</string>
+    <string name="no_compass">Shimolni toping, soʻng soat mili boʻyicha %1$d° buriling.</string>
+    <string name="not_found_title">«%1$s» topilmadi</string>
+    <string name="language">Til</string>
+    <string name="search">Qidirish</string>
+    <string name="city">Shahar</string>
+    <string name="search_city">Shahar qidirish</string>
+    <string name="use_my_location">Joylashuvimdan foydalanish</string>
+    <string name="finding_you">Joyingiz aniqlanmoqda…</string>
+    <string name="location">Joy</string>
+    <string name="light">Yorugʻ</string>
+    <string name="dark">Qorongʻi</string>
+    <string name="done">Tayyor</string>
+    <string name="change">Oʻzgartirish</string>
+    <string name="credits">Maʼlumot va minnatdorlik</string>
+</resources>

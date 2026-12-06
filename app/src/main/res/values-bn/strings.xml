@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">ফজর</string>
+    <string name="prayer_sunrise">সূর্যোদয়</string>
+    <string name="prayer_dhuhr">যোহর</string>
+    <string name="prayer_asr">আসর</string>
+    <string name="prayer_maghrib">মাগরিব</string>
+    <string name="prayer_isha">ইশা</string>
+    <string name="prayer_jumuah">জুমা</string>
+    <string name="suhoor">সাহরি</string>
+    <string name="iftar">ইফতার</string>
+    <string name="hijri_1">মুহাররম</string>
+    <string name="hijri_2">সফর</string>
+    <string name="hijri_3">রবিউল আউয়াল</string>
+    <string name="hijri_4">রবিউস সানি</string>
+    <string name="hijri_5">জমাদিউল আউয়াল</string>
+    <string name="hijri_6">জমাদিউস সানি</string>
+    <string name="hijri_7">রজব</string>
+    <string name="hijri_8">শাবান</string>
+    <string name="hijri_9">রমজান</string>
+    <string name="hijri_10">শাওয়াল</string>
+    <string name="hijri_11">জিলকদ</string>
+    <string name="hijri_12">জিলহজ</string>
+    <string name="asr_hanafi">হানাফি</string>
+    <string name="today">আজ</string>
+    <string name="qibla">কিবলা</string>
+    <string name="action_qibla">কিবলা</string>
+    <string name="next_prayer">পরবর্তী নামাজ</string>
+    <string name="widget_next">পরবর্তী নামাজ</string>
+    <string name="next_in">%1$s বাকি</string>
+    <string name="at_time">সময় %1$s</string>
+    <string name="facing_qibla">আপনি কিবলামুখী</string>
+    <string name="turn_right">ডানে ঘুরুন %1$d°</string>
+    <string name="turn_left">বামে ঘুরুন %1$d°</string>
+    <string name="hold_flat">সঠিক পাঠের জন্য ফোন সমতল রাখুন।</string>
+    <string name="compass_low_text">কম্পাস অনিশ্চিত। ধাতু ও চুম্বক থেকে দূরে ফোনটি ৮-এর আকারে ঘোরান।</string>
+    <string name="degrees_from_north">উত্তর থেকে %1$d°</string>
+    <string name="km_to_makkah">মক্কা %1$s কিমি</string>
+    <string name="qibla_from">%1$s থেকে কিবলা</string>
+    <string name="no_compass">উত্তর দিক বের করে ঘড়ির কাঁটার দিকে %1$d° ঘুরুন।</string>
+    <string name="not_found_title">«%1$s» পাওয়া যায়নি</string>
+    <string name="language">ভাষা</string>
+    <string name="search">খুঁজুন</string>
+    <string name="city">শহর</string>
+    <string name="search_city">শহর খুঁজুন</string>
+    <string name="use_my_location">আমার অবস্থান ব্যবহার করুন</string>
+    <string name="finding_you">আপনার অবস্থান খোঁজা হচ্ছে…</string>
+    <string name="location">অবস্থান</string>
+    <string name="light">হালকা</string>
+    <string name="dark">গাঢ়</string>
+    <string name="done">হয়ে গেছে</string>
+    <string name="change">বদলান</string>
+    <string name="credits">তথ্য ও কৃতজ্ঞতা</string>
+</resources>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Àsùbá</string>
+    <string name="prayer_sunrise">Ìlà oòrùn</string>
+    <string name="prayer_dhuhr">Àìlá</string>
+    <string name="prayer_asr">Àsárì</string>
+    <string name="prayer_maghrib">Mọ̀gárìbì</string>
+    <string name="prayer_isha">Ìṣáì</string>
+    <string name="prayer_jumuah">Jímọ̀h</string>
+    <string name="suhoor">Sààrì</string>
+    <string name="iftar">Ìṣínu</string>
+    <string name="hijri_3">Rabiul Awwal</string>
+    <string name="hijri_4">Rabiul Thani</string>
+    <string name="hijri_5">Jumada Ula</string>
+    <string name="hijri_6">Jumada Thani</string>
+    <string name="hijri_8">Sha\'aban</string>
+    <string name="hijri_11">Dhul Qa\'dah</string>
+    <string name="today">Òní</string>
+    <string name="next_prayer">Ìrun tó kàn</string>
+    <string name="widget_next">Ìrun tó kàn</string>
+    <string name="next_in">%1$s ní</string>
+    <string name="at_time">ní %1$s</string>
+    <string name="facing_qibla">O kọjú sí qibla</string>
+    <string name="turn_right">Yí sí ọ̀tún %1$d°</string>
+    <string name="turn_left">Yí sí òsì %1$d°</string>
+    <string name="hold_flat">Di fóònù mú pẹrẹsẹ fún kíkà tó péye.</string>
+    <string name="compass_low_text">Kọ́mpáàsì kò dá lójú. Yí fóònù ní ìrísí 8, jìnnà sí irin àti mágínẹ́ẹ̀tì.</string>
+    <string name="degrees_from_north">%1$d° láti àríwá</string>
+    <string name="km_to_makkah">km %1$s sí Mẹ́kà</string>
+    <string name="qibla_from">Qibla láti %1$s</string>
+    <string name="no_compass">Wá àríwá, kí o sì yí %1$d° ní ọ̀nà aago.</string>
+    <string name="not_found_title">A kò rí «%1$s»</string>
+    <string name="language">Èdè</string>
+    <string name="search">Wá</string>
+    <string name="city">Ìlú</string>
+    <string name="search_city">Wá ìlú</string>
+    <string name="use_my_location">Lo ibi tí mo wà</string>
+    <string name="finding_you">A ń wá ibi tí o wà…</string>
+    <string name="location">Ibi</string>
+    <string name="light">Funfun</string>
+    <string name="dark">Dúdú</string>
+    <string name="done">Ó ti parí</string>
+    <string name="change">Yí padà</string>
+    <string name="credits">Dátà àti ọpẹ́</string>
+</resources>

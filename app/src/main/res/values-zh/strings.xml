@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">晨礼</string>
+    <string name="prayer_sunrise">日出</string>
+    <string name="prayer_dhuhr">晌礼</string>
+    <string name="prayer_asr">晡礼</string>
+    <string name="prayer_maghrib">昏礼</string>
+    <string name="prayer_isha">宵礼</string>
+    <string name="prayer_jumuah">主麻</string>
+    <string name="suhoor">封斋饭</string>
+    <string name="iftar">开斋</string>
+    <string name="hijri_1">穆哈兰姆月</string>
+    <string name="hijri_2">色法尔月</string>
+    <string name="hijri_3">赖比尔·敖外鲁月</string>
+    <string name="hijri_4">赖比尔·阿色尼月</string>
+    <string name="hijri_5">主马达·敖外鲁月</string>
+    <string name="hijri_6">主马达·阿色尼月</string>
+    <string name="hijri_7">赖哲卜月</string>
+    <string name="hijri_8">舍尔邦月</string>
+    <string name="hijri_9">莱麦丹月</string>
+    <string name="hijri_10">闪瓦鲁月</string>
+    <string name="hijri_11">都尔喀尔德月</string>
+    <string name="hijri_12">都尔黑哲月</string>
+    <string name="hijri_date">伊历%3$d年%2$s%1$d日</string>
+    <string name="asr_hanafi">哈乃斐派</string>
+    <string name="today">今天</string>
+    <string name="qibla">朝向</string>
+    <string name="action_qibla">朝向</string>
+    <string name="next_prayer">下一次礼拜</string>
+    <string name="widget_next">下一次礼拜</string>
+    <string name="next_in">距%1$s</string>
+    <string name="at_time">%1$s</string>
+    <string name="facing_qibla">您正面向朝向</string>
+    <string name="turn_right">向右转 %1$d°</string>
+    <string name="turn_left">向左转 %1$d°</string>
+    <string name="hold_flat">请水平握持手机以获得准确读数。</string>
+    <string name="compass_low_text">罗盘不稳定。请远离金属和磁铁，拿手机画 8 字。</string>
+    <string name="degrees_from_north">北偏 %1$d°</string>
+    <string name="km_to_makkah">距麦加 %1$s 公里</string>
+    <string name="qibla_from">%1$s的朝向</string>
+    <string name="no_compass">先找到北方，再顺时针转 %1$d°。</string>
+    <string name="not_found_title">找不到“%1$s”</string>
+    <string name="language">语言</string>
+    <string name="search">搜索</string>
+    <string name="city">城市</string>
+    <string name="search_city">搜索城市</string>
+    <string name="use_my_location">使用我的位置</string>
+    <string name="finding_you">正在定位…</string>
+    <string name="location">地点</string>
+    <string name="light">浅色</string>
+    <string name="dark">深色</string>
+    <string name="done">完成</string>
+    <string name="change">更改</string>
+    <string name="credits">数据与鸣谢</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_sunrise">Pagsikat ng araw</string>
+    <string name="prayer_jumuah">Jumu\'ah</string>
+    <string name="hijri_8">Sha\'ban</string>
+    <string name="hijri_11">Dhu al-Qi\'dah</string>
+    <string name="hijri_12">Dhu al-Hijjah</string>
+    <string name="today">Ngayong araw</string>
+    <string name="next_prayer">Susunod na salah</string>
+    <string name="widget_next">Susunod na salah</string>
+    <string name="next_in">%1$s sa loob ng</string>
+    <string name="at_time">sa %1$s</string>
+    <string name="facing_qibla">Nakaharap ka sa qibla</string>
+    <string name="turn_right">Umikot pakanan %1$d°</string>
+    <string name="turn_left">Umikot pakaliwa %1$d°</string>
+    <string name="hold_flat">Hawakan nang patag ang telepono para sa tamang basa.</string>
+    <string name="compass_low_text">Hindi tiyak ang kompas. Igalaw ang telepono nang pa-8, malayo sa metal at magnet.</string>
+    <string name="degrees_from_north">%1$d° mula hilaga</string>
+    <string name="km_to_makkah">%1$s km sa Makkah</string>
+    <string name="qibla_from">Qibla mula %1$s</string>
+    <string name="no_compass">Hanapin ang hilaga, saka umikot nang %1$d° pakanan.</string>
+    <string name="not_found_title">Hindi namin nakita ang «%1$s»</string>
+    <string name="language">Wika</string>
+    <string name="search">Hanapin</string>
+    <string name="city">Lungsod</string>
+    <string name="search_city">Maghanap ng lungsod</string>
+    <string name="use_my_location">Gamitin ang lokasyon ko</string>
+    <string name="finding_you">Hinahanap ang iyong lokasyon…</string>
+    <string name="location">Lokasyon</string>
+    <string name="light">Maliwanag</string>
+    <string name="dark">Madilim</string>
+    <string name="done">Tapos na</string>
+    <string name="change">Palitan</string>
+    <string name="credits">Data at pasasalamat</string>
+</resources>

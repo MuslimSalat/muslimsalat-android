@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Asuba</string>
+    <string name="prayer_sunrise">Fitowar rana</string>
+    <string name="prayer_dhuhr">Azahar</string>
+    <string name="prayer_asr">La\'asar</string>
+    <string name="prayer_maghrib">Magariba</string>
+    <string name="prayer_jumuah">Juma\'a</string>
+    <string name="suhoor">Sahur</string>
+    <string name="iftar">Buɗa baki</string>
+    <string name="hijri_3">Rabi\'ul Awwal</string>
+    <string name="hijri_4">Rabi\'us Sani</string>
+    <string name="hijri_5">Jumada Ula</string>
+    <string name="hijri_6">Jumada Sani</string>
+    <string name="hijri_8">Sha\'aban</string>
+    <string name="hijri_11">Zul Ƙida</string>
+    <string name="hijri_12">Zul Hajji</string>
+    <string name="today">Yau</string>
+    <string name="qibla">Alƙibla</string>
+    <string name="action_qibla">Alƙibla</string>
+    <string name="next_prayer">Salla ta gaba</string>
+    <string name="widget_next">Salla ta gaba</string>
+    <string name="next_in">%1$s nan da</string>
+    <string name="at_time">da %1$s</string>
+    <string name="facing_qibla">Kana fuskantar alƙibla</string>
+    <string name="turn_right">Juya dama %1$d°</string>
+    <string name="turn_left">Juya hagu %1$d°</string>
+    <string name="hold_flat">Riƙe waya a kwance don karatu daidai.</string>
+    <string name="compass_low_text">Kamfas bai tabbata ba. Juya waya a siffar 8, nesa da ƙarfe da maganaɗisu.</string>
+    <string name="degrees_from_north">%1$d° daga arewa</string>
+    <string name="km_to_makkah">km %1$s zuwa Makka</string>
+    <string name="qibla_from">Alƙibla daga %1$s</string>
+    <string name="no_compass">Nemo arewa, sannan ka juya %1$d° ta hannun agogo.</string>
+    <string name="not_found_title">Ba mu sami «%1$s» ba</string>
+    <string name="language">Harshe</string>
+    <string name="search">Nema</string>
+    <string name="city">Birni</string>
+    <string name="search_city">Nemi birni</string>
+    <string name="use_my_location">Yi amfani da wurina</string>
+    <string name="finding_you">Ana nemo wurinka…</string>
+    <string name="location">Wuri</string>
+    <string name="light">Haske</string>
+    <string name="dark">Duhu</string>
+    <string name="done">An gama</string>
+    <string name="change">Sauya</string>
+    <string name="credits">Bayanai da godiya</string>
+</resources>

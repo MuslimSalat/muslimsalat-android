@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Sabahu</string>
+    <string name="prayer_sunrise">Lindja e diellit</string>
+    <string name="prayer_dhuhr">Dreka</string>
+    <string name="prayer_asr">Ikindia</string>
+    <string name="prayer_maghrib">Akshami</string>
+    <string name="prayer_isha">Jacia</string>
+    <string name="prayer_jumuah">Xhumaja</string>
+    <string name="suhoor">Syfyri</string>
+    <string name="iftar">Iftari</string>
+    <string name="hijri_1">Muharrem</string>
+    <string name="hijri_2">Safer</string>
+    <string name="hijri_3">Rebiul Evvel</string>
+    <string name="hijri_4">Rebiul Ahir</string>
+    <string name="hijri_5">Xhumadel Ula</string>
+    <string name="hijri_6">Xhumadel Ahire</string>
+    <string name="hijri_7">Rexheb</string>
+    <string name="hijri_9">Ramazan</string>
+    <string name="hijri_10">Shevval</string>
+    <string name="hijri_11">Dhul Kade</string>
+    <string name="hijri_12">Dhul Hixhe</string>
+    <string name="asr_hanafi">Hanefi</string>
+    <string name="today">Sot</string>
+    <string name="qibla">Kibla</string>
+    <string name="action_qibla">Kibla</string>
+    <string name="next_prayer">Namazi i radhës</string>
+    <string name="widget_next">Namazi i radhës</string>
+    <string name="next_in">%1$s pas</string>
+    <string name="at_time">në %1$s</string>
+    <string name="facing_qibla">Jeni të drejtuar nga kibla</string>
+    <string name="turn_right">Kthehuni djathtas %1$d°</string>
+    <string name="turn_left">Kthehuni majtas %1$d°</string>
+    <string name="hold_flat">Mbajeni telefonin rrafsh për lexim të saktë.</string>
+    <string name="compass_low_text">Busulla s\'është e sigurt. Lëvizeni telefonin në formë 8-ie, larg metaleve dhe magneteve.</string>
+    <string name="degrees_from_north">%1$d° nga veriu</string>
+    <string name="km_to_makkah">%1$s km deri në Mekë</string>
+    <string name="qibla_from">Kibla nga %1$s</string>
+    <string name="no_compass">Gjeni veriun, pastaj kthehuni %1$d° në drejtim të akrepave.</string>
+    <string name="not_found_title">Nuk gjetëm «%1$s»</string>
+    <string name="language">Gjuha</string>
+    <string name="search">Kërko</string>
+    <string name="city">Qyteti</string>
+    <string name="search_city">Kërko një qytet</string>
+    <string name="use_my_location">Përdor vendndodhjen time</string>
+    <string name="finding_you">Po ju gjejmë…</string>
+    <string name="location">Vendi</string>
+    <string name="light">E çelët</string>
+    <string name="dark">E errët</string>
+    <string name="done">U krye</string>
+    <string name="change">Ndrysho</string>
+    <string name="credits">Të dhënat dhe falënderimet</string>
+</resources>

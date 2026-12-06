@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">파즈르</string>
+    <string name="prayer_sunrise">일출</string>
+    <string name="prayer_dhuhr">주흐르</string>
+    <string name="prayer_asr">아스르</string>
+    <string name="prayer_maghrib">마그립</string>
+    <string name="prayer_isha">이샤</string>
+    <string name="prayer_jumuah">주무아</string>
+    <string name="suhoor">수후르</string>
+    <string name="iftar">이프타르</string>
+    <string name="hijri_1">무하람월</string>
+    <string name="hijri_2">사파르월</string>
+    <string name="hijri_3">라비 알아우왈월</string>
+    <string name="hijri_4">라비 앗사니월</string>
+    <string name="hijri_5">주마다 알울라월</string>
+    <string name="hijri_6">주마다 알아키라월</string>
+    <string name="hijri_7">라자브월</string>
+    <string name="hijri_8">샤아반월</string>
+    <string name="hijri_9">라마단월</string>
+    <string name="hijri_10">샤왈월</string>
+    <string name="hijri_11">둘카다월</string>
+    <string name="hijri_12">둘힛자월</string>
+    <string name="hijri_date">이슬람력 %3$d년 %2$s %1$d일</string>
+    <string name="asr_hanafi">하나피 학파</string>
+    <string name="today">오늘</string>
+    <string name="qibla">키블라</string>
+    <string name="action_qibla">키블라</string>
+    <string name="next_prayer">다음 예배</string>
+    <string name="widget_next">다음 예배</string>
+    <string name="next_in">%1$s까지</string>
+    <string name="at_time">%1$s</string>
+    <string name="facing_qibla">키블라를 향하고 있습니다</string>
+    <string name="turn_right">오른쪽으로 %1$d°</string>
+    <string name="turn_left">왼쪽으로 %1$d°</string>
+    <string name="hold_flat">정확히 읽으려면 휴대전화를 수평으로 드세요.</string>
+    <string name="compass_low_text">나침반이 불안정합니다. 금속과 자석에서 떨어져 휴대전화를 8자로 움직이세요.</string>
+    <string name="degrees_from_north">북쪽에서 %1$d°</string>
+    <string name="km_to_makkah">메카까지 %1$skm</string>
+    <string name="qibla_from">%1$s의 키블라</string>
+    <string name="no_compass">북쪽을 찾은 뒤 시계 방향으로 %1$d° 돌아서세요.</string>
+    <string name="not_found_title">‘%1$s’을(를) 찾을 수 없습니다</string>
+    <string name="language">언어</string>
+    <string name="search">검색</string>
+    <string name="city">도시</string>
+    <string name="search_city">도시 검색</string>
+    <string name="use_my_location">내 위치 사용</string>
+    <string name="finding_you">위치를 찾는 중…</string>
+    <string name="location">위치</string>
+    <string name="light">밝게</string>
+    <string name="dark">어둡게</string>
+    <string name="done">완료</string>
+    <string name="change">변경</string>
+    <string name="credits">데이터와 출처</string>
+</resources>

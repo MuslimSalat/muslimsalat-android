@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">ஃபஜ்ர்</string>
+    <string name="prayer_sunrise">சூரிய உதயம்</string>
+    <string name="prayer_dhuhr">ளுஹர்</string>
+    <string name="prayer_asr">அஸர்</string>
+    <string name="prayer_maghrib">மஃரிப்</string>
+    <string name="prayer_isha">இஷா</string>
+    <string name="prayer_jumuah">ஜும்ஆ</string>
+    <string name="suhoor">ஸஹர்</string>
+    <string name="iftar">இஃப்தார்</string>
+    <string name="hijri_1">முஹர்ரம்</string>
+    <string name="hijri_2">ஸஃபர்</string>
+    <string name="hijri_3">ரபீஉல் அவ்வல்</string>
+    <string name="hijri_4">ரபீஉல் ஆகிர்</string>
+    <string name="hijri_5">ஜுமாதல் ஊலா</string>
+    <string name="hijri_6">ஜுமாதல் ஆகிர்</string>
+    <string name="hijri_7">ரஜப்</string>
+    <string name="hijri_8">ஷஃபான்</string>
+    <string name="hijri_9">ரமலான்</string>
+    <string name="hijri_10">ஷவ்வால்</string>
+    <string name="hijri_11">துல் கஃதா</string>
+    <string name="hijri_12">துல் ஹஜ்</string>
+    <string name="asr_hanafi">ஹனஃபி</string>
+    <string name="today">இன்று</string>
+    <string name="qibla">கிப்லா</string>
+    <string name="action_qibla">கிப்லா</string>
+    <string name="next_prayer">அடுத்த தொழுகை</string>
+    <string name="widget_next">அடுத்த தொழுகை</string>
+    <string name="next_in">%1$s இன்னும்</string>
+    <string name="at_time">%1$s மணிக்கு</string>
+    <string name="facing_qibla">நீங்கள் கிப்லாவை நோக்கியுள்ளீர்கள்</string>
+    <string name="turn_right">வலப்புறம் %1$d° திரும்புங்கள்</string>
+    <string name="turn_left">இடப்புறம் %1$d° திரும்புங்கள்</string>
+    <string name="hold_flat">சரியான அளவீட்டுக்குக் கைபேசியைத் தட்டையாகப் பிடியுங்கள்.</string>
+    <string name="compass_low_text">திசைகாட்டி உறுதியாக இல்லை. உலோகம், காந்தத்திலிருந்து விலகி 8 வடிவில் கைபேசியை அசையுங்கள்.</string>
+    <string name="degrees_from_north">வடக்கிலிருந்து %1$d°</string>
+    <string name="km_to_makkah">மக்காவுக்கு %1$s கி.மீ.</string>
+    <string name="qibla_from">%1$s இலிருந்து கிப்லா</string>
+    <string name="no_compass">வடக்கைக் கண்டறிந்து, வலஞ்சுழியாக %1$d° திரும்புங்கள்.</string>
+    <string name="not_found_title">«%1$s» கிடைக்கவில்லை</string>
+    <string name="language">மொழி</string>
+    <string name="search">தேடு</string>
+    <string name="city">நகரம்</string>
+    <string name="search_city">நகரத்தைத் தேடு</string>
+    <string name="use_my_location">என் இருப்பிடத்தைப் பயன்படுத்து</string>
+    <string name="finding_you">உங்கள் இடத்தைத் தேடுகிறோம்…</string>
+    <string name="location">இடம்</string>
+    <string name="light">ஒளி</string>
+    <string name="dark">இருள்</string>
+    <string name="done">முடிந்தது</string>
+    <string name="change">மாற்று</string>
+    <string name="credits">தரவும் நன்றியும்</string>
+</resources>

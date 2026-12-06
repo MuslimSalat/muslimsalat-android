@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Fayr</string>
+    <string name="prayer_sunrise">Amanecer</string>
+    <string name="prayer_maghrib">Magrib</string>
+    <string name="prayer_jumuah">Yumu\'a</string>
+    <string name="suhoor">Suhur</string>
+    <string name="hijri_5">Yumada al-Ula</string>
+    <string name="hijri_6">Yumada al-Ájira</string>
+    <string name="hijri_7">Rayab</string>
+    <string name="hijri_8">Sha\'ban</string>
+    <string name="hijri_9">Ramadán</string>
+    <string name="hijri_11">Dhu al-Qada</string>
+    <string name="hijri_12">Dhu al-Hiyya</string>
+    <string name="hijri_date">%1$d de %2$s de %3$d</string>
+    <string name="today">Hoy</string>
+    <string name="qibla">Alquibla</string>
+    <string name="action_qibla">Alquibla</string>
+    <string name="next_prayer">Próxima oración</string>
+    <string name="widget_next">Próxima oración</string>
+    <string name="next_in">%1$s en</string>
+    <string name="at_time">a las %1$s</string>
+    <string name="facing_qibla">Estás mirando hacia la alquibla</string>
+    <string name="turn_right">Gira a la derecha %1$d°</string>
+    <string name="turn_left">Gira a la izquierda %1$d°</string>
+    <string name="hold_flat">Sostén el teléfono en horizontal para una lectura correcta.</string>
+    <string name="compass_low_text">La brújula es insegura. Mueve el teléfono en forma de 8, lejos de metales e imanes.</string>
+    <string name="degrees_from_north">%1$d° desde el norte</string>
+    <string name="km_to_makkah">%1$s km hasta La Meca</string>
+    <string name="qibla_from">Alquibla desde %1$s</string>
+    <string name="no_compass">Busca el norte y gira %1$d° en sentido horario.</string>
+    <string name="not_found_title">No encontramos «%1$s»</string>
+    <string name="language">Idioma</string>
+    <string name="search">Buscar</string>
+    <string name="city">Ciudad</string>
+    <string name="search_city">Buscar una ciudad</string>
+    <string name="use_my_location">Usar mi ubicación</string>
+    <string name="finding_you">Buscando tu ubicación…</string>
+    <string name="location">Ubicación</string>
+    <string name="light">Claro</string>
+    <string name="dark">Oscuro</string>
+    <string name="done">Listo</string>
+    <string name="change">Cambiar</string>
+    <string name="credits">Datos y créditos</string>
+</resources>

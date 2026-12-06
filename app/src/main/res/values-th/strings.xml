@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">ศุบฮิ</string>
+    <string name="prayer_sunrise">ดวงอาทิตย์ขึ้น</string>
+    <string name="prayer_dhuhr">ซุฮริ</string>
+    <string name="prayer_asr">อัศริ</string>
+    <string name="prayer_maghrib">มัฆริบ</string>
+    <string name="prayer_isha">อิชาอ์</string>
+    <string name="prayer_jumuah">ญุมอะฮ์</string>
+    <string name="suhoor">ซะฮูร</string>
+    <string name="iftar">ละศีลอด</string>
+    <string name="hijri_1">มุฮัรรอม</string>
+    <string name="hijri_2">เศาะฟัร</string>
+    <string name="hijri_3">ร่อบีอุลเอาวัล</string>
+    <string name="hijri_4">ร่อบีอุษษานี</string>
+    <string name="hijri_5">ญุมาดัลอูลา</string>
+    <string name="hijri_6">ญุมาดัษษานียะฮ์</string>
+    <string name="hijri_7">ร่อญับ</string>
+    <string name="hijri_8">ชะอ์บาน</string>
+    <string name="hijri_9">เราะมะฎอน</string>
+    <string name="hijri_10">เชาวาล</string>
+    <string name="hijri_11">ซุลเกาะอ์ดะฮ์</string>
+    <string name="hijri_12">ซุลฮิจญะฮ์</string>
+    <string name="asr_hanafi">ฮะนะฟี</string>
+    <string name="today">วันนี้</string>
+    <string name="qibla">กิบลัต</string>
+    <string name="action_qibla">กิบลัต</string>
+    <string name="next_prayer">ละหมาดถัดไป</string>
+    <string name="widget_next">ละหมาดถัดไป</string>
+    <string name="next_in">%1$s ในอีก</string>
+    <string name="at_time">เวลา %1$s</string>
+    <string name="facing_qibla">คุณหันหน้าสู่กิบลัตแล้ว</string>
+    <string name="turn_right">หันขวา %1$d°</string>
+    <string name="turn_left">หันซ้าย %1$d°</string>
+    <string name="hold_flat">ถือโทรศัพท์ให้ราบเพื่อค่าที่ถูกต้อง</string>
+    <string name="compass_low_text">เข็มทิศไม่แน่นอน ส่ายโทรศัพท์เป็นรูปเลข 8 ให้ห่างโลหะและแม่เหล็ก</string>
+    <string name="degrees_from_north">%1$d° จากทิศเหนือ</string>
+    <string name="km_to_makkah">%1$s กม. ถึงมักกะฮ์</string>
+    <string name="qibla_from">กิบลัตจาก %1$s</string>
+    <string name="no_compass">หาทิศเหนือ แล้วหมุนตามเข็มนาฬิกา %1$d°</string>
+    <string name="not_found_title">เราไม่พบ “%1$s”</string>
+    <string name="language">ภาษา</string>
+    <string name="search">ค้นหา</string>
+    <string name="city">เมือง</string>
+    <string name="search_city">ค้นหาเมือง</string>
+    <string name="use_my_location">ใช้ตำแหน่งของฉัน</string>
+    <string name="finding_you">กำลังหาตำแหน่งของคุณ…</string>
+    <string name="location">สถานที่</string>
+    <string name="light">สว่าง</string>
+    <string name="dark">มืด</string>
+    <string name="done">เสร็จสิ้น</string>
+    <string name="change">เปลี่ยน</string>
+    <string name="credits">ข้อมูลและเครดิต</string>
+</resources>

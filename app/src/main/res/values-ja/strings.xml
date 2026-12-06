@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">ファジュル</string>
+    <string name="prayer_sunrise">日の出</string>
+    <string name="prayer_dhuhr">ズフル</string>
+    <string name="prayer_asr">アスル</string>
+    <string name="prayer_maghrib">マグリブ</string>
+    <string name="prayer_isha">イシャー</string>
+    <string name="prayer_jumuah">ジュムア</string>
+    <string name="suhoor">スフール</string>
+    <string name="iftar">イフタール</string>
+    <string name="hijri_1">ムハッラム月</string>
+    <string name="hijri_2">サファル月</string>
+    <string name="hijri_3">ラビー・アウワル月</string>
+    <string name="hijri_4">ラビー・サーニー月</string>
+    <string name="hijri_5">ジュマーダー・ウーラー月</string>
+    <string name="hijri_6">ジュマーダー・アーヒラ月</string>
+    <string name="hijri_7">ラジャブ月</string>
+    <string name="hijri_8">シャアバーン月</string>
+    <string name="hijri_9">ラマダーン月</string>
+    <string name="hijri_10">シャウワール月</string>
+    <string name="hijri_11">ズー・アル＝カアダ月</string>
+    <string name="hijri_12">ズー・アル＝ヒッジャ月</string>
+    <string name="hijri_date">ヒジュラ暦%3$d年%2$s%1$d日</string>
+    <string name="asr_hanafi">ハナフィー派</string>
+    <string name="today">今日</string>
+    <string name="qibla">キブラ</string>
+    <string name="action_qibla">キブラ</string>
+    <string name="next_prayer">次の礼拝</string>
+    <string name="widget_next">次の礼拝</string>
+    <string name="next_in">%1$sまで</string>
+    <string name="at_time">%1$s</string>
+    <string name="facing_qibla">キブラの方向を向いています</string>
+    <string name="turn_right">右へ%1$d°</string>
+    <string name="turn_left">左へ%1$d°</string>
+    <string name="hold_flat">正しく読み取るため端末を水平にしてください。</string>
+    <string name="compass_low_text">コンパスが不安定です。金属や磁石から離れて端末を8の字に動かしてください。</string>
+    <string name="degrees_from_north">北から%1$d°</string>
+    <string name="km_to_makkah">マッカまで%1$s km</string>
+    <string name="qibla_from">%1$sからのキブラ</string>
+    <string name="no_compass">北を確認してから時計回りに%1$d°回ってください。</string>
+    <string name="not_found_title">「%1$s」が見つかりません</string>
+    <string name="language">言語</string>
+    <string name="search">検索</string>
+    <string name="city">都市</string>
+    <string name="search_city">都市を検索</string>
+    <string name="use_my_location">現在地を使う</string>
+    <string name="finding_you">現在地を取得中…</string>
+    <string name="location">場所</string>
+    <string name="light">ライト</string>
+    <string name="dark">ダーク</string>
+    <string name="done">完了</string>
+    <string name="change">変更</string>
+    <string name="credits">データと謝辞</string>
+</resources>

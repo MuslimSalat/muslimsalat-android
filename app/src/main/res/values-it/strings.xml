@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_sunrise">Alba</string>
+    <string name="prayer_jumuah">Jumu\'ah</string>
+    <string name="suhoor">Suhur</string>
+    <string name="hijri_6">Jumada al-Akhira</string>
+    <string name="hijri_8">Sha\'ban</string>
+    <string name="hijri_11">Dhu al-Qa\'da</string>
+    <string name="hijri_12">Dhu al-Hijja</string>
+    <string name="asr_hanafi">Hanafita</string>
+    <string name="today">Oggi</string>
+    <string name="next_prayer">Prossima preghiera</string>
+    <string name="widget_next">Prossima preghiera</string>
+    <string name="next_in">%1$s tra</string>
+    <string name="at_time">alle %1$s</string>
+    <string name="facing_qibla">Sei rivolto alla Qibla</string>
+    <string name="turn_right">Gira a destra di %1$d°</string>
+    <string name="turn_left">Gira a sinistra di %1$d°</string>
+    <string name="hold_flat">Tieni il telefono in piano per una lettura corretta.</string>
+    <string name="compass_low_text">La bussola è incerta. Muovi il telefono a forma di 8, lontano da metalli e magneti.</string>
+    <string name="degrees_from_north">%1$d° da nord</string>
+    <string name="km_to_makkah">%1$s km dalla Mecca</string>
+    <string name="qibla_from">Qibla da %1$s</string>
+    <string name="no_compass">Trova il nord, poi girati di %1$d° in senso orario.</string>
+    <string name="not_found_title">«%1$s» non trovato</string>
+    <string name="language">Lingua</string>
+    <string name="search">Cerca</string>
+    <string name="city">Città</string>
+    <string name="search_city">Cerca una città</string>
+    <string name="use_my_location">Usa la mia posizione</string>
+    <string name="finding_you">Ricerca della posizione…</string>
+    <string name="location">Luogo</string>
+    <string name="light">Chiaro</string>
+    <string name="dark">Scuro</string>
+    <string name="done">Fatto</string>
+    <string name="change">Cambia</string>
+    <string name="credits">Dati e crediti</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">فجر</string>
+    <string name="prayer_sunrise">سورج چڑھنا</string>
+    <string name="prayer_dhuhr">ظہر</string>
+    <string name="prayer_asr">عصر</string>
+    <string name="prayer_maghrib">مغرب</string>
+    <string name="prayer_isha">عشاء</string>
+    <string name="prayer_jumuah">جمعہ</string>
+    <string name="suhoor">سحری</string>
+    <string name="iftar">افطاری</string>
+    <string name="hijri_1">محرم</string>
+    <string name="hijri_2">صفر</string>
+    <string name="hijri_3">ربیع الاول</string>
+    <string name="hijri_4">ربیع الثانی</string>
+    <string name="hijri_5">جمادی الاول</string>
+    <string name="hijri_6">جمادی الثانی</string>
+    <string name="hijri_7">رجب</string>
+    <string name="hijri_8">شعبان</string>
+    <string name="hijri_9">رمضان</string>
+    <string name="hijri_10">شوال</string>
+    <string name="hijri_11">ذیقعد</string>
+    <string name="hijri_12">ذوالحج</string>
+    <string name="hijri_date">%1$d %2$s %3$d ھ</string>
+    <string name="asr_hanafi">حنفی</string>
+    <string name="today">اج</string>
+    <string name="qibla">قبلہ</string>
+    <string name="action_qibla">قبلہ</string>
+    <string name="next_prayer">اگلی نماز</string>
+    <string name="widget_next">اگلی نماز</string>
+    <string name="next_in">%1$s وچ باقی</string>
+    <string name="at_time">%1$s ویلے</string>
+    <string name="facing_qibla">تہاڈا منہ قبلے ول اے</string>
+    <string name="turn_right">سجے پاسے %1$d° مڑو</string>
+    <string name="turn_left">کھبے پاسے %1$d° مڑو</string>
+    <string name="hold_flat">ٹھیک ریڈنگ لئی فون پدھرا پھڑو۔</string>
+    <string name="compass_low_text">قبلہ نما پکا نہیں۔ دھات تے مقناطیس توں دور فون 8 دی شکل وچ ہلاؤ۔</string>
+    <string name="degrees_from_north">شمال توں %1$d°</string>
+    <string name="km_to_makkah">مکہ %1$s کلومیٹر</string>
+    <string name="qibla_from">%1$s توں قبلہ</string>
+    <string name="no_compass">شمال لبھو، فیر سجے پاسے %1$d° گھمو۔</string>
+    <string name="not_found_title">«%1$s» نہیں لبھیا</string>
+    <string name="language">زبان</string>
+    <string name="search">لبھو</string>
+    <string name="city">شہر</string>
+    <string name="search_city">شہر لبھو</string>
+    <string name="use_my_location">میری تھاں ورتو</string>
+    <string name="finding_you">تہاڈی تھاں لبھی جا رہی اے…</string>
+    <string name="location">تھاں</string>
+    <string name="light">ہلکا</string>
+    <string name="dark">گوڑھا</string>
+    <string name="done">ہو گیا</string>
+    <string name="change">بدلو</string>
+    <string name="credits">ڈیٹا تے حوالے</string>
+</resources>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Fadjr</string>
+    <string name="prayer_sunrise">Zonsopkomst</string>
+    <string name="prayer_dhuhr">Dhohr</string>
+    <string name="prayer_jumuah">Djoemoea</string>
+    <string name="hijri_1">Moeharram</string>
+    <string name="hijri_3">Rabie al-Awwal</string>
+    <string name="hijri_4">Rabie al-Thani</string>
+    <string name="hijri_5">Djoemada al-Oela</string>
+    <string name="hijri_6">Djoemada al-Akhira</string>
+    <string name="hijri_7">Radjab</string>
+    <string name="hijri_8">Sha\'ban</string>
+    <string name="hijri_11">Dhoe al-Qa\'da</string>
+    <string name="hijri_12">Dhoe al-Hidjja</string>
+    <string name="today">Vandaag</string>
+    <string name="next_prayer">Volgend gebed</string>
+    <string name="widget_next">Volgend gebed</string>
+    <string name="next_in">%1$s over</string>
+    <string name="at_time">om %1$s</string>
+    <string name="facing_qibla">Je kijkt richting de Qibla</string>
+    <string name="turn_right">Draai %1$d° naar rechts</string>
+    <string name="turn_left">Draai %1$d° naar links</string>
+    <string name="hold_flat">Houd de telefoon plat voor een juiste uitlezing.</string>
+    <string name="compass_low_text">Het kompas is onzeker. Beweeg de telefoon in een 8, weg van metaal en magneten.</string>
+    <string name="degrees_from_north">%1$d° vanaf het noorden</string>
+    <string name="km_to_makkah">%1$s km naar Mekka</string>
+    <string name="qibla_from">Qibla vanuit %1$s</string>
+    <string name="no_compass">Zoek het noorden en draai dan %1$d° met de klok mee.</string>
+    <string name="not_found_title">‘%1$s’ is niet gevonden</string>
+    <string name="language">Taal</string>
+    <string name="search">Zoeken</string>
+    <string name="city">Stad</string>
+    <string name="search_city">Zoek een stad</string>
+    <string name="use_my_location">Gebruik mijn locatie</string>
+    <string name="finding_you">Locatie zoeken…</string>
+    <string name="location">Locatie</string>
+    <string name="light">Licht</string>
+    <string name="dark">Donker</string>
+    <string name="done">Klaar</string>
+    <string name="change">Wijzigen</string>
+    <string name="credits">Gegevens en bronnen</string>
+</resources>

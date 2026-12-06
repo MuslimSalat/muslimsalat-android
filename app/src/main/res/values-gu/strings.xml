@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">ફજર</string>
+    <string name="prayer_sunrise">સૂર્યોદય</string>
+    <string name="prayer_dhuhr">ઝોહર</string>
+    <string name="prayer_asr">અસર</string>
+    <string name="prayer_maghrib">મગરિબ</string>
+    <string name="prayer_isha">ઈશા</string>
+    <string name="prayer_jumuah">જુમ્મા</string>
+    <string name="suhoor">સહેરી</string>
+    <string name="iftar">ઇફ્તાર</string>
+    <string name="hijri_1">મોહર્રમ</string>
+    <string name="hijri_2">સફર</string>
+    <string name="hijri_3">રબીઉલ અવ્વલ</string>
+    <string name="hijri_4">રબીઉલ આખર</string>
+    <string name="hijri_5">જમાદિલ અવ્વલ</string>
+    <string name="hijri_6">જમાદિલ આખર</string>
+    <string name="hijri_7">રજબ</string>
+    <string name="hijri_8">શાબાન</string>
+    <string name="hijri_9">રમઝાન</string>
+    <string name="hijri_10">શવ્વાલ</string>
+    <string name="hijri_11">ઝિલકાદ</string>
+    <string name="hijri_12">ઝિલહજ</string>
+    <string name="asr_hanafi">હનફી</string>
+    <string name="today">આજે</string>
+    <string name="qibla">કિબ્લા</string>
+    <string name="action_qibla">કિબ્લા</string>
+    <string name="next_prayer">આગામી નમાઝ</string>
+    <string name="widget_next">આગામી નમાઝ</string>
+    <string name="next_in">%1$s બાકી</string>
+    <string name="at_time">%1$s વાગ્યે</string>
+    <string name="facing_qibla">તમે કિબ્લા તરફ છો</string>
+    <string name="turn_right">જમણે %1$d° ફરો</string>
+    <string name="turn_left">ડાબે %1$d° ફરો</string>
+    <string name="hold_flat">સાચા વાંચન માટે ફોન સપાટ પકડો.</string>
+    <string name="compass_low_text">કંપાસને ખાતરી નથી. ધાતુ અને ચુંબકથી દૂર ફોન 8 આકારમાં ફેરવો.</string>
+    <string name="degrees_from_north">ઉત્તરથી %1$d°</string>
+    <string name="km_to_makkah">મક્કા %1$s કિમી</string>
+    <string name="qibla_from">%1$sથી કિબ્લા</string>
+    <string name="no_compass">ઉત્તર શોધો, પછી ઘડિયાળની દિશામાં %1$d° ફરો.</string>
+    <string name="not_found_title">«%1$s» મળ્યું નહીં</string>
+    <string name="language">ભાષા</string>
+    <string name="search">શોધો</string>
+    <string name="city">શહેર</string>
+    <string name="search_city">શહેર શોધો</string>
+    <string name="use_my_location">મારું સ્થાન વાપરો</string>
+    <string name="finding_you">તમારું સ્થળ શોધીએ છીએ…</string>
+    <string name="location">સ્થળ</string>
+    <string name="light">આછો</string>
+    <string name="dark">ઘેરો</string>
+    <string name="done">થઈ ગયું</string>
+    <string name="change">બદલો</string>
+    <string name="credits">ડેટા અને આભાર</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">بەیانی</string>
+    <string name="prayer_sunrise">خۆرهەڵاتن</string>
+    <string name="prayer_dhuhr">نیوەڕۆ</string>
+    <string name="prayer_asr">عەسر</string>
+    <string name="prayer_maghrib">ئێوارە</string>
+    <string name="prayer_isha">خەوتنان</string>
+    <string name="prayer_jumuah">هەینی</string>
+    <string name="suhoor">پارشێو</string>
+    <string name="iftar">بەربانگ</string>
+    <string name="hijri_1">موحەڕەم</string>
+    <string name="hijri_2">سەفەر</string>
+    <string name="hijri_3">ڕەبیعی یەکەم</string>
+    <string name="hijri_4">ڕەبیعی دووەم</string>
+    <string name="hijri_5">جەمادی یەکەم</string>
+    <string name="hijri_6">جەمادی دووەم</string>
+    <string name="hijri_7">ڕەجەب</string>
+    <string name="hijri_8">شەعبان</string>
+    <string name="hijri_9">ڕەمەزان</string>
+    <string name="hijri_10">شەوال</string>
+    <string name="hijri_11">زولقەعدە</string>
+    <string name="hijri_12">زولحیججە</string>
+    <string name="hijri_date">%1$dی %2$sی %3$dی کۆچی</string>
+    <string name="asr_hanafi">حەنەفی</string>
+    <string name="today">ئەمڕۆ</string>
+    <string name="qibla">قیبلە</string>
+    <string name="action_qibla">قیبلە</string>
+    <string name="next_prayer">نوێژی داهاتوو</string>
+    <string name="widget_next">نوێژی داهاتوو</string>
+    <string name="next_in">%1$s ماوە</string>
+    <string name="at_time">کاتژمێر %1$s</string>
+    <string name="facing_qibla">ڕووت لە قیبلەیە</string>
+    <string name="turn_right">%1$d° بۆ لای ڕاست بسووڕێ</string>
+    <string name="turn_left">%1$d° بۆ لای چەپ بسووڕێ</string>
+    <string name="hold_flat">بۆ خوێندنەوەی دروست مۆبایلەکە بە تەختی بگرە.</string>
+    <string name="compass_low_text">قیبلەنما دڵنیا نییە. دوور لە کانزا و موگناتیس مۆبایلەکە بە شێوەی ٨ بجووڵێنە.</string>
+    <string name="degrees_from_north">%1$d° لە باکوورەوە</string>
+    <string name="km_to_makkah">%1$s کم تا مەککە</string>
+    <string name="qibla_from">قیبلە لە %1$s</string>
+    <string name="no_compass">باکوور بدۆزەرەوە، پاشان %1$d° بە ئاڕاستەی کاتژمێر بسووڕێ.</string>
+    <string name="not_found_title">«%1$s» نەدۆزرایەوە</string>
+    <string name="language">زمان</string>
+    <string name="search">گەڕان</string>
+    <string name="city">شار</string>
+    <string name="search_city">گەڕان بۆ شار</string>
+    <string name="use_my_location">شوێنەکەم بەکاربهێنە</string>
+    <string name="finding_you">شوێنەکەت دەدۆزرێتەوە…</string>
+    <string name="location">شوێن</string>
+    <string name="light">ڕووناک</string>
+    <string name="dark">تاریک</string>
+    <string name="done">تەواو</string>
+    <string name="change">گۆڕین</string>
+    <string name="credits">داتا و سەرچاوەکان</string>
+</resources>

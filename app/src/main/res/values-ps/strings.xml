@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">سهار</string>
+    <string name="prayer_sunrise">لمر ختل</string>
+    <string name="prayer_dhuhr">ماسپښين</string>
+    <string name="prayer_asr">مازديګر</string>
+    <string name="prayer_maghrib">ماښام</string>
+    <string name="prayer_isha">ماسخوتن</string>
+    <string name="prayer_jumuah">جمعه</string>
+    <string name="suhoor">پېشلمی</string>
+    <string name="iftar">روژه ماتی</string>
+    <string name="hijri_1">محرم</string>
+    <string name="hijri_2">صفر</string>
+    <string name="hijri_3">ربيع الاول</string>
+    <string name="hijri_4">ربيع الثاني</string>
+    <string name="hijri_5">جمادی الاولی</string>
+    <string name="hijri_6">جمادی الثانيه</string>
+    <string name="hijri_7">رجب</string>
+    <string name="hijri_8">شعبان</string>
+    <string name="hijri_9">رمضان</string>
+    <string name="hijri_10">شوال</string>
+    <string name="hijri_11">ذوالقعده</string>
+    <string name="hijri_12">ذوالحجه</string>
+    <string name="hijri_date">%1$d %2$s %3$d ه.ق</string>
+    <string name="asr_hanafi">حنفي</string>
+    <string name="today">نن</string>
+    <string name="qibla">قبله</string>
+    <string name="action_qibla">قبله</string>
+    <string name="next_prayer">راتلونکی لمونځ</string>
+    <string name="widget_next">راتلونکی لمونځ</string>
+    <string name="next_in">%1$s ته پاتې</string>
+    <string name="at_time">په %1$s</string>
+    <string name="facing_qibla">تاسو قبلې ته مخ ياست</string>
+    <string name="turn_right">ښي لور ته %1$d° وګرځئ</string>
+    <string name="turn_left">کيڼ لور ته %1$d° وګرځئ</string>
+    <string name="hold_flat">د سم لوستلو لپاره ټليفون هوار ونيسئ.</string>
+    <string name="compass_low_text">قطب نما ډاډمنه نه ده. له فلز او مقناطيس لرې ټليفون د ۸ په بڼه وخوځوئ.</string>
+    <string name="degrees_from_north">له شماله %1$d°</string>
+    <string name="km_to_makkah">مکې ته %1$s کيلومتره</string>
+    <string name="qibla_from">له %1$s قبله</string>
+    <string name="no_compass">شمال ومومئ، بيا ښي لور ته %1$d° وګرځئ.</string>
+    <string name="not_found_title">«%1$s» ونه موندل شو</string>
+    <string name="language">ژبه</string>
+    <string name="search">لټون</string>
+    <string name="city">ښار</string>
+    <string name="search_city">ښار ولټوئ</string>
+    <string name="use_my_location">زما ځای وکاروئ</string>
+    <string name="finding_you">ستاسو ځای لټول کېږي…</string>
+    <string name="location">ځای</string>
+    <string name="light">روښانه</string>
+    <string name="dark">تياره</string>
+    <string name="done">بشپړ</string>
+    <string name="change">بدلول</string>
+    <string name="credits">معلومات او سرچينې</string>
+</resources>

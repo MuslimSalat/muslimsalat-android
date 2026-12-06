@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Fadschr</string>
+    <string name="prayer_sunrise">Sonnenaufgang</string>
+    <string name="prayer_isha">Ischa</string>
+    <string name="prayer_jumuah">Dschumu\'a</string>
+    <string name="suhoor">Sahur</string>
+    <string name="hijri_4">Rabi ath-Thani</string>
+    <string name="hijri_5">Dschumada al-Ula</string>
+    <string name="hijri_6">Dschumada al-Achira</string>
+    <string name="hijri_7">Radschab</string>
+    <string name="hijri_8">Schaban</string>
+    <string name="hijri_10">Schawwal</string>
+    <string name="hijri_11">Dhu al-Qada</string>
+    <string name="hijri_12">Dhu al-Hiddscha</string>
+    <string name="hijri_date">%1$d. %2$s %3$d</string>
+    <string name="today">Heute</string>
+    <string name="next_prayer">Nächstes Gebet</string>
+    <string name="widget_next">Nächstes Gebet</string>
+    <string name="at_time">um %1$s</string>
+    <string name="facing_qibla">Du blickst zur Qibla</string>
+    <string name="turn_right">%1$d° nach rechts drehen</string>
+    <string name="turn_left">%1$d° nach links drehen</string>
+    <string name="hold_flat">Halte das Telefon flach für eine richtige Anzeige.</string>
+    <string name="compass_low_text">Der Kompass ist unsicher. Bewege das Telefon in einer Acht, fern von Metall und Magneten.</string>
+    <string name="degrees_from_north">%1$d° von Norden</string>
+    <string name="km_to_makkah">%1$s km bis Mekka</string>
+    <string name="qibla_from">Qibla von %1$s</string>
+    <string name="no_compass">Finde Norden und drehe dich dann %1$d° im Uhrzeigersinn.</string>
+    <string name="not_found_title">«%1$s» wurde nicht gefunden</string>
+    <string name="language">Sprache</string>
+    <string name="search">Suchen</string>
+    <string name="city">Stadt</string>
+    <string name="search_city">Stadt suchen</string>
+    <string name="use_my_location">Meinen Standort nutzen</string>
+    <string name="finding_you">Standort wird gesucht…</string>
+    <string name="location">Ort</string>
+    <string name="light">Hell</string>
+    <string name="dark">Dunkel</string>
+    <string name="done">Fertig</string>
+    <string name="change">Ändern</string>
+    <string name="credits">Daten und Quellen</string>
+</resources>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">فجر</string>
+    <string name="prayer_sunrise">سج اڀرڻ</string>
+    <string name="prayer_dhuhr">ظهر</string>
+    <string name="prayer_asr">عصر</string>
+    <string name="prayer_maghrib">مغرب</string>
+    <string name="prayer_isha">عشاء</string>
+    <string name="prayer_jumuah">جمعو</string>
+    <string name="suhoor">سحري</string>
+    <string name="iftar">افطاري</string>
+    <string name="hijri_1">محرم</string>
+    <string name="hijri_2">صفر</string>
+    <string name="hijri_3">ربيع الاول</string>
+    <string name="hijri_4">ربيع الثاني</string>
+    <string name="hijri_5">جمادي الاول</string>
+    <string name="hijri_6">جمادي الثاني</string>
+    <string name="hijri_7">رجب</string>
+    <string name="hijri_8">شعبان</string>
+    <string name="hijri_9">رمضان</string>
+    <string name="hijri_10">شوال</string>
+    <string name="hijri_11">ذوالقعد</string>
+    <string name="hijri_12">ذوالحج</string>
+    <string name="hijri_date">%1$d %2$s %3$d هه</string>
+    <string name="asr_hanafi">حنفي</string>
+    <string name="today">اڄ</string>
+    <string name="qibla">قبلو</string>
+    <string name="action_qibla">قبلو</string>
+    <string name="next_prayer">ايندڙ نماز</string>
+    <string name="widget_next">ايندڙ نماز</string>
+    <string name="next_in">%1$s ۾ باقي</string>
+    <string name="at_time">%1$s وڳي</string>
+    <string name="facing_qibla">توهان جو منهن قبلي ڏانهن آهي</string>
+    <string name="turn_right">ساڄي طرف %1$d° مڙو</string>
+    <string name="turn_left">کاٻي طرف %1$d° مڙو</string>
+    <string name="hold_flat">صحيح ريڊنگ لاءِ فون سڌي جهليو.</string>
+    <string name="compass_low_text">قبله نما پڪو ناهي. ڌاتو ۽ مقناطيس کان پري فون 8 جي شڪل ۾ چوريو.</string>
+    <string name="degrees_from_north">اتر کان %1$d°</string>
+    <string name="km_to_makkah">مڪو %1$s ڪلوميٽر</string>
+    <string name="qibla_from">%1$s کان قبلو</string>
+    <string name="no_compass">اتر ڳوليو، پوءِ ساڄي طرف %1$d° گهمو.</string>
+    <string name="not_found_title">«%1$s» نه مليو</string>
+    <string name="language">ٻولي</string>
+    <string name="search">ڳوليو</string>
+    <string name="city">شهر</string>
+    <string name="search_city">شهر ڳوليو</string>
+    <string name="use_my_location">منهنجو مقام استعمال ڪريو</string>
+    <string name="finding_you">توهان جو مقام ڳولهجي ٿو…</string>
+    <string name="location">مقام</string>
+    <string name="light">هلڪو</string>
+    <string name="dark">اونداهو</string>
+    <string name="done">ٿي ويو</string>
+    <string name="change">بدلايو</string>
+    <string name="credits">ڊيٽا ۽ حوالا</string>
+</resources>

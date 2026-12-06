@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_sunrise">Nascer do sol</string>
+    <string name="prayer_jumuah">Jumu\'ah</string>
+    <string name="suhoor">Suhur</string>
+    <string name="hijri_8">Sha\'ban</string>
+    <string name="hijri_9">Ramadã</string>
+    <string name="hijri_11">Dhu al-Qa\'dah</string>
+    <string name="hijri_12">Dhu al-Hijjah</string>
+    <string name="hijri_date">%1$d de %2$s de %3$d</string>
+    <string name="today">Hoje</string>
+    <string name="next_prayer">Próxima oração</string>
+    <string name="widget_next">Próxima oração</string>
+    <string name="next_in">%1$s em</string>
+    <string name="at_time">às %1$s</string>
+    <string name="facing_qibla">Você está de frente para a Qibla</string>
+    <string name="turn_right">Vire à direita %1$d°</string>
+    <string name="turn_left">Vire à esquerda %1$d°</string>
+    <string name="hold_flat">Segure o telefone na horizontal para uma leitura correta.</string>
+    <string name="compass_low_text">A bússola está incerta. Mova o telefone em forma de 8, longe de metal e ímãs.</string>
+    <string name="degrees_from_north">%1$d° a partir do norte</string>
+    <string name="km_to_makkah">%1$s km até Meca</string>
+    <string name="qibla_from">Qibla a partir de %1$s</string>
+    <string name="no_compass">Encontre o norte e gire %1$d° no sentido horário.</string>
+    <string name="not_found_title">Não encontramos «%1$s»</string>
+    <string name="language">Idioma</string>
+    <string name="search">Pesquisar</string>
+    <string name="city">Cidade</string>
+    <string name="search_city">Procurar uma cidade</string>
+    <string name="use_my_location">Usar a minha localização</string>
+    <string name="finding_you">Procurando a sua localização…</string>
+    <string name="location">Local</string>
+    <string name="light">Claro</string>
+    <string name="dark">Escuro</string>
+    <string name="done">Concluído</string>
+    <string name="change">Mudar</string>
+    <string name="credits">Dados e créditos</string>
+</resources>

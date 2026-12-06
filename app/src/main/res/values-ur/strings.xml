@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">فجر</string>
+    <string name="prayer_sunrise">طلوع آفتاب</string>
+    <string name="prayer_dhuhr">ظہر</string>
+    <string name="prayer_asr">عصر</string>
+    <string name="prayer_maghrib">مغرب</string>
+    <string name="prayer_isha">عشاء</string>
+    <string name="prayer_jumuah">جمعہ</string>
+    <string name="suhoor">سحری</string>
+    <string name="iftar">افطار</string>
+    <string name="hijri_1">محرم</string>
+    <string name="hijri_2">صفر</string>
+    <string name="hijri_3">ربیع الاول</string>
+    <string name="hijri_4">ربیع الثانی</string>
+    <string name="hijri_5">جمادی الاولیٰ</string>
+    <string name="hijri_6">جمادی الثانیہ</string>
+    <string name="hijri_7">رجب</string>
+    <string name="hijri_8">شعبان</string>
+    <string name="hijri_9">رمضان</string>
+    <string name="hijri_10">شوال</string>
+    <string name="hijri_11">ذوالقعدہ</string>
+    <string name="hijri_12">ذوالحجہ</string>
+    <string name="asr_hanafi">حنفی</string>
+    <string name="today">آج</string>
+    <string name="qibla">قبلہ</string>
+    <string name="action_qibla">قبلہ</string>
+    <string name="next_prayer">اگلی نماز</string>
+    <string name="widget_next">اگلی نماز</string>
+    <string name="next_in">%1$s میں</string>
+    <string name="at_time">بوقت %1$s</string>
+    <string name="facing_qibla">آپ کا رخ قبلہ کی طرف ہے</string>
+    <string name="turn_right">دائیں گھومیں %1$d°</string>
+    <string name="turn_left">بائیں گھومیں %1$d°</string>
+    <string name="hold_flat">درست ریڈنگ کے لیے فون سیدھا رکھیں۔</string>
+    <string name="compass_low_text">قطب نما غیر یقینی ہے۔ دھات اور مقناطیس سے دور فون کو 8 کی شکل میں گھمائیں۔</string>
+    <string name="degrees_from_north">شمال سے %1$d°</string>
+    <string name="km_to_makkah">مکہ مکرمہ %1$s کلومیٹر</string>
+    <string name="qibla_from">%1$s سے قبلہ</string>
+    <string name="no_compass">شمال معلوم کریں، پھر گھڑی کی سمت %1$d° گھومیں۔</string>
+    <string name="not_found_title">«%1$s» نہیں ملا</string>
+    <string name="language">زبان</string>
+    <string name="search">تلاش</string>
+    <string name="city">شہر</string>
+    <string name="search_city">شہر تلاش کریں</string>
+    <string name="use_my_location">میرا مقام استعمال کریں</string>
+    <string name="finding_you">آپ کا مقام معلوم کیا جا رہا ہے…</string>
+    <string name="location">مقام</string>
+    <string name="light">ہلکا</string>
+    <string name="dark">گہرا</string>
+    <string name="done">ٹھیک ہے</string>
+    <string name="change">بدلیں</string>
+    <string name="credits">ڈیٹا اور ذرائع</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_jumuah">الجمعة</string>
+    <string name="suhoor">السحور</string>
+    <string name="iftar">الإفطار</string>
+    <string name="hijri_1">محرم</string>
+    <string name="hijri_2">صفر</string>
+    <string name="hijri_3">ربيع الأول</string>
+    <string name="hijri_4">ربيع الآخر</string>
+    <string name="hijri_5">جمادى الأولى</string>
+    <string name="hijri_6">جمادى الآخرة</string>
+    <string name="hijri_7">رجب</string>
+    <string name="hijri_8">شعبان</string>
+    <string name="hijri_9">رمضان</string>
+    <string name="hijri_10">شوال</string>
+    <string name="hijri_11">ذو القعدة</string>
+    <string name="hijri_12">ذو الحجة</string>
+    <string name="asr_hanafi">حنفي</string>
+    <string name="today">اليوم</string>
+    <string name="qibla">القبلة</string>
+    <string name="action_qibla">القبلة</string>
+    <string name="next_prayer">الصلاة القادمة</string>
+    <string name="widget_next">الصلاة القادمة</string>
+    <string name="next_in">%1$s بعد</string>
+    <string name="at_time">الساعة %1$s</string>
+    <string name="facing_qibla">أنت متجه إلى القبلة</string>
+    <string name="turn_right">استدر يمينًا %1$d°</string>
+    <string name="turn_left">استدر يسارًا %1$d°</string>
+    <string name="hold_flat">أبقِ هاتفك مستويًا لقراءة صحيحة.</string>
+    <string name="compass_low_text">البوصلة غير دقيقة. حرّك هاتفك على شكل الرقم 8 بعيدًا عن المعادن والمغناطيس.</string>
+    <string name="degrees_from_north">%1$d° من الشمال</string>
+    <string name="km_to_makkah">%1$s كم إلى مكة المكرمة</string>
+    <string name="qibla_from">القبلة من %1$s</string>
+    <string name="no_compass">حدّد الشمال ثم استدر %1$d° باتجاه عقارب الساعة.</string>
+    <string name="not_found_title">لم نجد «%1$s»</string>
+    <string name="language">اللغة</string>
+    <string name="search">بحث</string>
+    <string name="city">المدينة</string>
+    <string name="search_city">ابحث عن مدينة</string>
+    <string name="use_my_location">استخدم موقعي</string>
+    <string name="finding_you">جارٍ تحديد موقعك…</string>
+    <string name="location">المكان</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+    <string name="done">تم</string>
+    <string name="change">تغيير</string>
+    <string name="credits">البيانات والمصادر</string>
+</resources>

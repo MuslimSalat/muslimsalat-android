@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Sübh</string>
+    <string name="prayer_sunrise">Günəşin doğuşu</string>
+    <string name="prayer_dhuhr">Zöhr</string>
+    <string name="prayer_asr">Əsr</string>
+    <string name="prayer_maghrib">Məğrib</string>
+    <string name="prayer_isha">İşa</string>
+    <string name="prayer_jumuah">Cümə</string>
+    <string name="suhoor">İmsak</string>
+    <string name="iftar">İftar</string>
+    <string name="hijri_1">Məhərrəm</string>
+    <string name="hijri_2">Səfər</string>
+    <string name="hijri_3">Rəbiüləvvəl</string>
+    <string name="hijri_4">Rəbiülaxır</string>
+    <string name="hijri_5">Cəmadiyələvvəl</string>
+    <string name="hijri_6">Cəmadiyəlaxır</string>
+    <string name="hijri_7">Rəcəb</string>
+    <string name="hijri_8">Şaban</string>
+    <string name="hijri_9">Ramazan</string>
+    <string name="hijri_10">Şəvval</string>
+    <string name="hijri_11">Zilqədə</string>
+    <string name="hijri_12">Zilhiccə</string>
+    <string name="asr_hanafi">Hənəfi</string>
+    <string name="today">Bu gün</string>
+    <string name="qibla">Qiblə</string>
+    <string name="action_qibla">Qiblə</string>
+    <string name="next_prayer">Növbəti namaz</string>
+    <string name="widget_next">Növbəti namaz</string>
+    <string name="next_in">%1$s qaldı</string>
+    <string name="at_time">saat %1$s</string>
+    <string name="facing_qibla">Üzünüz qibləyədir</string>
+    <string name="turn_right">Sağa %1$d° dönün</string>
+    <string name="turn_left">Sola %1$d° dönün</string>
+    <string name="hold_flat">Düzgün nəticə üçün telefonu düz tutun.</string>
+    <string name="compass_low_text">Kompas əmin deyil. Telefonu metaldan və maqnitdən uzaqda 8 şəklində hərəkət etdirin.</string>
+    <string name="degrees_from_north">Şimaldan %1$d°</string>
+    <string name="km_to_makkah">Məkkəyə %1$s km</string>
+    <string name="qibla_from">%1$s yerindən qiblə</string>
+    <string name="no_compass">Şimalı tapın, sonra saat əqrəbi istiqamətində %1$d° dönün.</string>
+    <string name="not_found_title">«%1$s» tapılmadı</string>
+    <string name="language">Dil</string>
+    <string name="search">Axtar</string>
+    <string name="city">Şəhər</string>
+    <string name="search_city">Şəhər axtar</string>
+    <string name="use_my_location">Yerimi istifadə et</string>
+    <string name="finding_you">Yeriniz axtarılır…</string>
+    <string name="location">Yer</string>
+    <string name="light">İşıqlı</string>
+    <string name="dark">Qaranlıq</string>
+    <string name="done">Hazır</string>
+    <string name="change">Dəyiş</string>
+    <string name="credits">Məlumat və minnətdarlıq</string>
+</resources>

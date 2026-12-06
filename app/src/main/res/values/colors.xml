@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#10172E</color>
+    <color name="cream">#FBFAF6</color>
+    <color name="gold">#B8860B</color>
+    <color name="window">#FBFAF6</color>
+
+    <color name="widget_card">#FFFFFF</color>
+    <color name="widget_ink">#1F1D18</color>
+    <color name="widget_muted">#5E5A50</color>
+    <color name="widget_dim">#6E695E</color>
+    <color name="widget_gold">#7A5A0C</color>
+    <color name="widget_soft">#FBF3DE</color>
+</resources>

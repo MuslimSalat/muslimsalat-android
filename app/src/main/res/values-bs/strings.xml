@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Sabah</string>
+    <string name="prayer_sunrise">Izlazak sunca</string>
+    <string name="prayer_dhuhr">Podne</string>
+    <string name="prayer_asr">Ikindija</string>
+    <string name="prayer_maghrib">Akšam</string>
+    <string name="prayer_isha">Jacija</string>
+    <string name="prayer_jumuah">Džuma</string>
+    <string name="suhoor">Sehur</string>
+    <string name="hijri_1">Muharrem</string>
+    <string name="hijri_2">Safer</string>
+    <string name="hijri_3">Rebiu-l-evvel</string>
+    <string name="hijri_4">Rebiu-l-ahir</string>
+    <string name="hijri_5">Džumade-l-ula</string>
+    <string name="hijri_6">Džumade-l-uhra</string>
+    <string name="hijri_7">Redžeb</string>
+    <string name="hijri_8">Šaban</string>
+    <string name="hijri_9">Ramazan</string>
+    <string name="hijri_10">Ševval</string>
+    <string name="hijri_11">Zu-l-kade</string>
+    <string name="hijri_12">Zu-l-hidže</string>
+    <string name="hijri_date">%1$d. %2$s %3$d.</string>
+    <string name="asr_hanafi">Hanefijski</string>
+    <string name="today">Danas</string>
+    <string name="qibla">Kibla</string>
+    <string name="action_qibla">Kibla</string>
+    <string name="next_prayer">Sljedeći namaz</string>
+    <string name="widget_next">Sljedeći namaz</string>
+    <string name="next_in">%1$s za</string>
+    <string name="at_time">u %1$s</string>
+    <string name="facing_qibla">Okrenuti ste prema kibli</string>
+    <string name="turn_right">Okrenite se desno %1$d°</string>
+    <string name="turn_left">Okrenite se lijevo %1$d°</string>
+    <string name="hold_flat">Držite telefon vodoravno za tačno očitanje.</string>
+    <string name="compass_low_text">Kompas nije siguran. Pomjerajte telefon u obliku osmice, dalje od metala i magneta.</string>
+    <string name="degrees_from_north">%1$d° od sjevera</string>
+    <string name="km_to_makkah">%1$s km do Mekke</string>
+    <string name="qibla_from">Kibla: %1$s</string>
+    <string name="no_compass">Nađite sjever, zatim se okrenite %1$d° u smjeru kazaljke.</string>
+    <string name="not_found_title">Nismo pronašli «%1$s»</string>
+    <string name="language">Jezik</string>
+    <string name="search">Traži</string>
+    <string name="city">Grad</string>
+    <string name="search_city">Pretraži grad</string>
+    <string name="use_my_location">Koristi moju lokaciju</string>
+    <string name="finding_you">Tražimo vašu lokaciju…</string>
+    <string name="location">Lokacija</string>
+    <string name="light">Svijetlo</string>
+    <string name="dark">Tamno</string>
+    <string name="done">Gotovo</string>
+    <string name="change">Promijeni</string>
+    <string name="credits">Podaci i zahvale</string>
+</resources>

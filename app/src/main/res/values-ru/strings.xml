@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Фаджр</string>
+    <string name="prayer_sunrise">Восход</string>
+    <string name="prayer_dhuhr">Зухр</string>
+    <string name="prayer_asr">Аср</string>
+    <string name="prayer_maghrib">Магриб</string>
+    <string name="prayer_isha">Иша</string>
+    <string name="prayer_jumuah">Джума</string>
+    <string name="suhoor">Сухур</string>
+    <string name="iftar">Ифтар</string>
+    <string name="hijri_1">Мухаррам</string>
+    <string name="hijri_2">Сафар</string>
+    <string name="hijri_3">Раби аль-авваль</string>
+    <string name="hijri_4">Раби ас-сани</string>
+    <string name="hijri_5">Джумада аль-уля</string>
+    <string name="hijri_6">Джумада ас-сани</string>
+    <string name="hijri_7">Раджаб</string>
+    <string name="hijri_8">Шаабан</string>
+    <string name="hijri_9">Рамадан</string>
+    <string name="hijri_10">Шавваль</string>
+    <string name="hijri_11">Зуль-када</string>
+    <string name="hijri_12">Зуль-хиджа</string>
+    <string name="hijri_date">%1$d %2$s %3$d г. х.</string>
+    <string name="asr_hanafi">Ханафитский</string>
+    <string name="today">Сегодня</string>
+    <string name="qibla">Кибла</string>
+    <string name="action_qibla">Кибла</string>
+    <string name="next_prayer">Следующий намаз</string>
+    <string name="widget_next">Следующий намаз</string>
+    <string name="next_in">%1$s через</string>
+    <string name="at_time">в %1$s</string>
+    <string name="facing_qibla">Вы смотрите в сторону киблы</string>
+    <string name="turn_right">Поверните вправо на %1$d°</string>
+    <string name="turn_left">Поверните влево на %1$d°</string>
+    <string name="hold_flat">Держите телефон горизонтально для верных показаний.</string>
+    <string name="compass_low_text">Компас неточен. Опишите телефоном восьмёрку вдали от металла и магнитов.</string>
+    <string name="degrees_from_north">%1$d° от севера</string>
+    <string name="km_to_makkah">%1$s км до Мекки</string>
+    <string name="qibla_from">Кибла: %1$s</string>
+    <string name="no_compass">Найдите север и повернитесь на %1$d° по часовой стрелке.</string>
+    <string name="not_found_title">«%1$s» не найдено</string>
+    <string name="language">Язык</string>
+    <string name="search">Найти</string>
+    <string name="city">Город</string>
+    <string name="search_city">Поиск города</string>
+    <string name="use_my_location">Моё местоположение</string>
+    <string name="finding_you">Определяем местоположение…</string>
+    <string name="location">Место</string>
+    <string name="light">Светлые</string>
+    <string name="dark">Тёмные</string>
+    <string name="done">Готово</string>
+    <string name="change">Изменить</string>
+    <string name="credits">Данные и источники</string>
+</resources>

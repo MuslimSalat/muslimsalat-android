@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by tools/translations.py from the website's words. Do not edit here. -->
+<resources>
+    <string name="prayer_fajr">Subuh</string>
+    <string name="prayer_sunrise">Terbit</string>
+    <string name="prayer_dhuhr">Zuhur</string>
+    <string name="prayer_asr">Asar</string>
+    <string name="prayer_maghrib">Magrib</string>
+    <string name="prayer_isha">Isya</string>
+    <string name="prayer_jumuah">Jumat</string>
+    <string name="suhoor">Sahur</string>
+    <string name="iftar">Buka puasa</string>
+    <string name="hijri_1">Muharam</string>
+    <string name="hijri_3">Rabiulawal</string>
+    <string name="hijri_4">Rabiulakhir</string>
+    <string name="hijri_5">Jumadilawal</string>
+    <string name="hijri_6">Jumadilakhir</string>
+    <string name="hijri_8">Syakban</string>
+    <string name="hijri_10">Syawal</string>
+    <string name="hijri_11">Zulkaidah</string>
+    <string name="hijri_12">Zulhijah</string>
+    <string name="today">Hari ini</string>
+    <string name="qibla">Kiblat</string>
+    <string name="action_qibla">Kiblat</string>
+    <string name="next_prayer">Salat berikutnya</string>
+    <string name="widget_next">Salat berikutnya</string>
+    <string name="next_in">%1$s dalam</string>
+    <string name="at_time">pukul %1$s</string>
+    <string name="facing_qibla">Anda menghadap kiblat</string>
+    <string name="turn_right">Putar ke kanan %1$d°</string>
+    <string name="turn_left">Putar ke kiri %1$d°</string>
+    <string name="hold_flat">Pegang ponsel mendatar agar pembacaan benar.</string>
+    <string name="compass_low_text">Kompas kurang pasti. Gerakkan ponsel membentuk angka 8, jauh dari logam dan magnet.</string>
+    <string name="degrees_from_north">%1$d° dari utara</string>
+    <string name="km_to_makkah">%1$s km ke Makkah</string>
+    <string name="qibla_from">Kiblat dari %1$s</string>
+    <string name="no_compass">Cari arah utara, lalu putar %1$d° searah jarum jam.</string>
+    <string name="not_found_title">«%1$s» tidak ditemukan</string>
+    <string name="language">Bahasa</string>
+    <string name="search">Cari</string>
+    <string name="city">Kota</string>
+    <string name="search_city">Cari kota</string>
+    <string name="use_my_location">Gunakan lokasi saya</string>
+    <string name="finding_you">Mencari lokasi Anda…</string>
+    <string name="location">Lokasi</string>
+    <string name="light">Terang</string>
+    <string name="dark">Gelap</string>
+    <string name="done">Selesai</string>
+    <string name="change">Ubah</string>
+    <string name="credits">Data &amp; kredit</string>
+</resources>
