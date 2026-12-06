@@ -273,6 +273,30 @@
    "y": 12460,
    "w": 1280,
    "h": 800
+  },
+  "About.dc.html": {
+   "x": 0,
+   "y": 13732,
+   "w": 412,
+   "h": 892
+  },
+  "Support.dc.html": {
+   "x": 492,
+   "y": 13732,
+   "w": 412,
+   "h": 892
+  },
+  "SupportThanks.dc.html": {
+   "x": 984,
+   "y": 13732,
+   "w": 412,
+   "h": 892
+  },
+  "SupportPending.dc.html": {
+   "x": 1476,
+   "y": 13732,
+   "w": 412,
+   "h": 892
   }
  },
  "order": [
@@ -319,7 +343,11 @@
   "UpdateRequired.dc.html",
   "UpdateImmediate.dc.html",
   "Notice.dc.html",
-  "TabletUpdate.dc.html"
+  "TabletUpdate.dc.html",
+  "About.dc.html",
+  "Support.dc.html",
+  "SupportThanks.dc.html",
+  "SupportPending.dc.html"
  ],
  "notes": {
   "t0": {
@@ -398,6 +426,13 @@
    "text": "Updates and notices",
    "kind": "title1",
    "maxW": 4724
+  },
+  "t11": {
+   "x": 0,
+   "y": 13482,
+   "text": "About and support",
+   "kind": "title1",
+   "maxW": 1888
   }
  },
  "designSystems": []

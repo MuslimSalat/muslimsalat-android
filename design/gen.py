@@ -210,6 +210,8 @@ def banner(t, icon, title, text, action=None, tone="gold"):
 
 
 def topbar(t, title, back=True):
+    if not title:
+        return row(f'<button type="button" aria-label="Back" style="width:48px;height:48px;border:0;background:transparent;padding:0;display:flex;align-items:center;justify-content:center;margin-left:-10px">{ic("back", 24, t["ink"])}</button>', 4, "min-height:48px")
     b = f'<button type="button" aria-label="Back" style="width:48px;height:48px;border:0;background:transparent;padding:0;display:flex;align-items:center;justify-content:center;margin-left:-10px">{ic("back", 24, t["ink"])}</button>' if back else ""
     return row(b + f'<h1 style="margin:0;{SERIF};font-size:26px;font-weight:600">{title}</h1>', 4, "min-height:48px")
 
@@ -668,6 +670,39 @@ tu = rail(t, 0) + (f'<div style="flex:1 1 auto;min-width:0;display:flex;flex-dir
                          + col(day_list(t, 54), 0, "flex:1 1 0;min-width:0"), 20, "align-items:flex-start") + '</div>')
 page("TabletUpdate", "Tablet and Chromebook: please update", 1280, 800, f'<div style="display:flex;flex:1 1 auto;min-height:0">{tu}</div>', t["bg"])
 
+# ---------------------------------------------------------------- about and support (SPEC 8)
+ICONS["heart"] = '<path d="M12 20s-8-4.8-8-11a4.5 4.5 0 018-2.8A4.5 4.5 0 0120 9c0 6.200-8 11-8 11z"/>'
+t = DARK
+phone("About", "About and privacy", t, topbar(t, "About")
+      + col(f'<img src="{ICON}" alt="" style="width:88px;height:88px;border-radius:22px">' + txt("MuslimSalat", 24, t["ink"], 600, SERIF) + txt("Version 1.0.0", 13, t["muted"]), 6, "align-items:center;padding:8px 0")
+      + card(line_item(t, "Support MuslimSalat", "Optional tips", icon="heart", last=True), t, f"border-color:{t['goldline']}", 0)
+      + card(line_item(t, "Privacy", "Your place goes to muslimsalat.com only to get times", icon="lock", h=68)
+             + line_item(t, "Website", "muslimsalat.com", icon="compass")
+             + line_item(t, "Credits and licences", "Fonts, adhan recording, open-source libraries", icon="info", last=True), t, pad=0), None)
+
+
+def tip(t, price, off=False):
+    look = f"background:transparent;color:{t['dim']};border:1px dashed {t['line']}" if off else f"background:{t['card']};color:{t['ink']};border:1px solid {t['goldline']}"
+    dis = " disabled" if off else ""
+    return f'<button type="button" aria-label="Support with {price}"{dis} style="min-height:64px;border-radius:16px;font-size:20px;font-weight:700;{look}">{price}</button>'
+
+
+def support(name, title, top="", off=None):
+    heart = f'<svg width="68" height="68" viewBox="0 0 24 24" aria-hidden="true" fill="{t["gold"]}">{ICONS["heart"]}</svg>'
+    tips = "".join(tip(t, p, p == off) for p in ("$2.99", "$9.99", "$24.99", "$49.99"))
+    phone(name, title, t, topbar(t, "")
+          + col(heart + f'<h1 style="margin:0;{SERIF};font-size:30px;font-weight:600">Support MuslimSalat</h1>'
+                + txt("MuslimSalat is free, with no ads, and we hope to keep it that way.", 16, t["ink"], 400, "max-width:320px")
+                + txt("If it helps you pray on time, you can optionally support its upkeep and improvement.", 15, t["muted"], 400, "max-width:320px"), 12, "align-items:center;text-align:center")
+          + top
+          + f'<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px">{tips}</div>'
+          + txt("Your support is entirely optional. Every feature stays free whether or not you contribute.", 13, t["muted"], 400, "text-align:center;padding:4px 12px"), None)
+
+
+support("Support", "Support MuslimSalat: tips")
+support("SupportThanks", "Support: thank you", banner(t, "check", "Thank you", "Your support helps keep MuslimSalat free for everyone.", tone="ok"))
+support("SupportPending", "Support: pending, one product unavailable", banner(t, "info", "Payment pending", "Google Play has not completed it yet. We&#39;ll thank you when it does."), "$49.99")
+
 # ---------------------------------------------------------------- feature list
 L = LIGHT
 
@@ -689,7 +724,8 @@ cols = [
                              "Android 8.0 and newer", "No account, ads or analytics"])
     + block("Honest limits", ["Without &#8220;Alarms &amp; reminders&#8221; the full adhan cannot start by itself: short takbir, possibly late", "Android 14+ may not allow the lock-screen view until you switch it on",
                               "Android 14+ lets you swipe away the ongoing countdown", "After travel, open the app once to update an automatic place", "Some phone makers stop background apps; Alert health links to the fix"]),
-    block("Updates", ["Checks on launch and daily; silent when offline", "New methods and timetables arrive without an app update: times are refetched and alerts rescheduled", "Newer version: a banner you can dismiss, once per version; Google Play updates in the background", "Too old: &#8220;Please update&#8221; on every launch, never blocking times or alerts", "Server notices shown once"])]
+    block("Updates", ["Checks on launch and daily; silent when offline", "New methods and timetables arrive without an app update: times are refetched and alerts rescheduled", "Newer version: a banner you can dismiss, once per version; Google Play updates in the background", "Too old: &#8220;Please update&#8221; on every launch, never blocking times or alerts", "Server notices shown once"])
+    + block("Support", ["Settings &#8250; About &#8250; Support MuslimSalat: four optional tips through Google Play, shown in your currency", "They unlock nothing; nothing else in the app asks for money", "Section hidden if Google Play offers no products; nothing on the watch"])]
 page("Features", "Feature list", 1560, 860, f'<div style="padding:32px;color:{L["ink"]};display:flex;flex-direction:column;gap:18px">' + row(f'<img src="{ICON}" alt="" style="width:56px;height:56px;border-radius:14px"><h1 style="margin:0;{SERIF};font-size:34px">MuslimSalat for Android: features</h1>', 14)
      + '<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start">' + "".join(col(c, 16) for c in cols) + '</div></div>', L["bg"])
 
@@ -706,6 +742,7 @@ rows = [
     ("Tablet", [("TabletToday", 1280, 800), ("TabletSettings", 1280, 800)]),
     ("Chromebook and resizable windows", [("Chromebook", 1366, 800), ("ChromebookQibla", 1366, 800), ("WindowMedium", 640, 800), ("WindowSmall", 380, 800)]),
     ("Updates and notices", [("UpdateAvailable", 412, 892), ("UpdateFlexible", 412, 892), ("UpdateDownloading", 412, 892), ("UpdateReady", 412, 892), ("UpdateRequired", 412, 892), ("UpdateImmediate", 412, 892), ("Notice", 412, 892), ("TabletUpdate", 1280, 800)]),
+    ("About and support", [("About", 412, 892), ("Support", 412, 892), ("SupportThanks", 412, 892), ("SupportPending", 412, 892)]),
 ]
 boards, order, notes = {}, [], {}
 y = 0

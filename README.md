@@ -31,4 +31,16 @@ Phones, tablets and Chromebooks. Follows `../SPEC.md`.
 
 ## When the design is approved (SPEC sections 6 and 8)
 - Add an "## Approved design" section here: date, canvas link, approved feature list, each decision with the user's answer, and the mockups exported as checked PNGs in `docs/design/`, shown in this README. Add a dated entry for any later re-approval.
-- No Donate button in the Google Play app and none in the mockups. Settings > About gets a Donate row behind a `DONATE_ENABLED` flag, off by default.
+- (The earlier "Donate off" note is replaced by Support tips, below.)
+
+## Support tips (SPEC section 8, decided by the user on 6 December 2026)
+- Settings > About > Support MuslimSalat; consumable Play Billing products; they unlock nothing; one flag, `SUPPORT_ENABLED`; section hidden if no product loads.
+- Consume and acknowledge every purchase; handle pending and failed ones. Declare "In-app purchases" in Data safety and the privacy policy.
+- The payments profile and creating the products in Play Console are the user's. Test with license testers only.
+
+| Product id | Name | Description | Price tier (USD) |
+|---|---|---|---|
+| `com.muslimsalat.app.tip3` | Support MuslimSalat (small tip) | An optional tip. Unlocks nothing; every feature stays free. | 2.99 |
+| `com.muslimsalat.app.tip10` | Support MuslimSalat (medium tip) | An optional tip. Unlocks nothing; every feature stays free. | 9.99 |
+| `com.muslimsalat.app.tip25` | Support MuslimSalat (large tip) | An optional tip. Unlocks nothing; every feature stays free. | 24.99 |
+| `com.muslimsalat.app.tip50` | Support MuslimSalat (generous tip) | An optional tip. Unlocks nothing; every feature stays free. | 49.99 |
