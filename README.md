@@ -2,11 +2,41 @@
 
 Phones, tablets and Chromebooks. Package `com.muslimsalat.app`. Follows `../SPEC.md`.
 
-**Status (6 December 2026): design approved, app being built.**
+**Status (6 December 2026): design approved; app built and tested on phone and tablet emulators; Play package drafted, nothing submitted.**
 
 - Design canvas: https://claude.ai/artifact/JQAcnFeruasXTrHBdbW9Li
 - Canvas sources: `design/` (`python3 design/gen.py` rebuilds the boards, `python3 design/export.py` renders `docs/design/`)
 - Alarm and Play policy research: `docs/alarm-policy.md`
+- Play listing, Data safety answers, declarations, privacy policy draft and release steps: `docs/play/`
+- Build and tests: see "Build and test" below
+
+## Build and test
+
+Kotlin 2.2, Jetpack Compose, Material 3 themed to the spec's palette. minSdk 26, targetSdk 36, package `com.muslimsalat.app`.
+
+```bash
+export JAVA_HOME=/path/to/jdk-21
+./gradlew :app:testDebugUnitTest            # 42 unit tests
+./gradlew :app:assembleDebug :app:assembleDebugAndroidTest
+adb install -r -g app/build/outputs/apk/debug/app-debug.apk
+adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
+adb shell am instrument -w com.muslimsalat.app.test/androidx.test.runner.AndroidJUnitRunner   # 15 UI and device tests
+```
+
+Against a local server: `-PapiBase=http://10.0.2.2:8080`. A signed release needs `~/.muslimsalat-signing/keystore.properties` (see `docs/play/release.md`); without it the release build is unsigned.
+
+### Checked on 6 December 2026
+- Unit tests (parsing, time zones, scheduling, Ramadan detection, Iftar = Maghrib de-duplication, updates, Qibla, alert decisions): all pass.
+- Instrumented tests on an Android 15 phone emulator: all 15 pass (screens, first run, Ramadan, support shown or hidden, no-compass bearing, adhan service and Stop, alarm clock, number keys).
+- Run by hand on phone and 10-inch tablet emulators against the live API: first run, Today, Qibla (119 degrees for London), Settings, Alerts; with "Alarms & reminders" allowed the next adhan was registered as an exact alarm.
+- **Not yet checked:** a real device (compass, sound, battery saving, Doze), Play Billing and In-App Updates (need Play), the resizable window and a long Ramadan run.
+
+### Differences from the approved design (small, for the record)
+- An "alerts can't appear" banner when notifications are off (not drawn).
+- Saved places are removed by long-press.
+- The adhan option says "3 min 23 s" (the recording's leading silence is trimmed; the design said 3:33).
+- First run ends with "Your next prayer is ...".
+- Only the strings shared with the website are translated (about 50 of 340); the other screens read in English until translated.
 
 ## Approved design
 
