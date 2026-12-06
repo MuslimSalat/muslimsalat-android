@@ -29,6 +29,7 @@ Against a local server: `-PapiBase=http://10.0.2.2:8080`. A signed release needs
 - Unit tests (parsing, time zones, scheduling, Ramadan detection, Iftar = Maghrib de-duplication, updates, Qibla, alert decisions): all pass.
 - Instrumented tests on an Android 15 phone emulator: all 15 pass (screens, first run, Ramadan, support shown or hidden, no-compass bearing, adhan service and Stop, alarm clock, number keys).
 - Run by hand on phone and 10-inch tablet emulators against the live API: first run, Today, Qibla (119 degrees for London), Settings, Alerts; with "Alarms & reminders" allowed the next adhan was registered as an exact alarm.
+- Release build (shrunk with R8, signed with a local debug key for the test): lint passes; it starts and loads the live method list on the phone emulator with no crash.
 - **Not yet checked:** a real device (compass, sound, battery saving, Doze), Play Billing and In-App Updates (need Play), the resizable window and a long Ramadan run.
 
 ### Differences from the approved design (small, for the record)
