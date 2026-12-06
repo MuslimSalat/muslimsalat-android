@@ -67,7 +67,8 @@ android {
     sourceSets { getByName("androidTest") { assets.srcDir("src/test/resources") } }
     testOptions { animationsDisabled = true }
     // Languages carry the website's words where they fit; the rest reads in English.
-    lint { disable += "MissingTranslation" }
+    // No fragments are used, so the Fragment version check for activity results does not apply.
+    lint { disable += listOf("MissingTranslation", "InvalidFragmentVersionForActivityResult") }
     packaging { resources.excludes += "/META-INF/{AL2.0,LGPL2.1}" }
 }
 

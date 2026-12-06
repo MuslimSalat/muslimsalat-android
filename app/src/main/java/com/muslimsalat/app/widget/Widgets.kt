@@ -1,3 +1,5 @@
+@file:SuppressLint("RestrictedApi") // Glance's resource ColorProvider is its documented way to follow day and night colours
+
 package com.muslimsalat.app.widget
 
 import android.appwidget.AppWidgetManager
@@ -41,6 +43,7 @@ import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
+import android.annotation.SuppressLint
 import androidx.glance.unit.ColorProvider
 import com.muslimsalat.app.R
 import com.muslimsalat.app.app

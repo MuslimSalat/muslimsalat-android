@@ -1,6 +1,7 @@
 package com.muslimsalat.app.ui
 
 import android.appwidget.AppWidgetManager
+import android.annotation.SuppressLint
 import android.content.Intent
 import android.os.Bundle
 import android.view.KeyEvent
@@ -140,6 +141,8 @@ class MainActivity : ComponentActivity() {
         return super.dispatchTouchEvent(event)
     }
 
+    // Calling super is the normal way to pass the key on; lint wrongly treats it as restricted.
+    @SuppressLint("RestrictedApi")
     override fun dispatchKeyEvent(event: KeyEvent): Boolean {
         if (AdhanState.now.value != null && event.keyCode in STOP_KEYS) {
             if (event.action == KeyEvent.ACTION_DOWN) AdhanService.stopNow(this)
