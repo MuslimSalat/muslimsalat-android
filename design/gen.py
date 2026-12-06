@@ -492,7 +492,7 @@ phone("DisplaySettings", "Display, widgets, general", t, topbar(t, "Display and 
       + card(txt("Time format", 15, t["ink"], 600) + seg(["System", "12-hour", "24-hour"], 0, t, "margin-top:8px") + txt("Theme", 15, t["ink"], 600, "margin-top:12px") + seg(["System", "Light", "Dark"], 0, t, "margin-top:8px"), t, pad=14)
       + card(line_item(t, "Ongoing countdown notification", "Next prayer with a live timer", switch(False, t, "Ongoing countdown"))
              + line_item(t, "Add a home screen widget", "Three sizes", ic("plus", 20, t["goldt"]), last=True), t, pad=0)
-      + card(line_item(t, "Language", "Follow system", icon="compass") + line_item(t, "Privacy", "Your place is sent to muslimsalat.com only to get times", icon="lock") + line_item(t, "About", "MuslimSalat 1.0 · muslimsalat.com", icon="today", last=True), t, pad=0), None)
+      + card(line_item(t, "Language", "Follow system", icon="compass") + line_item(t, "Privacy", "Your place is sent to muslimsalat.com only to get times", icon="lock") + line_item(t, "About", "MuslimSalat 1.0.0 · muslimsalat.com", icon="today") + line_item(t, "Update available", "Version 1.1.0 · stays here after you dismiss the banner", btn("Update", t, "text"), "plus", last=True), t, pad=0), None)
 
 
 # ---------------------------------------------------------------- widgets
@@ -600,6 +600,59 @@ ts = rail(t, 2) + (f'<div style="flex:1 1 auto;min-width:0;display:flex;gap:20px
                    + col(topbar(t, "Alerts", False) + detail, 12, "flex:1 1 0;min-width:0;max-width:680px") + '</div>')
 page("TabletSettings", "Tablet: settings, list and detail", 1280, 800, f'<div style="display:flex;flex:1 1 auto;min-height:0">{ts}</div>', t["bg"])
 
+# ---------------------------------------------------------------- updates and notices
+ICONS["update"] = '<path d="M12 4v10M7.5 10L12 14.5 16.5 10"/><path d="M5 19h14"/>'
+ICONS["close"] = '<path d="M6 6l12 12M18 6L6 18"/>'
+ICONS["info"] = '<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5M12 8v.1"/>'
+
+
+def upbanner(t, icon, title, text, actions, close=False, extra=""):
+    x = f'<button type="button" aria-label="Dismiss" style="flex:none;width:44px;height:44px;margin:-8px -10px 0 0;border:0;background:transparent;padding:0;display:flex;align-items:center;justify-content:center">{ic("close", 18, t["muted"])}</button>' if close else ""
+    a = "".join(btn(l, t, k, style="min-height:44px;padding:0 18px;font-size:14px") for l, k in actions)
+    a = row(a, 8, "margin-top:8px;flex-wrap:wrap") if actions else ""
+    return (f'<div role="status" style="display:flex;gap:12px;align-items:flex-start;background:{t["soft"]};border:1px solid {t["goldline"]};border-radius:16px;padding:12px 14px">'
+            f'{ic(icon, 22, t["goldt"])}<div style="min-width:0;flex:1 1 auto"><div style="font-weight:700;color:{t["goldt"]};font-size:14px">{title}</div><div style="font-size:13px;color:{t["ink"]}">{text}</div>{extra}{a}</div>{x}</div>')
+
+
+def uphome(name, title, banner_html):
+    t = DARK
+    phone(name, title, t, header(t) + banner_html + hero(t, "Next prayer", "Maghrib", "3:55 pm", "1:13:48", "Asr 1:37 pm", "Maghrib 3:55 pm", 46, 48) + day_list(t, 46), 0, gap=10)
+
+
+t = DARK
+uphome("UpdateAvailable", "Update available", upbanner(t, "update", "Update available", "Version 1.1.0. [Message from the server, if any]", [("Update", "gold")], True))
+bar = f'<div role="progressbar" aria-label="Downloading update" aria-valuenow="42" aria-valuemin="0" aria-valuemax="100" style="height:6px;border-radius:6px;background:{t["line"]};margin-top:10px"><div style="width:42%;height:6px;border-radius:6px;background:{t["gold"]}"></div></div>'
+uphome("UpdateDownloading", "Update downloading", upbanner(t, "update", "Downloading the update", "42% · keep using the app. Alerts carry on.", [], False, bar))
+uphome("UpdateReady", "Update ready to install", upbanner(t, "check", "Update ready", "Restarting takes a few seconds. It never restarts by itself during an adhan.", [("Restart now", "gold"), ("Later", "text")]))
+uphome("UpdateRequired", "Please update", upbanner(t, "warn", "Please update", "This version is too old to rely on. [Message from the server] Times and alerts keep working.", [("Update now", "gold")]))
+uphome("Notice", "Notice from the server", upbanner(t, "info", "Notice", "[Notice text from the server, shown once]", [("Read more", "line"), ("Got it", "text")], True))
+
+
+def playbox(t, h, title, text, actions):
+    return (f'<div style="height:{h}px;box-sizing:border-box;border:2px dashed #9AA0AE;border-radius:20px;background:#F4F5F7;color:#1B1C1F;padding:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center">'
+            + txt("Google Play&#39;s own screen · placeholder", 12, "#4A4D55", 700, "letter-spacing:.06em;text-transform:uppercase")
+            + f'<img src="{ICON}" alt="" style="width:72px;height:72px;border-radius:18px">' + txt(title, 21, "#1B1C1F", 700) + txt(text, 14, "#4A4D55", 400, "max-width:290px") + actions + '</div>')
+
+
+def playbtn(label, solid=True):
+    look = "background:#1B1C1F;color:#FFFFFF;border:1px solid #1B1C1F" if solid else "background:transparent;color:#1B1C1F;border:1px solid #9AA0AE"
+    return f'<button type="button" style="min-height:48px;padding:0 26px;border-radius:999px;font-weight:700;{look}">{label}</button>'
+
+
+page("UpdateFlexible", "Play flexible update prompt", 412, 892,
+     '<div style="flex:1 1 auto;background:#070B18"></div><div style="padding:0 8px 8px">'
+     + playbox(DARK, 400, "Update available", "Flexible update: it downloads in the background while you keep using MuslimSalat.", row(playbtn("No thanks", False) + playbtn("Update"), 10)) + '</div>', DARK["bg"])
+page("UpdateImmediate", "Play immediate update", 412, 892,
+     '<div style="flex:1 1 auto;display:flex;flex-direction:column;padding:40px 12px 16px;gap:14px">'
+     + playbox(DARK, 700, "Update MuslimSalat", "Immediate update, for versions below the minimum. Back closes it and returns to the app with the &#8220;Please update&#8221; banner.", playbtn("Update"))
+     + txt("Opened once per launch, never from an adhan alert or while the adhan plays.", 13, DARK["muted"], 500, "text-align:center;padding:0 12px") + '</div>', DARK["bg"])
+
+tu = rail(t, 0) + (f'<div style="flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:14px;padding:24px;color:{t["ink"]}">'
+                   + upbanner(t, "warn", "Please update", "This version is too old to rely on. [Message from the server] Times and alerts keep working.", [("Update now", "gold")])
+                   + row(col(header(t) + hero(t, "Next prayer", "Maghrib", "3:55 pm", "1:13:48", "Asr 1:37 pm", "Maghrib 3:55 pm", 46, 88), 14, "flex:1 1 0;min-width:0")
+                         + col(day_list(t, 54), 0, "flex:1 1 0;min-width:0"), 20, "align-items:flex-start") + '</div>')
+page("TabletUpdate", "Tablet and Chromebook: please update", 1280, 800, f'<div style="display:flex;flex:1 1 auto;min-height:0">{tu}</div>', t["bg"])
+
 # ---------------------------------------------------------------- feature list
 L = LIGHT
 
@@ -621,13 +674,13 @@ cols = [
                              "Android 8.0 and newer", "No account, ads or analytics"])
     + block("Honest limits", ["Without &#8220;Alarms &amp; reminders&#8221; the full adhan cannot start by itself: short takbir, possibly late", "Android 14+ may not allow the lock-screen view until you switch it on",
                               "Android 14+ lets you swipe away the ongoing countdown", "After travel, open the app once to update an automatic place", "Some phone makers stop background apps; Alert health links to the fix"]),
-]
-page("Features", "Feature list", 1200, 860, f'<div style="padding:32px;color:{L["ink"]};display:flex;flex-direction:column;gap:18px">' + row(f'<img src="{ICON}" alt="" style="width:56px;height:56px;border-radius:14px"><h1 style="margin:0;{SERIF};font-size:34px">MuslimSalat for Android: features</h1>', 14)
-     + '<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start">' + "".join(col(c, 16) for c in cols) + '</div></div>', L["bg"])
+    block("Updates", ["Checks on launch and daily; silent when offline", "New methods and timetables arrive without an app update: times are refetched and alerts rescheduled", "Newer version: a banner you can dismiss, once per version; Google Play updates in the background", "Too old: &#8220;Please update&#8221; on every launch, never blocking times or alerts", "Server notices shown once"])]
+page("Features", "Feature list", 1560, 860, f'<div style="padding:32px;color:{L["ink"]};display:flex;flex-direction:column;gap:18px">' + row(f'<img src="{ICON}" alt="" style="width:56px;height:56px;border-radius:14px"><h1 style="margin:0;{SERIF};font-size:34px">MuslimSalat for Android: features</h1>', 14)
+     + '<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start">' + "".join(col(c, 16) for c in cols) + '</div></div>', L["bg"])
 
 # ---------------------------------------------------------------- canvas
 rows = [
-    ("Start here", [("Features", 1200, 860)]),
+    ("Start here", [("Features", 1560, 860)]),
     ("First run (3 steps, then done)", [("First1Welcome", 412, 892), ("First2Location", 412, 892), ("First3Alerts", 412, 892), ("First4Done", 412, 892)]),
     ("Today, Ramadan and adhan", [("Main", 412, 892), ("TodayLight", 412, 892), ("Ramadan", 412, 892), ("AdhanFull", 412, 892), ("AdhanIftar", 412, 892)]),
     ("Notifications", [("Notifications", 412, 1000), ("NotificationsRamadan", 412, 1100)]),
@@ -637,6 +690,7 @@ rows = [
     ("Home screen widgets", [("Widgets", 960, 640)]),
     ("Tablet", [("TabletToday", 1280, 800), ("TabletSettings", 1280, 800)]),
     ("Chromebook and resizable windows", [("Chromebook", 1366, 800), ("ChromebookQibla", 1366, 800), ("WindowMedium", 640, 800), ("WindowSmall", 380, 800)]),
+    ("Updates and notices", [("UpdateAvailable", 412, 892), ("UpdateFlexible", 412, 892), ("UpdateDownloading", 412, 892), ("UpdateReady", 412, 892), ("UpdateRequired", 412, 892), ("UpdateImmediate", 412, 892), ("Notice", 412, 892), ("TabletUpdate", 1280, 800)]),
 ]
 boards, order, notes = {}, [], {}
 y = 0

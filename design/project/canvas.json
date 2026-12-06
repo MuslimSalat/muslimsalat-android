@@ -13,7 +13,7 @@
   "Features.dc.html": {
    "x": 0,
    "y": 0,
-   "w": 1200,
+   "w": 1560,
    "h": 860
   },
   "First1Welcome.dc.html": {
@@ -213,6 +213,54 @@
    "y": 11280,
    "w": 380,
    "h": 800
+  },
+  "UpdateAvailable.dc.html": {
+   "x": 0,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "UpdateFlexible.dc.html": {
+   "x": 492,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "UpdateDownloading.dc.html": {
+   "x": 984,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "UpdateReady.dc.html": {
+   "x": 1476,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "UpdateRequired.dc.html": {
+   "x": 1968,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "UpdateImmediate.dc.html": {
+   "x": 2460,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "Notice.dc.html": {
+   "x": 2952,
+   "y": 12460,
+   "w": 412,
+   "h": 892
+  },
+  "TabletUpdate.dc.html": {
+   "x": 3444,
+   "y": 12460,
+   "w": 1280,
+   "h": 800
   }
  },
  "order": [
@@ -249,7 +297,15 @@
   "Chromebook.dc.html",
   "ChromebookQibla.dc.html",
   "WindowMedium.dc.html",
-  "WindowSmall.dc.html"
+  "WindowSmall.dc.html",
+  "UpdateAvailable.dc.html",
+  "UpdateFlexible.dc.html",
+  "UpdateDownloading.dc.html",
+  "UpdateReady.dc.html",
+  "UpdateRequired.dc.html",
+  "UpdateImmediate.dc.html",
+  "Notice.dc.html",
+  "TabletUpdate.dc.html"
  ],
  "notes": {
   "t0": {
@@ -257,7 +313,7 @@
    "y": -250,
    "text": "Start here",
    "kind": "title1",
-   "maxW": 1200
+   "maxW": 1560
   },
   "t1": {
    "x": 0,
@@ -321,6 +377,13 @@
    "text": "Chromebook and resizable windows",
    "kind": "title1",
    "maxW": 3992
+  },
+  "t10": {
+   "x": 0,
+   "y": 12210,
+   "text": "Updates and notices",
+   "kind": "title1",
+   "maxW": 4724
   }
  },
  "designSystems": []
