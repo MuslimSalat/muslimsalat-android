@@ -53,7 +53,7 @@ Approved by the user in the Android session with the words "Approve as recommend
 | Exact alarms | `SCHEDULE_EXACT_ALARM` (the user switches "Alarms & reminders" on). If refused: notification with a short takbir, possibly late |
 | Full screen on the lock screen | Ask the user; fall back to a heads-up notification |
 | Imsak equal to Fajr (e.g. London) | One row and one alert (Fajr); no separate Imsak alert. SPEC section 3 does not say this yet |
-| Fajr adhan recording | Keep a slot. The user supplies a recording with "as-salatu khayrun min an-nawm" if the bundled one lacks it (**still open**) |
+| Fajr adhan recording | Done 6 Dec 2026: `res/raw/adhan_fajr.mp3` (copied from `apps/shared/audio/adhan-fajr.mp3`, 242 s, plays in full for Fajr only; every other prayer keeps `adhan.mp3`). Provenance and permission are recorded in `apps/shared/audio/README.md`; keep them out of app and store text |
 | Following a traveller while the app is closed | Not in 1.0: no background location. The place is checked when the app is used. Board `LocationTravel` shows the option that was left out |
 | Support | In-app purchase tips through Google Play (user's decision, SPEC section 8) |
 | Local mosque matching, updates | As SPEC sections 2, 4 and 7 |

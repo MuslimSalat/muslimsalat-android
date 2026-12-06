@@ -19,10 +19,14 @@ object Config {
 
     val ADHAN = R.raw.adhan
 
-    /** The slot for a Fajr recording with "as-salatu khayrun min an-nawm"; until one is supplied, the same adhan. */
-    val ADHAN_FAJR = R.raw.adhan
+    /** The Fajr recording (with "as-salatu khayrun min an-nawm"), played for Fajr only. Already trimmed: no leading silence. */
+    val ADHAN_FAJR = R.raw.adhan_fajr
 
     /** adhan.mp3 begins with almost nine seconds of silence and ends in silence. */
     const val ADHAN_START_MS = 8_800L
     const val ADHAN_END_MS = 211_800L
+
+    /** adhan_fajr.mp3 is 242.3 s, trimmed, with its own fade-out. */
+    const val ADHAN_FAJR_START_MS = 0L
+    const val ADHAN_FAJR_END_MS = 242_300L
 }

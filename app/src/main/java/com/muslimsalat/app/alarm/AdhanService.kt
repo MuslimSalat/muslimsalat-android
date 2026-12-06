@@ -100,7 +100,10 @@ class AdhanService : Service() {
         focus = request
         // Refused focus (another alarm, say) does not stop the adhan: it is the user's alarm.
         audio.requestAudioFocus(request)
-        val sound = if (event.prayer == Prayer.FAJR) Config.ADHAN_FAJR else Config.ADHAN
+        val fajr = event.prayer == Prayer.FAJR
+        val sound = if (fajr) Config.ADHAN_FAJR else Config.ADHAN
+        val startMs = if (fajr) Config.ADHAN_FAJR_START_MS else Config.ADHAN_START_MS
+        val endMs = if (fajr) Config.ADHAN_FAJR_END_MS else Config.ADHAN_END_MS
         return try {
             val p = MediaPlayer()
             player = p
@@ -115,9 +118,9 @@ class AdhanService : Service() {
             }
             p.prepare()
             // Past the silence at the start of the recording.
-            p.seekTo(Config.ADHAN_START_MS.toInt())
+            p.seekTo(startMs.toInt())
             p.start()
-            val duration = Config.ADHAN_END_MS - Config.ADHAN_START_MS
+            val duration = endMs - startMs
             AdhanState.playing.value = Playing(event, SystemClock.elapsedRealtime(), duration)
             handler.postDelayed(finish, duration)
             ContextCompat.registerReceiver(
