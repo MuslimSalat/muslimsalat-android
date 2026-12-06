@@ -23,7 +23,7 @@ adb install -r app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk
 adb shell am instrument -w com.muslimsalat.app.test/androidx.test.runner.AndroidJUnitRunner   # 15 UI and device tests
 ```
 
-Against a local server: `-PapiBase=http://10.0.2.2:8080`. A signed release needs `~/.muslimsalat-signing/keystore.properties` (see `docs/play/release.md`); without it the release build is unsigned.
+Against a local server: `-PapiBase=http://10.0.2.2:8080`. A signed release uses the user's existing upload key through `~/.globalquran-signing/keystore.properties` (see `docs/play/release.md`); without it the release build is unsigned.
 
 ### Checked on 6 December 2026
 - Unit tests (parsing, time zones, scheduling, Ramadan detection, Iftar = Maghrib de-duplication, updates, Qibla, alert decisions): all pass.

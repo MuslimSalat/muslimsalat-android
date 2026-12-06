@@ -27,12 +27,15 @@ android {
         buildConfigField("boolean", "SUPPORT_ENABLED", "true")
     }
 
-    // The user holds the upload key. It lives outside the repository, described by
-    // ~/.muslimsalat-signing/keystore.properties (storeFile, storePassword, keyAlias, keyPassword).
-    // Without it the release build is simply unsigned.
+    // The user holds the upload key, which is outside the repository. It is the same upload key as the
+    // Global Quran apps (Play App Signing allows one upload key for several apps). The first of these
+    // files that exists describes it (storeFile as a full path, storePassword, keyAlias, keyPassword).
+    // Without any of them the release build is simply unsigned.
     val keystoreProps = Properties().apply {
-        val f = File(System.getProperty("user.home"), ".muslimsalat-signing/keystore.properties")
-        if (f.exists()) f.inputStream().use { load(it) }
+        listOf(".muslimsalat-signing", ".globalquran-signing")
+            .map { File(System.getProperty("user.home"), "$it/keystore.properties") }
+            .firstOrNull { it.exists() }
+            ?.inputStream()?.use { load(it) }
     }
     signingConfigs {
         if (keystoreProps.getProperty("storeFile") != null) create("upload") {

@@ -4,13 +4,11 @@ Not ready to run yet: the app has not been compiled or tested, and the icon, fea
 
 Everything involving keys, passwords, accounts or payments is the user's. Nothing is uploaded or submitted without their go-ahead.
 
-## 1. Upload key (user)
+## 1. Upload key (the user's existing one)
 
-```bash
-mkdir -p ~/.muslimsalat-signing && keytool -genkeypair -v -keystore ~/.muslimsalat-signing/upload.jks -alias upload -keyalg RSA -keysize 4096 -validity 10000
-```
+This app uses the same upload key as the Global Quran apps: `~/.globalquran-signing/android-upload.jks`, described by `~/.globalquran-signing/keystore.properties` (`storeFile` as a full path, `storePassword`, `keyAlias`, `keyPassword`). The build reads `~/.muslimsalat-signing/keystore.properties` first if it exists, then that file. Nothing is created and nothing secret is in the repository.
 
-Then create `~/.muslimsalat-signing/keystore.properties` with `storeFile` (full path), `storePassword`, `keyAlias=upload` and `keyPassword`. Keep a backup. Never commit either file.
+Play App Signing allows one upload key for several apps; Google keeps the real app signing key. The Wear OS app in the same listing must be uploaded with the same key.
 
 ## 2. Signed bundle
 
@@ -18,7 +16,7 @@ Then create `~/.muslimsalat-signing/keystore.properties` with `storeFile` (full 
 ./gradlew :app:bundleRelease
 ```
 
-Output: `app/build/outputs/bundle/release/app-release.aab`. Without the properties file the bundle is unsigned.
+Output: `app/build/outputs/bundle/release/app-release.aab`. Without a properties file the bundle is unsigned. Check the signature with `keytool -printcert -jarfile app-release.aab`.
 
 ## 3. Play Console (user)
 
