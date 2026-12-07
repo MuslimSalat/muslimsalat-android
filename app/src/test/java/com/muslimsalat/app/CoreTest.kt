@@ -5,6 +5,7 @@ import com.muslimsalat.app.core.AlertDecision
 import com.muslimsalat.app.core.AlertMode
 import com.muslimsalat.app.core.ApiParser
 import com.muslimsalat.app.core.AsrChoice
+import com.muslimsalat.app.core.AstrolabeModel
 import com.muslimsalat.app.core.Banner
 import com.muslimsalat.app.core.CacheInfo
 import com.muslimsalat.app.core.DeviceState
@@ -346,6 +347,29 @@ class FetchTest {
         assertTrue(Fetch.monthUrl("https://x", named, LocalDate.of(2026, 12, 3))!!.startsWith("https://x/new%20york/"))
         val gps = london.copy(automaticLocation = true, deviceLat = 51.507412, deviceLng = -0.127789)
         assertTrue(Fetch.monthUrl("https://x", gps, LocalDate.of(2026, 12, 3))!!.startsWith("https://x/51.5074,-0.1278/"))
+    }
+
+    @Test
+    fun theAstrolabeReadsNoonAtTheTopAndLightsTheNextPrayer() {
+        val data = Fixtures.londonFebruary
+        val zone = data.meta.zone
+        fun dial(wallClock: String): AstrolabeModel {
+            val now = Fixtures.at("Europe/London", wallClock)
+            return AstrolabeModel.of(Today.view(data, Fixtures.settings, now)!!, zone, now)
+        }
+
+        val noon = dial("2027-02-02T12:00:00")
+        assertEquals(0f, noon.rule, 0.01f)
+        assertTrue(noon.isDay)
+        assertEquals(6, noon.beads.size)
+        val next = noon.beads.single { it.state == RowState.NEXT }
+        assertEquals(next.angle, noon.remaining.start + noon.remaining.sweep, 0.01f)
+
+        // After Isha the next prayer is tomorrow's Fajr, over the bottom of the dial.
+        val night = dial("2027-02-02T23:00:00")
+        assertFalse(night.isDay)
+        assertEquals(Prayer.FAJR, night.beads.single { it.state == RowState.NEXT }.prayer)
+        assertTrue(night.remaining.sweep > 0f && night.remaining.sweep < 180f)
     }
 
     @Test

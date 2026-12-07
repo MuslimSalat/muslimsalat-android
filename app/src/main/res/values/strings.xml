@@ -390,6 +390,7 @@
     <string name="month_previous">Previous month</string>
     <string name="month_next">Next month</string>
     <string name="month_more">Times are kept for this month and the next. The website has every month.</string>
+    <string name="widget_sample_title" translatable="false">Maghrib 3:55</string>
     <string name="widget_sample_city" translatable="false">London</string>
     <string name="widget_sample_at">at 3:55 pm</string>
 </resources>

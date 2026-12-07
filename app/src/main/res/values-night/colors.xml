@@ -1,11 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="window">#10172E</color>
-
-    <color name="widget_card">#1A2342</color>
-    <color name="widget_ink">#F3F1EA</color>
-    <color name="widget_muted">#B4BCD3</color>
-    <color name="widget_dim">#929BB8</color>
-    <color name="widget_gold">#E8B83A</color>
-    <color name="widget_soft">#312C1F</color>
 </resources>
