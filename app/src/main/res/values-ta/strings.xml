@@ -52,4 +52,12 @@
     <string name="done">முடிந்தது</string>
     <string name="change">மாற்று</string>
     <string name="credits">தரவும் நன்றியும்</string>
+    <string name="share">பகிர்</string>
+    <string name="share_times_label">இந்தத் தொழுகை நேரங்களைப் பகிர்</string>
+    <string name="share_calendar_label">நாட்காட்டியைப் பகிர்</string>
+    <string name="share_day_text">%2$s அன்று %1$s தொழுகை நேரங்கள்</string>
+    <string name="share_month_text">%2$s முதல் %1$s தொழுகை அட்டவணை</string>
+    <string name="share_ramadan_text">%1$s ரமலான் அட்டவணை</string>
+    <string name="month">மாதம்</string>
+    <string name="widget_sample_at">3:55 pm மணிக்கு</string>
 </resources>

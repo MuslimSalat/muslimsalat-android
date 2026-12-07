@@ -52,4 +52,12 @@
     <string name="done">Gotovo</string>
     <string name="change">Promijeni</string>
     <string name="credits">Podaci i zahvale</string>
+    <string name="share">Podijeli</string>
+    <string name="share_times_label">Podijeli ova namaska vremena</string>
+    <string name="share_calendar_label">Podijeli kalendar</string>
+    <string name="share_day_text">Namaska vremena za %1$s, %2$s</string>
+    <string name="share_month_text">Vaktija za %1$s od %2$s</string>
+    <string name="share_ramadan_text">Ramazanska vaktija: %1$s</string>
+    <string name="month">Mjesec</string>
+    <string name="widget_sample_at">u 3:55 pm</string>
 </resources>

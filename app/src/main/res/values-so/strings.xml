@@ -50,4 +50,12 @@
     <string name="done">Diyaar</string>
     <string name="change">Beddel</string>
     <string name="credits">Xogta iyo mahadnaqa</string>
+    <string name="share">La wadaag</string>
+    <string name="share_times_label">La wadaag waqtiyadan salaadda</string>
+    <string name="share_calendar_label">La wadaag jadwalka</string>
+    <string name="share_day_text">Waqtiyada salaadda ee %1$s %2$s</string>
+    <string name="share_month_text">Jadwalka salaadda %1$s laga bilaabo %2$s</string>
+    <string name="share_ramadan_text">Jadwalka Ramadaan ee %1$s</string>
+    <string name="month">Bisha</string>
+    <string name="widget_sample_at">saacadda 3:55 pm</string>
 </resources>

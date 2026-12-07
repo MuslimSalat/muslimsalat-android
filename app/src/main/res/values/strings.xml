@@ -378,4 +378,18 @@
     <string name="at_time">at %1$s</string>
     <string name="next_in">%1$s in</string>
     <string name="now_and_city">%1$s now · %2$s</string>
+    <string name="share">Share</string>
+    <string name="share_times_label">Share these prayer times</string>
+    <string name="share_calendar_label">Share this calendar</string>
+    <string name="share_chooser">Share prayer times</string>
+    <string name="share_day_text">Prayer times in %1$s on %2$s</string>
+    <string name="share_month_text">Prayer timetable for %1$s from %2$s</string>
+    <string name="share_ramadan_text">Ramadan timetable for %1$s</string>
+    <string name="month">Month</string>
+    <string name="month_title">%1$s %2$s</string>
+    <string name="month_previous">Previous month</string>
+    <string name="month_next">Next month</string>
+    <string name="month_more">Times are kept for this month and the next. The website has every month.</string>
+    <string name="widget_sample_city" translatable="false">London</string>
+    <string name="widget_sample_at">at 3:55 pm</string>
 </resources>

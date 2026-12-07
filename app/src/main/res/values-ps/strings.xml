@@ -53,4 +53,12 @@
     <string name="done">بشپړ</string>
     <string name="change">بدلول</string>
     <string name="credits">معلومات او سرچينې</string>
+    <string name="share">شريک کړئ</string>
+    <string name="share_times_label">دا د لمانځه وختونه شريک کړئ</string>
+    <string name="share_calendar_label">کليز شريک کړئ</string>
+    <string name="share_day_text">په %2$s په %1$s کې د لمانځه وختونه</string>
+    <string name="share_month_text">له %2$s د %1$s د لمانځه مهالوېش</string>
+    <string name="share_ramadan_text">د %1$s د رمضان مهالوېش</string>
+    <string name="month">مياشت</string>
+    <string name="widget_sample_at">په 3:55 pm</string>
 </resources>

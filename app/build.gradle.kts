@@ -15,8 +15,8 @@ android {
         minSdk = 26
         targetSdk = 36
         // The Wear OS app shares this package in one Play listing and numbers from 200000000.
-        versionCode = 2
-        versionName = "1.0.0"
+        versionCode = 3
+        versionName = "1.0.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
         // For testing against a local server or fixture: -PapiBase=http://10.0.2.2:8080 -PappsUrl=...

@@ -39,6 +39,12 @@ Against a local server: `-PapiBase=http://10.0.2.2:8080`. A signed release uses 
 - First run ends with "Your next prayer is ...".
 - Only the strings shared with the website are translated (about 50 of 340); the other screens read in English until translated.
 
+### Added after the first release (7 December 2026, user request)
+- **Widgets fill their space.** They are sized exactly (`SizeMode.Exact`): text, spacing and the logo scale with the size the user gives the widget, and the layouts spread out (name and countdown in the middle, city or "at 3:55 pm" at the bottom) instead of sitting in the top corner.
+- **Real widget-picker previews.** Each widget declares `android:previewLayout` (Android 12 and later) with sample data (London, Maghrib, 1:13:48, Asr highlighted in Today), so the picker shows the widget itself, not the app icon.
+- **Month view.** A calendar icon in the Today header opens the days from today (current month plus the next, as cached): Fajr, Dhuhr, Asr, Maghrib, Isha (and Sunrise on wide screens), today highlighted, Ramadan day numbers shown. Previous/next month arrows.
+- **Share.** A share icon in the Today header and in the Month title bar. It sends a short text plus the website's own link for the user's place, so WhatsApp and others build the preview: `https://muslimsalat.com/{place}?d=YYYY-MM-DD` for a day, `...&view=calendar#month` for a month, `/{place}/ramadan?d=...` when the month has Ramadan days. `method` and `asr` are added only when the user chose them. See `core/Share.kt`.
+
 ## Approved design
 
 ### 6 December 2026 (first approval)

@@ -52,4 +52,12 @@
     <string name="done">ٹھیک ہے</string>
     <string name="change">بدلیں</string>
     <string name="credits">ڈیٹا اور ذرائع</string>
+    <string name="share">شیئر کریں</string>
+    <string name="share_times_label">یہ اوقاتِ نماز شیئر کریں</string>
+    <string name="share_calendar_label">کیلنڈر شیئر کریں</string>
+    <string name="share_day_text">%2$s کو %1$s میں اوقاتِ نماز</string>
+    <string name="share_month_text">%2$s سے %1$s کا نقشۂ اوقات</string>
+    <string name="share_ramadan_text">%1$s کا رمضان نقشۂ اوقات</string>
+    <string name="month">مہینہ</string>
+    <string name="widget_sample_at">بوقت 3:55 pm</string>
 </resources>

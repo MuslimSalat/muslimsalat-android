@@ -48,4 +48,12 @@
     <string name="done">Selesai</string>
     <string name="change">Ubah</string>
     <string name="credits">Data &amp; kredit</string>
+    <string name="share">Bagikan</string>
+    <string name="share_times_label">Bagikan jadwal salat ini</string>
+    <string name="share_calendar_label">Bagikan kalender</string>
+    <string name="share_day_text">Jadwal salat di %1$s pada %2$s</string>
+    <string name="share_month_text">Jadwal salat %1$s mulai %2$s</string>
+    <string name="share_ramadan_text">Jadwal Ramadan %1$s</string>
+    <string name="month">Bulan</string>
+    <string name="widget_sample_at">pukul 3:55 pm</string>
 </resources>

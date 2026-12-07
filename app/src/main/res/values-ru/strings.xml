@@ -53,4 +53,12 @@
     <string name="done">Готово</string>
     <string name="change">Изменить</string>
     <string name="credits">Данные и источники</string>
+    <string name="share">Поделиться</string>
+    <string name="share_times_label">Поделиться этим расписанием намаза</string>
+    <string name="share_calendar_label">Поделиться календарём</string>
+    <string name="share_day_text">Время намаза, %1$s, %2$s</string>
+    <string name="share_month_text">Расписание намаза, %1$s, с %2$s</string>
+    <string name="share_ramadan_text">Расписание Рамадана, %1$s</string>
+    <string name="month">Месяц</string>
+    <string name="widget_sample_at">в 3:55 pm</string>
 </resources>

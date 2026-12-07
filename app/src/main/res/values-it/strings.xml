@@ -36,4 +36,12 @@
     <string name="done">Fatto</string>
     <string name="change">Cambia</string>
     <string name="credits">Dati e crediti</string>
+    <string name="share">Condividi</string>
+    <string name="share_times_label">Condividi questi orari di preghiera</string>
+    <string name="share_calendar_label">Condividi il calendario</string>
+    <string name="share_day_text">Orari di preghiera a %1$s il %2$s</string>
+    <string name="share_month_text">Calendario di preghiera di %1$s dal %2$s</string>
+    <string name="share_ramadan_text">Calendario del Ramadan di %1$s</string>
+    <string name="month">Mese</string>
+    <string name="widget_sample_at">alle 3:55 pm</string>
 </resources>

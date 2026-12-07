@@ -52,4 +52,12 @@
     <string name="done">हो गया</string>
     <string name="change">बदलें</string>
     <string name="credits">डेटा और आभार</string>
+    <string name="share">साझा करें</string>
+    <string name="share_times_label">ये नमाज़ के समय साझा करें</string>
+    <string name="share_calendar_label">कैलेंडर साझा करें</string>
+    <string name="share_day_text">%2$s को %1$s में नमाज़ के समय</string>
+    <string name="share_month_text">%2$s से %1$s की नमाज़ समय-सारणी</string>
+    <string name="share_ramadan_text">%1$s की रमज़ान समय-सारणी</string>
+    <string name="month">महीना</string>
+    <string name="widget_sample_at">3:55 pm बजे</string>
 </resources>

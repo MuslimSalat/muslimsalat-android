@@ -48,4 +48,12 @@
     <string name="done">Selesai</string>
     <string name="change">Tukar</string>
     <string name="credits">Data &amp; kredit</string>
+    <string name="share">Kongsi</string>
+    <string name="share_times_label">Kongsi waktu solat ini</string>
+    <string name="share_calendar_label">Kongsi takwim</string>
+    <string name="share_day_text">Waktu solat di %1$s pada %2$s</string>
+    <string name="share_month_text">Jadual waktu solat %1$s mulai %2$s</string>
+    <string name="share_ramadan_text">Jadual Ramadan %1$s</string>
+    <string name="month">Bulan</string>
+    <string name="widget_sample_at">pada 3:55 pm</string>
 </resources>

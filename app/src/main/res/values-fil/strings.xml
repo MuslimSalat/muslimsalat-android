@@ -33,4 +33,12 @@
     <string name="done">Tapos na</string>
     <string name="change">Palitan</string>
     <string name="credits">Data at pasasalamat</string>
+    <string name="share">Ibahagi</string>
+    <string name="share_times_label">Ibahagi ang mga oras ng salah na ito</string>
+    <string name="share_calendar_label">Ibahagi ang kalendaryo</string>
+    <string name="share_day_text">Oras ng salah sa %1$s sa %2$s</string>
+    <string name="share_month_text">Talaoras ng salah sa %1$s simula %2$s</string>
+    <string name="share_ramadan_text">Talaoras ng Ramadan sa %1$s</string>
+    <string name="month">Buwan</string>
+    <string name="widget_sample_at">sa 3:55 pm</string>
 </resources>

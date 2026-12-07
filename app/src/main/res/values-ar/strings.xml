@@ -52,4 +52,12 @@
     <string name="done">تم</string>
     <string name="change">تغيير</string>
     <string name="credits">البيانات والمصادر</string>
+    <string name="share">مشاركة</string>
+    <string name="share_times_label">شارك مواقيت الصلاة هذه</string>
+    <string name="share_calendar_label">شارك التقويم</string>
+    <string name="share_day_text">مواقيت الصلاة في %1$s يوم %2$s</string>
+    <string name="share_month_text">جدول مواقيت الصلاة في %1$s ابتداءً من %2$s</string>
+    <string name="share_ramadan_text">إمساكية رمضان في %1$s</string>
+    <string name="month">الشهر</string>
+    <string name="widget_sample_at">الساعة 3:55 pm</string>
 </resources>

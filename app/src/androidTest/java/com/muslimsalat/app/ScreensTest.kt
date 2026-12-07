@@ -81,6 +81,15 @@ class ScreensTest {
     }
 
     @Test
+    fun theMonthListsTheCachedDaysFromToday() {
+        show(london(), afternoon)
+        compose.onNodeWithTag("open-month").performClick()
+        compose.onNodeWithTag("month-table").assertIsDisplayed()
+        compose.onNodeWithTag("day-2027-02-02").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithTag("day-2027-02-20").performScrollTo().assertIsDisplayed()
+    }
+
+    @Test
     fun ramadanShowsIftarOnceWithImsakAndSuhoor() {
         val held = Held(AppState(settings = Saved.settings("Dubai"), data = Saved.dubai))
         show(held, Saved.at(Saved.dubai, "2027-02-19T16:30:00"))

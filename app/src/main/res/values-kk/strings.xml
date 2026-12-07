@@ -53,4 +53,12 @@
     <string name="done">Дайын</string>
     <string name="change">Өзгерту</string>
     <string name="credits">Деректер мен алғыс</string>
+    <string name="share">Бөлісу</string>
+    <string name="share_times_label">Осы намаз уақыттарымен бөлісу</string>
+    <string name="share_calendar_label">Күнтізбемен бөлісу</string>
+    <string name="share_day_text">%1$s намаз уақыттары, %2$s</string>
+    <string name="share_month_text">%1$s намаз кестесі, %2$s бастап</string>
+    <string name="share_ramadan_text">%1$s Рамазан кестесі</string>
+    <string name="month">Ай</string>
+    <string name="widget_sample_at">сағат 3:55 pm</string>
 </resources>

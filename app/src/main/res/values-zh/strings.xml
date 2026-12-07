@@ -53,4 +53,12 @@
     <string name="done">完成</string>
     <string name="change">更改</string>
     <string name="credits">数据与鸣谢</string>
+    <string name="share">分享</string>
+    <string name="share_times_label">分享这些礼拜时间</string>
+    <string name="share_calendar_label">分享日历</string>
+    <string name="share_day_text">%1$s %2$s礼拜时间</string>
+    <string name="share_month_text">%1$s礼拜时间表（%2$s起）</string>
+    <string name="share_ramadan_text">%1$s斋月时间表</string>
+    <string name="month">本月</string>
+    <string name="widget_sample_at">3:55 pm</string>
 </resources>

@@ -53,4 +53,12 @@
     <string name="done">ہو گیا</string>
     <string name="change">بدلو</string>
     <string name="credits">ڈیٹا تے حوالے</string>
+    <string name="share">سانجھا کرو</string>
+    <string name="share_times_label">ایہہ نماز ویلے سانجھے کرو</string>
+    <string name="share_calendar_label">کیلنڈر سانجھا کرو</string>
+    <string name="share_day_text">%2$s نوں %1$s وچ نماز ویلے</string>
+    <string name="share_month_text">%2$s توں %1$s دا نماز نقشہ</string>
+    <string name="share_ramadan_text">%1$s دا رمضان نقشہ</string>
+    <string name="month">مہینہ</string>
+    <string name="widget_sample_at">3:55 pm ویلے</string>
 </resources>

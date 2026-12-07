@@ -45,4 +45,12 @@
     <string name="done">An gama</string>
     <string name="change">Sauya</string>
     <string name="credits">Bayanai da godiya</string>
+    <string name="share">Raba</string>
+    <string name="share_times_label">Raba waɗannan lokutan salla</string>
+    <string name="share_calendar_label">Raba kalandar</string>
+    <string name="share_day_text">Lokutan salla a %1$s ranar %2$s</string>
+    <string name="share_month_text">Jadawalin salla na %1$s daga %2$s</string>
+    <string name="share_ramadan_text">Jadawalin Ramadan na %1$s</string>
+    <string name="month">Wata</string>
+    <string name="widget_sample_at">da 3:55 pm</string>
 </resources>

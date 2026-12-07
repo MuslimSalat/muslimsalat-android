@@ -32,8 +32,7 @@ object Fetch {
      * without them the server answers with the local mosque's own timetable.
      */
     fun monthUrl(base: String, settings: Settings, date: LocalDate): String? {
-        val place = settings.placeQuery() ?: return null
-        val path = URLEncoder.encode(place, "UTF-8").replace("+", "%20").replace("%2C", ",")
+        val path = placePath(settings) ?: return null
         val query = buildList {
             add("date=$date")
             add("ramadan=1")
@@ -42,6 +41,10 @@ object Fetch {
         }.joinToString("&")
         return "$base/$path/monthly.json?$query"
     }
+
+    /** The place as the website and the API take it in a path: a name, or "lat,lng". */
+    fun placePath(settings: Settings): String? =
+        settings.placeQuery()?.let { URLEncoder.encode(it, "UTF-8").replace("+", "%20").replace("%2C", ",") }
 
     fun needed(
         cache: CacheInfo?,

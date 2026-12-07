@@ -52,4 +52,12 @@
     <string name="done">ተጠናቋል</string>
     <string name="change">ቀይር</string>
     <string name="credits">መረጃ እና ምስጋና</string>
+    <string name="share">አጋራ</string>
+    <string name="share_times_label">እነዚህን የሶላት ወቅቶች አጋራ</string>
+    <string name="share_calendar_label">ቀን መቁጠሪያውን አጋራ</string>
+    <string name="share_day_text">የሶላት ወቅቶች በ%1$s፣ %2$s</string>
+    <string name="share_month_text">ከ%2$s ጀምሮ የ%1$s የሶላት የጊዜ ሰሌዳ</string>
+    <string name="share_ramadan_text">የ%1$s የረመዳን የጊዜ ሰሌዳ</string>
+    <string name="month">ወር</string>
+    <string name="widget_sample_at">በ3:55 pm</string>
 </resources>

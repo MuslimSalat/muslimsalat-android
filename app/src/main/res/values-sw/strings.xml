@@ -46,4 +46,12 @@
     <string name="done">Imemaliza</string>
     <string name="change">Badili</string>
     <string name="credits">Data na shukrani</string>
+    <string name="share">Shiriki</string>
+    <string name="share_times_label">Shiriki nyakati hizi za swala</string>
+    <string name="share_calendar_label">Shiriki kalenda</string>
+    <string name="share_day_text">Nyakati za swala %1$s tarehe %2$s</string>
+    <string name="share_month_text">Ratiba ya swala ya %1$s kuanzia %2$s</string>
+    <string name="share_ramadan_text">Ratiba ya Ramadhani ya %1$s</string>
+    <string name="month">Mwezi</string>
+    <string name="widget_sample_at">saa 3:55 pm</string>
 </resources>

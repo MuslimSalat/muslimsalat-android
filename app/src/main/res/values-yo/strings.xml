@@ -43,4 +43,12 @@
     <string name="done">Ó ti parí</string>
     <string name="change">Yí padà</string>
     <string name="credits">Dátà àti ọpẹ́</string>
+    <string name="share">Pín</string>
+    <string name="share_times_label">Pín àwọn àsìkò ìrun wọ̀nyí</string>
+    <string name="share_calendar_label">Pín kàlẹ́ńdà</string>
+    <string name="share_day_text">Àsìkò ìrun ní %1$s ní %2$s</string>
+    <string name="share_month_text">Ètò ìrun %1$s láti %2$s</string>
+    <string name="share_ramadan_text">Ètò Ramadan %1$s</string>
+    <string name="month">Oṣù</string>
+    <string name="widget_sample_at">ní 3:55 pm</string>
 </resources>

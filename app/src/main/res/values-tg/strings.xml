@@ -52,4 +52,12 @@
     <string name="done">Тайёр</string>
     <string name="change">Иваз</string>
     <string name="credits">Маълумот ва сипос</string>
+    <string name="share">Фиристодан</string>
+    <string name="share_times_label">Фиристодани ин вақтҳои намоз</string>
+    <string name="share_calendar_label">Фиристодани тақвим</string>
+    <string name="share_day_text">Вақтҳои намоз дар %1$s, %2$s</string>
+    <string name="share_month_text">Ҷадвали намози %1$s аз %2$s</string>
+    <string name="share_ramadan_text">Ҷадвали Рамазони %1$s</string>
+    <string name="month">Моҳ</string>
+    <string name="widget_sample_at">соати 3:55 pm</string>
 </resources>

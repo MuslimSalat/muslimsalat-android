@@ -53,4 +53,12 @@
     <string name="done">완료</string>
     <string name="change">변경</string>
     <string name="credits">데이터와 출처</string>
+    <string name="share">공유</string>
+    <string name="share_times_label">이 예배 시간 공유</string>
+    <string name="share_calendar_label">달력 공유</string>
+    <string name="share_day_text">%2$s %1$s 예배 시간</string>
+    <string name="share_month_text">%1$s 예배 시간표(%2$s부터)</string>
+    <string name="share_ramadan_text">%1$s 라마단 시간표</string>
+    <string name="month">월간</string>
+    <string name="widget_sample_at">3:55 pm</string>
 </resources>

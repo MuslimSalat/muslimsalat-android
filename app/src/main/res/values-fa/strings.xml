@@ -52,4 +52,12 @@
     <string name="done">تمام</string>
     <string name="change">تغییر</string>
     <string name="credits">داده‌ها و منابع</string>
+    <string name="share">هم‌رسانی</string>
+    <string name="share_times_label">هم‌رسانی این اوقات نماز</string>
+    <string name="share_calendar_label">هم‌رسانی تقویم</string>
+    <string name="share_day_text">اوقات نماز در %1$s در %2$s</string>
+    <string name="share_month_text">جدول اوقات نماز %1$s از %2$s</string>
+    <string name="share_ramadan_text">جدول رمضان %1$s</string>
+    <string name="month">ماه</string>
+    <string name="widget_sample_at">ساعت 3:55 pm</string>
 </resources>

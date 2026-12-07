@@ -52,4 +52,12 @@
     <string name="done">Hazır</string>
     <string name="change">Dəyiş</string>
     <string name="credits">Məlumat və minnətdarlıq</string>
+    <string name="share">Paylaş</string>
+    <string name="share_times_label">Bu namaz vaxtlarını paylaş</string>
+    <string name="share_calendar_label">Təqvimi paylaş</string>
+    <string name="share_day_text">%1$s namaz vaxtları, %2$s</string>
+    <string name="share_month_text">%2$s tarixindən %1$s namaz cədvəli</string>
+    <string name="share_ramadan_text">%1$s Ramazan cədvəli</string>
+    <string name="month">Ay</string>
+    <string name="widget_sample_at">saat 3:55 pm</string>
 </resources>

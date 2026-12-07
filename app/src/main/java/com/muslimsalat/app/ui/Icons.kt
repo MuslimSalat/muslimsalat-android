@@ -41,6 +41,8 @@ object Icons {
     val silent by lazy { line("silent", "M6 16V11a6 6 0 0 1 9.5-4.9M18 11v5l1.5 2H8M10 21h4M4 4l16 16") }
     val off by lazy { line("off", circle(12f, 12f, 8f), "M6.5 6.5l11 11") }
     val today by lazy { line("today", box(4f, 5f, 16f, 15f, 3f), "M4 10h16M9 3v4M15 3v4") }
+    val month by lazy { line("month", box(4f, 5f, 16f, 15f, 3f), "M4 10h16M9 3v4M15 3v4M8 14h.1M12 14h.1M16 14h.1M8 17.5h.1M12 17.5h.1") }
+    val share by lazy { line("share", "M12 15V4M8 7.5L12 4l4 3.5", "M8 11H6.5A1.5 1.5 0 0 0 5 12.5v6A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5v-6a1.5 1.5 0 0 0-1.5-1.5H16") }
     val compass by lazy { line("compass", circle(12f, 12f, 9f), "M15.5 8.5l-2 5-5 2 2-5z") }
     val gear by lazy { line("gear", "M4 7h10M18 7h2M4 17h2M10 17h10", circle(16f, 7f, 2f), circle(8f, 17f, 2f)) }
     val search by lazy { line("search", circle(11f, 11f, 6.5f), "M16 16l4.5 4.5") }

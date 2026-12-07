@@ -47,4 +47,12 @@
     <string name="done">Tayyor</string>
     <string name="change">Oʻzgartirish</string>
     <string name="credits">Maʼlumot va minnatdorlik</string>
+    <string name="share">Ulashish</string>
+    <string name="share_times_label">Bu namoz vaqtlarini ulashish</string>
+    <string name="share_calendar_label">Taqvimni ulashish</string>
+    <string name="share_day_text">%1$s namoz vaqtlari, %2$s</string>
+    <string name="share_month_text">%2$sdan %1$s namoz taqvimi</string>
+    <string name="share_ramadan_text">%1$s Ramazon taqvimi</string>
+    <string name="month">Oy</string>
+    <string name="widget_sample_at">soat 3:55 pm</string>
 </resources>

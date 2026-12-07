@@ -52,6 +52,7 @@ class TodayActions(
     val ramadan: () -> Unit = {},
     val retry: () -> Unit = {},
     val qibla: () -> Unit = {},
+    val month: () -> Unit = {},
 )
 
 /** Home. [wide] puts the day and the coming week beside the countdown. */
@@ -150,10 +151,14 @@ private fun Header(state: AppState, view: TodayView, now: Instant, actions: Toda
         val date = Words.date(context, view.date)
         val hijri = view.hijri?.let { " · " + Words.hijri(context, it) }.orEmpty()
         val change = stringResource(R.string.change_method)
-        Column(Modifier.fillMaxWidth().heightIn(min = 44.dp).tap(RoundedCornerShape(8.dp), label = change, onClick = actions.method).padding(vertical = 2.dp)) {
-            Txt(date + hijri, Type.small, p.muted)
-            val whose = state.data?.meta?.methodName.orEmpty()
-            if (whose.isNotBlank()) Txt(stringResource(R.string.times_of, whose), Type.tinyBold, p.goldText, Modifier.testTag("whose"))
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f).heightIn(min = 44.dp).tap(RoundedCornerShape(8.dp), label = change, onClick = actions.method).padding(vertical = 2.dp)) {
+                Txt(date + hijri, Type.small, p.muted)
+                val whose = state.data?.meta?.methodName.orEmpty()
+                if (whose.isNotBlank()) Txt(stringResource(R.string.times_of, whose), Type.tinyBold, p.goldText, Modifier.testTag("whose"))
+            }
+            IconTap(Icons.month, stringResource(R.string.month), actions.month, Modifier.testTag("open-month"), color = p.goldText)
+            ShareButton(state, view.date, ShareWhat.DAY)
         }
     }
 }

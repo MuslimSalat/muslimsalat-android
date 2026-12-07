@@ -167,10 +167,12 @@ private fun Screen(
                 ramadan = { nav.open(Route.RAMADAN) },
                 retry = actions.retry,
                 qibla = { nav.tab(Route.QIBLA) },
+                month = { nav.open(Route.MONTH) },
             ),
             keyboard = hasKeyboard(),
         ) { HomeBanner(state, ui.permissions, ui.updateStep, actions.banners) }
 
+        Route.MONTH -> MonthScreen(state, ui.now, back)
         Route.QIBLA -> QiblaScreen(state, expanded, { nav.open(Route.LOCATION) }, ui.hasCompass)
         Route.SETTINGS -> SettingsList(state, actions.update, nav::open)
         Route.LOCATION -> {

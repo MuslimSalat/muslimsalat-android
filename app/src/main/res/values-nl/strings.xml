@@ -41,4 +41,12 @@
     <string name="done">Klaar</string>
     <string name="change">Wijzigen</string>
     <string name="credits">Gegevens en bronnen</string>
+    <string name="share">Delen</string>
+    <string name="share_times_label">Deel deze gebedstijden</string>
+    <string name="share_calendar_label">Kalender delen</string>
+    <string name="share_day_text">Gebedstijden in %1$s op %2$s</string>
+    <string name="share_month_text">Gebedsrooster %1$s vanaf %2$s</string>
+    <string name="share_ramadan_text">Ramadanrooster %1$s</string>
+    <string name="month">Maand</string>
+    <string name="widget_sample_at">om 3:55 pm</string>
 </resources>

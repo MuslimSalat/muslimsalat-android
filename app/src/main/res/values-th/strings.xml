@@ -52,4 +52,12 @@
     <string name="done">เสร็จสิ้น</string>
     <string name="change">เปลี่ยน</string>
     <string name="credits">ข้อมูลและเครดิต</string>
+    <string name="share">แชร์</string>
+    <string name="share_times_label">แชร์เวลาละหมาดเหล่านี้</string>
+    <string name="share_calendar_label">แชร์ปฏิทิน</string>
+    <string name="share_day_text">เวลาละหมาดใน %1$s วันที่ %2$s</string>
+    <string name="share_month_text">ตารางละหมาด %1$s ตั้งแต่ %2$s</string>
+    <string name="share_ramadan_text">ตารางเราะมะฎอน %1$s</string>
+    <string name="month">เดือน</string>
+    <string name="widget_sample_at">เวลา 3:55 pm</string>
 </resources>

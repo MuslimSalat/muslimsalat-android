@@ -74,6 +74,12 @@ object Words {
 
     fun longDate(context: Context, date: LocalDate) = date(context, "dMMMM", date)
 
+    /** "December 2026". */
+    fun monthYear(context: Context, month: java.time.YearMonth): String {
+        val locale = locale(context)
+        return DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale, "LLLLy"), locale).format(month)
+    }
+
     /** Without am or pm, for tables and widgets. */
     fun shortTime(context: Context, settings: Settings, at: Instant, zone: ZoneId): String =
         DateTimeFormatter.ofPattern(if (is24Hour(context, settings)) "HH:mm" else "h:mm", locale(context)).format(at.atZone(zone))

@@ -48,6 +48,14 @@ STRINGS = {
     "done": ("home.done", []),
     "change": ("today.change", []),
     "credits": ("menu.credits", []),
+    "share": ("today.share", []),
+    "share_times_label": ("today.sharelabel", []),
+    "share_calendar_label": ("city.sharecal", []),
+    "share_day_text": ("seo.imgday", ["%1$s", "%2$s"]),
+    "share_month_text": ("seo.imgcal", ["%1$s", "%2$s"]),
+    "share_ramadan_text": ("seo.imgram", ["%1$s"]),
+    "month": ("today.month", []),
+    "widget_sample_at": ("w.at", ["3:55 pm"]),
 }
 
 

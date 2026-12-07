@@ -22,6 +22,7 @@ import com.muslimsalat.app.core.RowType
 import com.muslimsalat.app.core.SavedPlace
 import com.muslimsalat.app.core.Schedule
 import com.muslimsalat.app.core.Settings
+import com.muslimsalat.app.core.Share
 import com.muslimsalat.app.core.SettingsJson
 import com.muslimsalat.app.core.TimesData
 import com.muslimsalat.app.core.Today
@@ -345,6 +346,22 @@ class FetchTest {
         assertTrue(Fetch.monthUrl("https://x", named, LocalDate.of(2026, 12, 3))!!.startsWith("https://x/new%20york/"))
         val gps = london.copy(automaticLocation = true, deviceLat = 51.507412, deviceLng = -0.127789)
         assertTrue(Fetch.monthUrl("https://x", gps, LocalDate.of(2026, 12, 3))!!.startsWith("https://x/51.5074,-0.1278/"))
+    }
+
+    @Test
+    fun shareLinksAreTheWebsitesOwn() {
+        val day = LocalDate.of(2026, 12, 7)
+        assertEquals("https://muslimsalat.com/london?d=2026-12-07", Share.day(london, day))
+        assertEquals("https://muslimsalat.com/london?d=2026-12-07&view=calendar#month", Share.month(london, day))
+        assertEquals("https://muslimsalat.com/london/ramadan?d=2026-12-07", Share.ramadan(london, day))
+        val chosen = london.copy(method = "mwl", asr = AsrChoice.HANAFI)
+        assertEquals("https://x/london?d=2026-12-07&method=mwl&asr=hanafi", Share.day(chosen, day, "https://x"))
+        assertEquals("https://x/london?d=2026-12-07&method=mwl&asr=hanafi&view=calendar#month", Share.month(chosen, day, "https://x"))
+        val gps = london.copy(automaticLocation = true, deviceLat = 51.507412, deviceLng = -0.127789)
+        assertEquals("https://x/51.5074,-0.1278?d=2026-12-07", Share.day(gps, day, "https://x"))
+        val named = london.copy(chosenPlace = SavedPlace("new york", "New York", "", ""))
+        assertEquals("https://x/new%20york?d=2026-12-07", Share.day(named, day, "https://x"))
+        assertNull(Share.day(Settings(), day))
     }
 
     @Test

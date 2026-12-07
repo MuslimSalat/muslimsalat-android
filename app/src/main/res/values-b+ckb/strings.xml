@@ -53,4 +53,12 @@
     <string name="done">تەواو</string>
     <string name="change">گۆڕین</string>
     <string name="credits">داتا و سەرچاوەکان</string>
+    <string name="share">هاوبەشکردن</string>
+    <string name="share_times_label">ئەم کاتانەی بانگ هاوبەش بکە</string>
+    <string name="share_calendar_label">ڕۆژژمێرەکە هاوبەش بکە</string>
+    <string name="share_day_text">کاتەکانی بانگ لە %1$s لە %2$s</string>
+    <string name="share_month_text">خشتەی بانگی %1$s لە %2$sەوە</string>
+    <string name="share_ramadan_text">خشتەی ڕەمەزانی %1$s</string>
+    <string name="month">مانگ</string>
+    <string name="widget_sample_at">کاتژمێر 3:55 pm</string>
 </resources>

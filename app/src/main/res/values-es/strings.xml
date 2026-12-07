@@ -43,4 +43,12 @@
     <string name="done">Listo</string>
     <string name="change">Cambiar</string>
     <string name="credits">Datos y créditos</string>
+    <string name="share">Compartir</string>
+    <string name="share_times_label">Compartir estos horarios de oración</string>
+    <string name="share_calendar_label">Compartir el calendario</string>
+    <string name="share_day_text">Horarios de oración en %1$s el %2$s</string>
+    <string name="share_month_text">Calendario de oración de %1$s desde %2$s</string>
+    <string name="share_ramadan_text">Calendario de Ramadán de %1$s</string>
+    <string name="month">Mes</string>
+    <string name="widget_sample_at">a las 3:55 pm</string>
 </resources>

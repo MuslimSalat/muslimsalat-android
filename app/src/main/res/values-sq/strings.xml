@@ -51,4 +51,12 @@
     <string name="done">U krye</string>
     <string name="change">Ndrysho</string>
     <string name="credits">Të dhënat dhe falënderimet</string>
+    <string name="share">Ndaj</string>
+    <string name="share_times_label">Ndaj këto kohë namazi</string>
+    <string name="share_calendar_label">Ndaj kalendarin</string>
+    <string name="share_day_text">Kohët e namazit në %1$s më %2$s</string>
+    <string name="share_month_text">Takvimi i namazit për %1$s nga %2$s</string>
+    <string name="share_ramadan_text">Takvimi i Ramazanit për %1$s</string>
+    <string name="month">Muaji</string>
+    <string name="widget_sample_at">në 3:55 pm</string>
 </resources>

@@ -53,4 +53,12 @@
     <string name="done">完了</string>
     <string name="change">変更</string>
     <string name="credits">データと謝辞</string>
+    <string name="share">共有</string>
+    <string name="share_times_label">この礼拝時刻を共有</string>
+    <string name="share_calendar_label">カレンダーを共有</string>
+    <string name="share_day_text">%2$sの%1$sの礼拝時刻</string>
+    <string name="share_month_text">%1$sの礼拝時刻表（%2$sから）</string>
+    <string name="share_ramadan_text">%1$sのラマダーン時刻表</string>
+    <string name="month">月間</string>
+    <string name="widget_sample_at">3:55 pm</string>
 </resources>
