@@ -23,6 +23,7 @@ import com.muslimsalat.app.app
 import com.muslimsalat.app.core.AlarmEvent
 import com.muslimsalat.app.core.EventKind
 import com.muslimsalat.app.core.Prayer
+import com.muslimsalat.app.glasses.GlassesHook
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -81,6 +82,8 @@ class AdhanService : Service() {
         if (!start(event, state.settings.adhanVolume)) {
             notifier.takbir(state, event)
             end(finished = false)
+        } else {
+            GlassesHook.prayerTime(this, event)
         }
         return START_NOT_STICKY
     }

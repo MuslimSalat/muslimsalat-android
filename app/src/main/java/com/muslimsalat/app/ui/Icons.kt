@@ -49,6 +49,7 @@ object Icons {
     val check by lazy { line("check", "M5 12.5l4.5 4.5L19 7.5") }
     val warn by lazy { line("warn", "M12 4l9 16H3z", "M12 10v4M12 17.5v.1") }
     val cloudOff by lazy { line("cloudoff", "M7 18h10a4 4 0 0 0 1-7.9A6 6 0 0 0 9 7M6.5 10.5A4 4 0 0 0 7 18M4 4l16 16") }
+    val glasses by lazy { line("glasses", circle(7f, 14f, 3.5f), circle(17f, 14f, 3.5f), "M10.5 14h3M3.5 14L5.5 7M20.5 14L18.5 7") }
     val moon by lazy { line("moon", "M19 14.5A8 8 0 1 1 9.5 5a6.5 6.5 0 0 0 9.5 9.5z") }
     val stop by lazy { line("stop", box(7f, 7f, 10f, 10f, 2f), filled = true) }
     val plus by lazy { line("plus", "M12 5v14M5 12h14") }

@@ -48,6 +48,7 @@ import com.muslimsalat.app.core.Prayer
 import com.muslimsalat.app.data.AppState
 import com.muslimsalat.app.data.Lookup
 import com.muslimsalat.app.data.Method
+import com.muslimsalat.app.glasses.GlassesHook
 import com.muslimsalat.app.store.TipState
 import com.muslimsalat.app.store.UpdateStep
 import java.time.Instant
@@ -194,6 +195,7 @@ private fun Screen(
         Route.ALERTS -> AlertsScreen(state, actions.update, ui.permissions, { nav.open(Route.HEALTH) }, actions.test, back)
         Route.HEALTH -> HealthScreen(ui.permissions, actions.requests, back ?: { nav.back(); Unit })
         Route.RAMADAN -> RamadanScreen(state, actions.update, back)
+        Route.GLASSES -> GlassesHook.Screen(back)
         Route.DISPLAY -> DisplayScreen(
             state, actions.update, ui.updateVersion, { actions.banners.update(false) }, actions.addWidget, { nav.open(Route.ABOUT) }, back,
         )

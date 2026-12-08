@@ -7,6 +7,7 @@ import com.muslimsalat.app.alarm.Channels
 import com.muslimsalat.app.alarm.Notifier
 import com.muslimsalat.app.alarm.RefreshWorker
 import com.muslimsalat.app.data.Repository
+import com.muslimsalat.app.glasses.GlassesHook
 import com.muslimsalat.app.widget.Widgets
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -25,6 +26,7 @@ class App : Application() {
         scheduler = AlarmScheduler(this)
         repo = Repository(this, scope, onChange = ::changed)
         RefreshWorker.daily(this)
+        GlassesHook.start(this)
     }
 
     /** Brings alarms, the countdown notification and the widgets in line with the saved state. */

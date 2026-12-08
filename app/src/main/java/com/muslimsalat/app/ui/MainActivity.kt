@@ -40,6 +40,7 @@ import com.muslimsalat.app.core.Today
 import com.muslimsalat.app.core.Updates
 import com.muslimsalat.app.device.Compass
 import com.muslimsalat.app.device.DeviceLocation
+import com.muslimsalat.app.glasses.GlassesHook
 import com.muslimsalat.app.store.PlayUpdates
 import com.muslimsalat.app.store.Tips
 import com.muslimsalat.app.widget.WidgetKind
@@ -93,6 +94,7 @@ class MainActivity : ComponentActivity() {
 
     private fun handle(intent: Intent?) {
         if (intent == null) return
+        GlassesHook.launched(intent)
         if (intent.getBooleanExtra(EXTRA_STOP, false)) {
             updateOffered = true
             AdhanService.stopNow(this)

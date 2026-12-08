@@ -60,6 +60,7 @@ import com.muslimsalat.app.core.ThemeChoice
 import com.muslimsalat.app.core.TimeFormat
 import com.muslimsalat.app.data.AppState
 import com.muslimsalat.app.data.Method
+import com.muslimsalat.app.glasses.GlassesHook
 import kotlin.math.roundToInt
 
 typealias Update = ((Settings) -> Settings) -> Unit
@@ -150,7 +151,8 @@ fun SettingsList(state: AppState, update: Update, open: (Route) -> Unit, selecte
         ListPanel {
             Line(stringResource(R.string.alerts), alertsSummary(settings), icon = Icons.sound, onClick = { open(Route.ALERTS) }, selected = selected == Route.ALERTS)
             val suhoor = if (settings.suhoorMinutes > 0) stringResource(R.string.suhoor_summary, settings.suhoorMinutes) else stringResource(R.string.suhoor_off)
-            Line(stringResource(R.string.hijri_9), suhoor, icon = Icons.moon, onClick = { open(Route.RAMADAN) }, last = true, selected = selected == Route.RAMADAN)
+            Line(stringResource(R.string.hijri_9), suhoor, icon = Icons.moon, onClick = { open(Route.RAMADAN) }, last = !GlassesHook.AVAILABLE, selected = selected == Route.RAMADAN)
+            GlassesHook.SettingsRow(selected == Route.GLASSES) { open(Route.GLASSES) }
         }
         SectionLabel(stringResource(R.string.section_app))
         ListPanel {

@@ -236,3 +236,7 @@ Replaced on 7 December 2026 by the astrolabe widgets (pictured first); the origi
 | `com.muslimsalat.app.tip10` | Support MuslimSalat (medium tip) | An optional tip. Unlocks nothing; every feature stays free. | 9.99 |
 | `com.muslimsalat.app.tip25` | Support MuslimSalat (large tip) | An optional tip. Unlocks nothing; every feature stays free. | 24.99 |
 | `com.muslimsalat.app.tip50` | Support MuslimSalat (generous tip) | An optional tip. Unlocks nothing; every feature stays free. | 49.99 |
+
+## Meta glasses testers' build (8 December 2026)
+
+Off unless asked for: `./gradlew -Pglasses=developer :app:assembleDebug` (or `release-channel`). It adds the module in `../meta-glasses`, a Settings > Glasses screen and minSdk 29. Without `-Pglasses` the app compiles the empty `app/src/noglasses` version of `GlassesHook`. Details: `../meta-glasses/docs/submission/README.md`. Never release a `-Pglasses` build publicly.

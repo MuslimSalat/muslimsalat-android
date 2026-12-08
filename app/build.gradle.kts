@@ -6,6 +6,16 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
 }
 
+// Meta glasses, testers only (apps/meta-glasses). Without -Pglasses nothing of it is compiled or packaged.
+//   -Pglasses=developer        testers switch on Developer Mode in the Meta AI app
+//   -Pglasses=release-channel  testers invited in Meta's developer center; reads the app id and token kept outside git
+val glasses = providers.gradleProperty("glasses").orNull
+require(glasses == null || glasses == "developer" || glasses == "release-channel") { "glasses must be developer or release-channel" }
+val glassesDir = file("../../meta-glasses")
+val metaApp = Properties().apply {
+    if (glasses == "release-channel") File(glassesDir, "meta-app.local.properties").inputStream().use { load(it) }
+}
+
 android {
     namespace = "com.muslimsalat.app"
     compileSdk = 36
@@ -25,6 +35,16 @@ android {
         buildConfigField("String", "APPS_URL", "\"${(project.findProperty("appsUrl") as String?) ?: "$apiBase/api/apps.json"}\"")
         // In-app purchase tips (SPEC section 8).
         buildConfigField("boolean", "SUPPORT_ENABLED", "true")
+        if (glasses != null) {
+            minSdk = 29 // Meta's toolkit needs Android 10
+            resValue("string", "mwdat_application_id", metaApp.getProperty("META_APP_ID") ?: "0")
+            resValue("string", "mwdat_client_token", metaApp.getProperty("CLIENT_TOKEN") ?: "0")
+        }
+    }
+
+    sourceSets {
+        getByName("main").java.srcDir(if (glasses != null) File(glassesDir, "android/phone-app/java") else file("src/noglasses/java"))
+        if (glasses != null) listOf("debug", "release").forEach { getByName(it).manifest.srcFile(File(glassesDir, "android/phone-app/AndroidManifest.xml")) }
     }
 
     // The user holds the upload key, which is outside the repository. It is the same upload key as the
@@ -88,6 +108,7 @@ dependencies {
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2")
     implementation("com.android.billingclient:billing-ktx:8.0.0")
     implementation("com.google.android.play:app-update-ktx:2.1.0")
+    if (glasses != null) implementation(project(":glasses-dat"))
 
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.json:json:20240303")
