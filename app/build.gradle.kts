@@ -39,6 +39,9 @@ android {
             minSdk = 29 // Meta's toolkit needs Android 10
             resValue("string", "mwdat_application_id", metaApp.getProperty("META_APP_ID") ?: "0")
             resValue("string", "mwdat_client_token", metaApp.getProperty("CLIENT_TOKEN") ?: "0")
+            // Play takes each version code once: a testers' upload names its own, and its name marks it.
+            providers.gradleProperty("glassesVersionCode").orNull?.let { versionCode = it.toInt() }
+            versionName = "$versionName-glasses"
         }
     }
 
