@@ -12,6 +12,8 @@ plugins {
 val glasses = providers.gradleProperty("glasses").orNull
 require(glasses == null || glasses == "developer" || glasses == "release-channel") { "glasses must be developer or release-channel" }
 val glassesDir = file("../../meta-glasses")
+// Set by ../meta-glasses/android/play-bundle.sh, for a testers' bundle under the 10 MB a browser upload takes.
+val smallRes = if (glasses != null) providers.gradleProperty("glassesSmallRes").orNull else null
 val metaApp = Properties().apply {
     if (glasses == "release-channel") File(glassesDir, "meta-app.local.properties").inputStream().use { load(it) }
 }
@@ -42,12 +44,14 @@ android {
             // Play takes each version code once: a testers' upload names its own, and its name marks it.
             providers.gradleProperty("glassesVersionCode").orNull?.let { versionCode = it.toInt() }
             versionName = "$versionName-glasses"
+            if (smallRes != null) ndk { abiFilters += "arm64-v8a" }
         }
     }
 
     sourceSets {
         getByName("main").java.srcDir(if (glasses != null) File(glassesDir, "android/phone-app/java") else file("src/noglasses/java"))
         if (glasses != null) listOf("debug", "release").forEach { getByName(it).manifest.srcFile(File(glassesDir, "android/phone-app/AndroidManifest.xml")) }
+        if (smallRes != null) getByName("release").res.srcDir(smallRes) // overrides main's adhan audio
     }
 
     // The user holds the upload key, which is outside the repository. It is the same upload key as the
@@ -124,3 +128,11 @@ dependencies {
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
 
+// The small testers' bundle also leaves out R8's map (a third of what is left); it stays in build/outputs/mapping.
+if (smallRes != null) tasks.matching { it.name == "packageReleaseBundle" }.configureEach {
+    doFirst {
+        val map = layout.buildDirectory.file("outputs/mapping/release/mapping.txt").get().asFile
+        map.copyTo(File(map.parentFile, "mapping-full.txt"), overwrite = true)
+        map.writeText("")
+    }
+}

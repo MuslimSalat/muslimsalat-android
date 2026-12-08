@@ -239,4 +239,4 @@ Replaced on 7 December 2026 by the astrolabe widgets (pictured first); the origi
 
 ## Meta glasses testers' build (8 December 2026)
 
-Off unless asked for: `./gradlew -Pglasses=developer :app:assembleDebug` (or `release-channel`). It adds the module in `../meta-glasses`, a Settings > Glasses screen and minSdk 29. Without `-Pglasses` the app compiles the empty `app/src/noglasses` version of `GlassesHook`. A bundle for Play adds `-PglassesVersionCode=<unused code>`; version code 5 is taken by the first one (8 December). Details: `../meta-glasses/docs/submission/README.md`. Never release a `-Pglasses` build publicly.
+Off unless asked for: `./gradlew -Pglasses=developer :app:assembleDebug` (or `release-channel`). It adds the module in `../meta-glasses`, a Settings > Glasses screen and minSdk 29. Without `-Pglasses` the app compiles the empty `app/src/noglasses` version of `GlassesHook`. A bundle for Play is made by `../meta-glasses/android/play-bundle.sh <unused code>`; version code 5 is taken by the first one (internal testing, 8 December). Details: `../meta-glasses/docs/submission/README.md`. Never release a `-Pglasses` build publicly.
