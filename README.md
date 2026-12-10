@@ -4,6 +4,8 @@ Prayer times, adhan alerts and Qibla for Android phones, tablets and Chromebooks
 
 Part of [MuslimSalat](https://muslimsalat.com). Built with Kotlin, Jetpack Compose and Material 3.
 
+**[Get it on Google Play](https://play.google.com/store/apps/details?id=com.muslimsalat.app)**
+
 | | | | |
 |:-:|:-:|:-:|:-:|
 | <img src="docs/play/graphics/phone/1-today.png" width="190" alt="Today"> | <img src="docs/play/graphics/phone/2-qibla.png" width="190" alt="Qibla"> | <img src="docs/play/graphics/phone/4-alerts.png" width="190" alt="Alerts"> | <img src="docs/play/graphics/phone/3-settings.png" width="190" alt="Settings"> |
